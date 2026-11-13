@@ -84,11 +84,6 @@
   "fr": "précision suisse",
   "es": "precisión suiza"
  },
- "Wir konzipieren, gestalten und entwickeln professionelle Webseiten für kleine und mittlere Unternehmen – klar im Auftritt, stark in der Wirkung.": {
-  "en": "We plan, design and build professional websites for small and medium-sized businesses – clear in appearance, strong in impact.",
-  "fr": "Nous concevons, créons et développons des sites web professionnels pour les petites et moyennes entreprises – une image claire, un impact fort.",
-  "es": "Diseñamos, creamos y desarrollamos sitios web profesionales para pequeñas y medianas empresas: imagen clara, gran impacto."
- },
  "Projekt starten": {
   "en": "Start a project",
   "fr": "Lancer un projet",
@@ -129,145 +124,50 @@
   "fr": "Délai de réponse aux demandes",
   "es": "Tiempo de respuesta a consultas"
  },
- "Digitale Lösungen mit klarem Fokus": {
-  "en": "Digital solutions with a clear focus",
-  "fr": "Des solutions numériques avec un objectif clair",
-  "es": "Soluciones digitales con un enfoque claro"
- },
- "Im Zentrum steht Ihre Website – ergänzt um Sichtbarkeit und Automatisierung, wo es für Ihr Geschäft sinnvoll ist.": {
-  "en": "Your website is at the centre – complemented by visibility and automation wherever it makes sense for your business.",
-  "fr": "Votre site web est au cœur – complété par la visibilité et l’automatisation là où cela a du sens pour votre entreprise.",
-  "es": "Su sitio web es el centro, complementado con visibilidad y automatización allí donde tenga sentido para su negocio."
- },
- "Beliebteste Leistung": {
-  "en": "Most popular service",
-  "fr": "Prestation la plus demandée",
-  "es": "Servicio más solicitado"
- },
  "Webseiten-Entwicklung": {
   "en": "Website development",
   "fr": "Développement de sites web",
   "es": "Desarrollo web"
- },
- "Massgeschneiderte Webseiten, die Ihr Unternehmen professionell vertreten – schnell, auf allen Geräten überzeugend und darauf ausgelegt, aus Besuchern Anfragen zu machen.": {
-  "en": "Tailor-made websites that represent your business professionally – fast, convincing on every device and designed to turn visitors into enquiries.",
-  "fr": "Des sites web sur mesure qui représentent votre entreprise de manière professionnelle – rapides, convaincants sur tous les appareils et conçus pour transformer les visiteurs en demandes.",
-  "es": "Sitios web a medida que representan su empresa de forma profesional: rápidos, convincentes en cualquier dispositivo y pensados para convertir visitantes en consultas."
  },
  "Individuelles Design": {
   "en": "Custom design",
   "fr": "Design individuel",
   "es": "Diseño personalizado"
  },
- "– kein Baukasten, keine Vorlage": {
-  "en": "– no website builder, no template",
-  "fr": "– pas de kit, pas de modèle",
-  "es": "– sin constructor, sin plantilla"
- },
  "Mobil-first": {
   "en": "Mobile-first",
   "fr": "Mobile-first",
   "es": "Mobile-first"
- },
- "– überzeugend auf jedem Gerät": {
-  "en": "– convincing on every device",
-  "fr": "– convaincant sur chaque appareil",
-  "es": "– convincente en cualquier dispositivo"
- },
- "SEO-Grundlagen": {
-  "en": "SEO basics",
-  "fr": "Bases du SEO",
-  "es": "Fundamentos de SEO"
- },
- "– bei Google auffindbar": {
-  "en": "– easy to find on Google",
-  "fr": "– trouvable sur Google",
-  "es": "– visible en Google"
- },
- "Mehr erfahren": {
-  "en": "Learn more",
-  "fr": "En savoir plus",
-  "es": "Más información"
  },
  "Digitale Sichtbarkeit": {
   "en": "Digital visibility",
   "fr": "Visibilité numérique",
   "es": "Visibilidad digital"
  },
- "Eine gute Website wirkt erst, wenn sie gefunden wird. Wir sorgen dafür, dass Ihr Unternehmen dort präsent ist, wo Ihre Kunden suchen – und dass aus Sichtbarkeit Anfragen werden.": {
-  "en": "A good website only works once it is found. We make sure your business is present where your customers search – and that visibility turns into enquiries.",
-  "fr": "Un bon site web n’est efficace que s’il est trouvé. Nous veillons à ce que votre entreprise soit présente là où vos clients cherchent – et à ce que la visibilité se transforme en demandes.",
-  "es": "Un buen sitio web solo funciona si se encuentra. Nos aseguramos de que su empresa esté presente donde buscan sus clientes y de que la visibilidad se convierta en consultas."
- },
  "Google-Unternehmensprofil": {
   "en": "Google Business Profile",
   "fr": "Fiche d’établissement Google",
   "es": "Perfil de Empresa en Google"
- },
- "– lokal präsent": {
-  "en": "– present locally",
-  "fr": "– présence locale",
-  "es": "– presencia local"
  },
  "Lokale Auffindbarkeit": {
   "en": "Local discoverability",
   "fr": "Visibilité locale",
   "es": "Visibilidad local"
  },
- "– für Ihre Region optimiert": {
-  "en": "– optimised for your region",
-  "fr": "– optimisé pour votre région",
-  "es": "– optimizado para su región"
- },
- "Messbare Anfragen": {
-  "en": "Measurable enquiries",
-  "fr": "Demandes mesurables",
-  "es": "Consultas medibles"
- },
- "– Wirkung statt Vermutung": {
-  "en": "– impact instead of guesswork",
-  "fr": "– des résultats plutôt que des suppositions",
-  "es": "– resultados en lugar de suposiciones"
- },
  "Chat &amp; Call-Automatisierung": {
   "en": "Chat &amp; call automation",
   "fr": "Automatisation des chats &amp; appels",
   "es": "Automatización de chat y llamadas"
- },
- "Intelligente Assistenten übernehmen Reservierungen, Bestellungen und wiederkehrende Fragen – rund um die Uhr, datenschutzkonform nach Schweizer DSG und DSGVO.": {
-  "en": "Smart assistants handle reservations, orders and recurring questions – around the clock, compliant with the Swiss FADP and GDPR.",
-  "fr": "Des assistants intelligents gèrent réservations, commandes et questions récurrentes – 24 h/24, conformément à la LPD suisse et au RGPD.",
-  "es": "Asistentes inteligentes gestionan reservas, pedidos y preguntas frecuentes las 24 horas, conforme a la LPD suiza y al RGPD."
  },
  "KI-Chatbot": {
   "en": "AI chatbot",
   "fr": "Chatbot IA",
   "es": "Chatbot con IA"
  },
- "– antwortet sofort, jederzeit": {
-  "en": "– answers instantly, any time",
-  "fr": "– répond immédiatement, à tout moment",
-  "es": "– responde al instante, a cualquier hora"
- },
  "Call-Automatisierung": {
   "en": "Call automation",
   "fr": "Automatisation des appels",
   "es": "Automatización de llamadas"
- },
- "– Anrufe strukturiert erfasst": {
-  "en": "– calls captured in a structured way",
-  "fr": "– appels saisis de façon structurée",
-  "es": "– llamadas registradas de forma ordenada"
- },
- "Datenschutzkonform": {
-  "en": "Privacy-compliant",
-  "fr": "Conforme à la protection des données",
-  "es": "Conforme a la protección de datos"
- },
- "– DSG &amp; DSGVO": {
-  "en": "– Swiss FADP &amp; GDPR",
-  "fr": "– LPD &amp; RGPD",
-  "es": "– LPD y RGPD"
  },
  "Ihre Website in Aktion": {
   "en": "Your website in action",
@@ -279,40 +179,15 @@
   "fr": "Une présence qui convainc sur chaque appareil",
   "es": "Una presencia que convence en cualquier dispositivo"
  },
- "Ob am Schreibtisch oder unterwegs: Ihre Kunden entscheiden in Sekunden, ob sie Ihnen vertrauen. Wir gestalten Webseiten, die diesen Moment gewinnen – und Besucher zu Anfragen führen.": {
-  "en": "Whether at the desk or on the go: your customers decide within seconds whether to trust you. We design websites that win that moment – and lead visitors to get in touch.",
-  "fr": "Au bureau ou en déplacement : vos clients décident en quelques secondes s’ils vous font confiance. Nous concevons des sites web qui gagnent ce moment – et mènent les visiteurs à vous contacter.",
-  "es": "En la oficina o en movimiento: sus clientes deciden en segundos si confían en usted. Diseñamos sitios web que ganan ese momento y llevan a los visitantes a contactarle."
- },
- "Responsive bis ins Detail": {
-  "en": "Responsive down to the last detail",
-  "fr": "Responsive jusque dans les moindres détails",
-  "es": "Responsive hasta el último detalle"
- },
- "Vom grossen Bildschirm bis zum Smartphone durchdacht": {
-  "en": "Thought through from the big screen to the smartphone",
-  "fr": "Pensé du grand écran jusqu’au smartphone",
-  "es": "Pensado desde la pantalla grande hasta el smartphone"
- },
  "Auffindbar bei Google": {
   "en": "Easy to find on Google",
   "fr": "Trouvable sur Google",
   "es": "Visible en Google"
  },
- "Saubere Technik und SEO-Grundlagen ab dem ersten Tag": {
-  "en": "Clean technology and SEO basics from day one",
-  "fr": "Technique soignée et bases du SEO dès le premier jour",
-  "es": "Tecnología limpia y fundamentos de SEO desde el primer día"
- },
  "Auf Anfragen ausgelegt": {
   "en": "Built for enquiries",
   "fr": "Conçu pour générer des demandes",
   "es": "Pensado para generar consultas"
- },
- "Reservation, Kontakt oder Terminbuchung – klar geführt": {
-  "en": "Reservations, contact or appointment booking – clearly guided",
-  "fr": "Réservation, contact ou prise de rendez-vous – un parcours clair",
-  "es": "Reserva, contacto o cita: un recorrido claro"
  },
  "4.9 von 5 Sternen": {
   "en": "4.9 out of 5 stars",
@@ -434,21 +309,6 @@
   "fr": "Réserver maintenant",
   "es": "Reservar ahora"
  },
- "Einblicke": {
-  "en": "Insights",
-  "fr": "Aperçus",
-  "es": "Ejemplos"
- },
- "Was wir für Sie umsetzen": {
-  "en": "What we build for you",
-  "fr": "Ce que nous réalisons pour vous",
-  "es": "Lo que hacemos por usted"
- },
- "Vier Einblicke, wie Ihre Website aussehen kann – klar, hochwertig und auf Anfragen ausgelegt.": {
-  "en": "Four glimpses of what your website could look like – clear, high-quality and built for enquiries.",
-  "fr": "Quatre aperçus de ce à quoi votre site web peut ressembler – clair, haut de gamme et conçu pour générer des demandes.",
-  "es": "Cuatro ejemplos de cómo puede ser su sitio web: claro, de calidad y pensado para generar consultas."
- },
  "Beispiele unserer Leistungen": {
   "en": "Examples of our work",
   "fr": "Exemples de nos prestations",
@@ -464,11 +324,6 @@
   "fr": "Site gastronomique avec réservation",
   "es": "Web de alta cocina con reservas"
  },
- "Dunkle Eleganz, klare Führung: Gäste sehen sofort, wofür das Haus steht – und reservieren in zwei Klicks.": {
-  "en": "Dark elegance, clear guidance: guests see at once what the house stands for – and book in two clicks.",
-  "fr": "Élégance sombre, parcours clair : les clients voient immédiatement ce que représente la maison – et réservent en deux clics.",
-  "es": "Elegancia oscura, recorrido claro: los clientes ven al instante lo que representa la casa y reservan en dos clics."
- },
  "Website-Vorschau: Italienisches Restaurant auf einem Laptop": {
   "en": "Website preview: Italian restaurant on a laptop",
   "fr": "Aperçu de site web : restaurant italien sur un ordinateur portable",
@@ -478,11 +333,6 @@
   "en": "Every concept with its own signature",
   "fr": "Chaque concept avec sa propre signature",
   "es": "Cada concepto con su propio sello"
- },
- "Authentische Bildsprache statt Baukasten: Der Auftritt transportiert Küche, Haus und Atmosphäre.": {
-  "en": "Authentic imagery instead of a website builder: the site conveys cuisine, house and atmosphere.",
-  "fr": "Des images authentiques plutôt qu’un kit : le site transmet la cuisine, la maison et l’ambiance.",
-  "es": "Imágenes auténticas en lugar de plantillas: la web transmite cocina, casa y ambiente."
  },
  "Website-Vorschau: Bar und Mixologie auf einem Laptop": {
   "en": "Website preview: bar and mixology on a laptop",
@@ -499,11 +349,6 @@
   "fr": "Site de bar avec du caractère",
   "es": "Web de bar con carácter"
  },
- "Vom ersten Eindruck bis zur Karte: ein Auftritt, der Stimmung transportiert und Gäste neugierig macht.": {
-  "en": "From the first impression to the menu: a site that conveys atmosphere and makes guests curious.",
-  "fr": "De la première impression à la carte : un site qui transmet l’ambiance et éveille la curiosité des clients.",
-  "es": "De la primera impresión a la carta: una web que transmite ambiente y despierta la curiosidad."
- },
  "Website-Vorschau: Gourmet-Burger-Restaurant auf einem Laptop": {
   "en": "Website preview: gourmet burger restaurant on a laptop",
   "fr": "Aperçu de site web : restaurant de burgers gourmets sur un ordinateur portable",
@@ -513,11 +358,6 @@
   "en": "Offers, prominently showcased",
   "fr": "Des offres mises en valeur",
   "es": "Ofertas en primer plano"
- },
- "Menü, Aktionen und Reservierung stehen im Zentrum – für messbar mehr Anfragen.": {
-  "en": "Menu, promotions and reservations take centre stage – for measurably more enquiries.",
-  "fr": "Menu, promotions et réservation au centre – pour davantage de demandes, de façon mesurable.",
-  "es": "Menú, promociones y reservas en el centro: para más consultas de forma medible."
  },
  "Vorheriges Beispiel": {
   "en": "Previous example",
@@ -529,60 +369,25 @@
   "fr": "Exemple suivant",
   "es": "Ejemplo siguiente"
  },
- "Vorgehen": {
-  "en": "Approach",
-  "fr": "Méthode",
-  "es": "Proceso"
- },
- "In vier Schritten zum professionellen Auftritt": {
-  "en": "Four steps to a professional presence",
-  "fr": "Quatre étapes vers une présence professionnelle",
-  "es": "Cuatro pasos hacia una presencia profesional"
- },
- "Klare Abläufe, verbindliche Absprachen und ein fester Ansprechpartner – von Anfang bis nach dem Go-live.": {
-  "en": "Clear processes, reliable agreements and one dedicated contact – from the start until well after go-live.",
-  "fr": "Des processus clairs, des engagements fiables et un interlocuteur unique – du début jusqu’après la mise en ligne.",
-  "es": "Procesos claros, acuerdos fiables y una persona de contacto fija, desde el inicio hasta después del lanzamiento."
- },
  "Erstgespräch": {
   "en": "Initial consultation",
   "fr": "Premier entretien",
   "es": "Primera conversación"
- },
- "Wir hören zu: Ziele, Zielgruppen und Umfang. Kostenlos und unverbindlich.": {
-  "en": "We listen: goals, target groups and scope. Free and without obligation.",
-  "fr": "Nous écoutons : objectifs, publics cibles et périmètre. Gratuit et sans engagement.",
-  "es": "Escuchamos: objetivos, público y alcance. Gratis y sin compromiso."
  },
  "Konzept &amp; Design": {
   "en": "Concept &amp; design",
   "fr": "Concept &amp; design",
   "es": "Concepto y diseño"
  },
- "Struktur, Inhalte und Gestaltung – abgestimmt auf Ihre Marke und Ihre Kunden.": {
-  "en": "Structure, content and design – tailored to your brand and your customers.",
-  "fr": "Structure, contenus et design – adaptés à votre marque et à vos clients.",
-  "es": "Estructura, contenidos y diseño, adaptados a su marca y a sus clientes."
- },
  "Umsetzung": {
   "en": "Implementation",
   "fr": "Réalisation",
   "es": "Desarrollo"
  },
- "Saubere Entwicklung, schnelle Ladezeiten und Abnahme gemeinsam mit Ihnen.": {
-  "en": "Clean development, fast loading times and sign-off together with you.",
-  "fr": "Développement soigné, temps de chargement rapides et validation avec vous.",
-  "es": "Desarrollo limpio, tiempos de carga rápidos y aprobación junto con usted."
- },
  "Betreuung": {
   "en": "Ongoing care",
   "fr": "Suivi",
   "es": "Acompañamiento"
- },
- "Go-live, Einführung und Support – wir bleiben auch danach erreichbar.": {
-  "en": "Go-live, onboarding and support – we stay reachable afterwards too.",
-  "fr": "Mise en ligne, prise en main et support – nous restons joignables par la suite.",
-  "es": "Lanzamiento, formación y soporte: seguimos disponibles después."
  },
  "Vertrauen &amp; Datenschutz": {
   "en": "Trust &amp; privacy",
@@ -593,11 +398,6 @@
   "en": "Carefully built, operated with legal certainty",
   "fr": "Réalisé avec soin, exploité en toute sécurité juridique",
   "es": "Hecho con cuidado, gestionado con seguridad jurídica"
- },
- "Ihre Website und Ihre Kundendaten verdienen denselben Massstab: Sorgfalt. Wir arbeiten nach Schweizer Datenschutzgesetz und DSGVO – transparent, nachvollziehbar und ohne Kleingedrucktes.": {
-  "en": "Your website and your customer data deserve the same standard: care. We work in line with the Swiss Data Protection Act and the GDPR – transparent, traceable and without small print.",
-  "fr": "Votre site web et les données de vos clients méritent la même exigence : le soin. Nous travaillons selon la loi suisse sur la protection des données et le RGPD – de façon transparente, compréhensible et sans petits caractères.",
-  "es": "Su sitio web y los datos de sus clientes merecen el mismo estándar: cuidado. Trabajamos conforme a la ley suiza de protección de datos y al RGPD, con transparencia y sin letra pequeña."
  },
  "Schweizer DSG": {
   "en": "Swiss FADP",
@@ -619,45 +419,20 @@
   "fr": "Mise en œuvre conforme au droit",
   "es": "Implementación jurídicamente segura"
  },
- "Impressum, Datenschutz und Cookie-Handhabung korrekt gelöst": {
-  "en": "Imprint, privacy policy and cookie handling done right",
-  "fr": "Mentions légales, protection des données et gestion des cookies correctement réglées",
-  "es": "Aviso legal, privacidad y gestión de cookies resueltos correctamente"
- },
  "Transparente Zusammenarbeit": {
   "en": "Transparent collaboration",
   "fr": "Collaboration transparente",
   "es": "Colaboración transparente"
- },
- "Festpreise, klare Abläufe, nachvollziehbare Entscheidungen": {
-  "en": "Fixed prices, clear processes, traceable decisions",
-  "fr": "Prix fixes, processus clairs, décisions compréhensibles",
-  "es": "Precios fijos, procesos claros, decisiones comprensibles"
  },
  "Hosting in der Schweiz und der EU": {
   "en": "Hosting in Switzerland and the EU",
   "fr": "Hébergement en Suisse et dans l’UE",
   "es": "Alojamiento en Suiza y la UE"
  },
- "Ihre Daten bleiben im CH-/EU-Rechtsraum": {
-  "en": "Your data stays within Swiss/EU jurisdiction",
-  "fr": "Vos données restent dans l’espace juridique suisse/européen",
-  "es": "Sus datos permanecen en el ámbito jurídico suizo/europeo"
- },
  "Neu · Kostenlos": {
   "en": "New · Free",
   "fr": "Nouveau · Gratuit",
   "es": "Nuevo · Gratis"
- },
- "Nicht sicher, ob Ihre Website Kunden verliert?": {
-  "en": "Not sure whether your website is losing customers?",
-  "fr": "Vous ne savez pas si votre site web vous fait perdre des clients ?",
-  "es": "¿No sabe si su sitio web le hace perder clientes?"
- },
- "Wir prüfen Ihre bestehende Website kostenlos in 5 Punkten – schriftliche Auswertung innerhalb von 48 Stunden, unverbindlich.": {
-  "en": "We check your existing website for free on 5 points – written assessment within 48 hours, no obligation.",
-  "fr": "Nous analysons gratuitement votre site web actuel sur 5 points – évaluation écrite sous 48 heures, sans engagement.",
-  "es": "Revisamos gratis su sitio web actual en 5 puntos: evaluación por escrito en 48 horas, sin compromiso."
  },
  "Website prüfen lassen": {
   "en": "Get your website checked",
@@ -668,11 +443,6 @@
   "en": "Ready for a presence that matches your business?",
   "fr": "Prêt pour une présence à la hauteur de votre entreprise ?",
   "es": "¿Listo para una presencia a la altura de su empresa?"
- },
- "Erzählen Sie uns von Ihrem Vorhaben – wir melden uns innerhalb von 24 Stunden mit einer ehrlichen Einschätzung.": {
-  "en": "Tell us about your project – we will get back to you within 24 hours with an honest assessment.",
-  "fr": "Parlez-nous de votre projet – nous revenons vers vous sous 24 heures avec une évaluation honnête.",
-  "es": "Cuéntenos su proyecto: le respondemos en 24 horas con una valoración honesta."
  },
  "Alle Produkte ansehen": {
   "en": "View all products",
@@ -734,50 +504,20 @@
   "fr": "Sites web et présence numérique d’une seule main",
   "es": "Sitios web y presencia digital de un solo proveedor"
  },
- "Vom ersten Konzept bis zum laufenden Betrieb: Wir bauen den digitalen Auftritt, der zu Ihrem Unternehmen passt – und sorgen dafür, dass er gefunden wird.": {
-  "en": "From the first concept to day-to-day operation: we build the digital presence that suits your business – and make sure it gets found.",
-  "fr": "Du premier concept à l’exploitation courante : nous créons la présence numérique qui correspond à votre entreprise – et veillons à ce qu’elle soit trouvée.",
-  "es": "Del primer concepto al funcionamiento diario: creamos la presencia digital que encaja con su empresa y nos aseguramos de que se encuentre."
- },
  "Kernleistung": {
   "en": "Core service",
   "fr": "Prestation principale",
   "es": "Servicio principal"
- },
- "Ihre Website ist oft der erste Kontakt mit Ihrem Unternehmen – und entscheidet in Sekunden über Vertrauen. Wir gestalten und entwickeln Webseiten, die diesen ersten Eindruck gewinnen: individuell gestaltet, technisch sauber und auf Anfragen ausgelegt.": {
-  "en": "Your website is often the first contact with your business – and decides on trust within seconds. We design and build websites that win that first impression: individually designed, technically clean and built for enquiries.",
-  "fr": "Votre site web est souvent le premier contact avec votre entreprise – et décide en quelques secondes de la confiance. Nous concevons et développons des sites qui gagnent cette première impression : design individuel, technique soignée et conçus pour générer des demandes.",
-  "es": "Su sitio web suele ser el primer contacto con su empresa y decide en segundos sobre la confianza. Diseñamos y desarrollamos sitios que ganan esa primera impresión: diseño propio, técnica limpia y pensados para generar consultas."
- },
- "Kein Baukasten, keine Vorlage – gestaltet für Ihre Marke": {
-  "en": "No website builder, no template – designed for your brand",
-  "fr": "Pas de kit, pas de modèle – conçu pour votre marque",
-  "es": "Sin constructor ni plantilla: diseñado para su marca"
- },
- "Überzeugend auf Smartphone, Tablet und Desktop": {
-  "en": "Convincing on smartphone, tablet and desktop",
-  "fr": "Convaincant sur smartphone, tablette et ordinateur",
-  "es": "Convincente en smartphone, tablet y escritorio"
  },
  "Schnelle Ladezeiten": {
   "en": "Fast loading times",
   "fr": "Chargement rapide",
   "es": "Carga rápida"
  },
- "Performance als Grundprinzip, nicht als Nachbesserung": {
-  "en": "Performance as a principle, not an afterthought",
-  "fr": "La performance comme principe, pas comme retouche",
-  "es": "El rendimiento como principio, no como parche"
- },
  "Rechtssicher": {
   "en": "Legally sound",
   "fr": "Conforme au droit",
   "es": "Seguridad jurídica"
- },
- "Impressum, Datenschutz und Cookies korrekt umgesetzt": {
-  "en": "Imprint, privacy policy and cookies implemented correctly",
-  "fr": "Mentions légales, protection des données et cookies correctement mis en œuvre",
-  "es": "Aviso legal, privacidad y cookies implementados correctamente"
  },
  "Anfrage senden": {
   "en": "Send enquiry",
@@ -794,16 +534,6 @@
   "fr": "Inclus dans chaque projet",
   "es": "Incluido en cada proyecto"
  },
- "Konzept, Struktur und Textberatung": {
-  "en": "Concept, structure and copywriting advice",
-  "fr": "Concept, structure et conseils rédactionnels",
-  "es": "Concepto, estructura y asesoría de textos"
- },
- "Individuelles Design für Ihre Marke": {
-  "en": "Custom design for your brand",
-  "fr": "Design individuel pour votre marque",
-  "es": "Diseño propio para su marca"
- },
  "Bis zu 10 Unterseiten": {
   "en": "Up to 10 subpages",
   "fr": "Jusqu’à 10 sous-pages",
@@ -818,11 +548,6 @@
   "en": "SEO basics and clean technology",
   "fr": "Bases du SEO et technique soignée",
   "es": "Fundamentos de SEO y tecnología limpia"
- },
- "Mobil-Optimierung für alle Geräte": {
-  "en": "Mobile optimisation for all devices",
-  "fr": "Optimisation mobile pour tous les appareils",
-  "es": "Optimización móvil para todos los dispositivos"
  },
  "Einführung und ein Monat Support": {
   "en": "Onboarding and one month of support",
@@ -839,60 +564,10 @@
   "fr": "Une visibilité qui génère des demandes",
   "es": "Visibilidad que genera consultas"
  },
- "Die beste Website nützt wenig, wenn sie niemand findet. Wir verbinden Ihren Auftritt mit den Orten, an denen Ihre Kunden tatsächlich suchen – von Google bis zu lokalen Verzeichnissen – und machen die Wirkung messbar.": {
-  "en": "The best website is of little use if nobody finds it. We connect your presence with the places where your customers actually search – from Google to local directories – and make the impact measurable.",
-  "fr": "Le meilleur site web ne sert à rien si personne ne le trouve. Nous relions votre présence aux endroits où vos clients cherchent réellement – de Google aux annuaires locaux – et rendons l’impact mesurable.",
-  "es": "El mejor sitio web sirve de poco si nadie lo encuentra. Conectamos su presencia con los lugares donde sus clientes realmente buscan, de Google a los directorios locales, y hacemos medible el impacto."
- },
- "Vollständig eingerichtet und gepflegt": {
-  "en": "Fully set up and maintained",
-  "fr": "Entièrement configuré et entretenu",
-  "es": "Totalmente configurado y mantenido"
- },
- "Für Ihre Region und Ihre Branche optimiert": {
-  "en": "Optimised for your region and your industry",
-  "fr": "Optimisé pour votre région et votre secteur",
-  "es": "Optimizado para su región y su sector"
- },
  "Messbare Ergebnisse": {
   "en": "Measurable results",
   "fr": "Résultats mesurables",
   "es": "Resultados medibles"
- },
- "Sie sehen, woher Anfragen kommen – ohne Fachchinesisch": {
-  "en": "You see where enquiries come from – without jargon",
-  "fr": "Vous voyez d’où viennent les demandes – sans jargon",
-  "es": "Ve de dónde vienen las consultas, sin tecnicismos"
- },
- "Bewertungen aufbauen": {
-  "en": "Building reviews",
-  "fr": "Développer les avis",
-  "es": "Conseguir reseñas"
- },
- "Zufriedene Kunden sichtbar machen – seriös und ohne Tricks": {
-  "en": "Showcase satisfied customers – reputably and without tricks",
-  "fr": "Mettre en valeur les clients satisfaits – sérieusement et sans artifices",
-  "es": "Mostrar clientes satisfechos, con seriedad y sin trucos"
- },
- "Anfragen bündeln": {
-  "en": "Bundling enquiries",
-  "fr": "Regrouper les demandes",
-  "es": "Agrupar consultas"
- },
- "Kontakt, Reservation und Rückrufe laufen strukturiert bei Ihnen ein": {
-  "en": "Contact, reservations and callbacks reach you in a structured way",
-  "fr": "Contacts, réservations et rappels vous parviennent de façon structurée",
-  "es": "Contactos, reservas y devoluciones de llamada le llegan de forma ordenada"
- },
- "Laufend gepflegt": {
-  "en": "Continuously maintained",
-  "fr": "Entretenu en continu",
-  "es": "Mantenimiento continuo"
- },
- "Öffnungszeiten, Angebote und Inhalte bleiben aktuell": {
-  "en": "Opening hours, offers and content stay up to date",
-  "fr": "Horaires, offres et contenus restent à jour",
-  "es": "Horarios, ofertas y contenidos siempre actualizados"
  },
  "Digitale Sichtbarkeit ist Bestandteil jedes Website-Projekts – und auf Wunsch als laufende Betreuung erweiterbar.": {
   "en": "Digital visibility is part of every website project – and can be extended as ongoing support on request.",
@@ -909,16 +584,6 @@
   "fr": "Quand votre présence doit en faire plus",
   "es": "Cuando su presencia necesita hacer más"
  },
- "Für Betriebe mit vielen Anfragen oder besonderen Anforderungen erweitern wir Ihre Website gezielt – nur dort, wo es echten Nutzen bringt.": {
-  "en": "For businesses with many enquiries or special requirements, we extend your website in a targeted way – only where it brings real benefit.",
-  "fr": "Pour les entreprises qui reçoivent beaucoup de demandes ou ont des besoins particuliers, nous étendons votre site de façon ciblée – uniquement là où cela apporte un réel bénéfice.",
-  "es": "Para empresas con muchas consultas o necesidades especiales ampliamos su web de forma específica, solo donde aporta un beneficio real."
- },
- "Intelligente Assistenten beantworten Fragen, nehmen Reservierungen entgegen und erfassen Anrufe strukturiert – rund um die Uhr, konform mit Schweizer DSG und DSGVO, auf Wunsch mit CRM-Anbindung.": {
-  "en": "Smart assistants answer questions, take reservations and capture calls in a structured way – around the clock, compliant with the Swiss FADP and GDPR, with CRM integration on request.",
-  "fr": "Des assistants intelligents répondent aux questions, prennent les réservations et saisissent les appels de façon structurée – 24 h/24, conformément à la LPD suisse et au RGPD, avec connexion CRM sur demande.",
-  "es": "Asistentes inteligentes responden preguntas, toman reservas y registran llamadas de forma ordenada las 24 horas, conforme a la LPD suiza y al RGPD, con integración CRM si lo desea."
- },
  "Ideal bei vielen wiederkehrenden Anfragen": {
   "en": "Ideal when you get many recurring enquiries",
   "fr": "Idéal en cas de nombreuses demandes récurrentes",
@@ -929,11 +594,6 @@
   "fr": "Solutions sur mesure &amp; apps",
   "es": "Soluciones a medida y apps"
  },
- "Wenn eine Website an ihre Grenzen kommt – etwa bei Treueprogrammen oder internen Abläufen – entwickeln wir massgeschneiderte Erweiterungen bis hin zur eigenen App.": {
-  "en": "When a website reaches its limits – for loyalty programmes or internal processes, for example – we develop tailor-made extensions, all the way to your own app.",
-  "fr": "Lorsqu’un site web atteint ses limites – par exemple pour un programme de fidélité ou des processus internes – nous développons des extensions sur mesure, jusqu’à votre propre application.",
-  "es": "Cuando una web llega a su límite, por ejemplo con programas de fidelización o procesos internos, desarrollamos ampliaciones a medida, hasta su propia app."
- },
  "Ergänzend, auf Anfrage": {
   "en": "Additional, on request",
   "fr": "En complément, sur demande",
@@ -943,11 +603,6 @@
   "en": "Unsure what your business needs?",
   "fr": "Vous ne savez pas ce dont votre entreprise a besoin ?",
   "es": "¿No sabe qué necesita su empresa?"
- },
- "Im kostenlosen Erstgespräch klären wir gemeinsam, welche Lösung zu Ihren Zielen passt – ehrlich und ohne Verkaufsdruck.": {
-  "en": "In a free initial consultation, we work out together which solution fits your goals – honestly and without sales pressure.",
-  "fr": "Lors d’un premier entretien gratuit, nous déterminons ensemble la solution adaptée à vos objectifs – honnêtement et sans pression commerciale.",
-  "es": "En una primera conversación gratuita aclaramos juntos qué solución encaja con sus objetivos, con honestidad y sin presión comercial."
  },
  "Erstgespräch anfragen": {
   "en": "Request an initial consultation",
@@ -2119,11 +1774,6 @@
   "fr": "Parlons de votre projet",
   "es": "Hablemos de su proyecto"
  },
- "Erzählen Sie uns von Ihrem Vorhaben – wir melden uns innerhalb von 24 Stunden mit einer ehrlichen Einschätzung. Kostenlos und unverbindlich.": {
-  "en": "Tell us about your project – we will get back to you within 24 hours with an honest assessment. Free and without obligation.",
-  "fr": "Parlez-nous de votre projet – nous revenons vers vous sous 24 heures avec une évaluation honnête. Gratuit et sans engagement.",
-  "es": "Cuéntenos su proyecto: le respondemos en 24 horas con una valoración honesta. Gratis y sin compromiso."
- },
  "So erreichen Sie uns": {
   "en": "How to reach us",
   "fr": "Comment nous joindre",
@@ -2339,11 +1989,6 @@
   "fr": "Nous traitons vos données avec soin et ne collectons que ce qui est nécessaire au traitement de votre demande. Voici concrètement ce que cela signifie.",
   "es": "Tratamos sus datos con cuidado y solo recogemos lo necesario para atender su solicitud. Aquí explicamos qué significa en concreto."
  },
- "Stand: 21. Juli 2026": {
-  "en": "Last updated: 21 July 2026",
-  "fr": "Mise à jour : 21 juillet 2026",
-  "es": "Última actualización: 21 de julio de 2026"
- },
  "1. Verantwortliche Stelle": {
   "en": "1. Controller",
   "fr": "1. Responsable du traitement",
@@ -2353,11 +1998,6 @@
   "en": "The controller responsible for processing personal data on this website is:",
   "fr": "Le responsable du traitement des données personnelles sur ce site est :",
   "es": "El responsable del tratamiento de datos personales en este sitio web es:"
- },
- "Zürich, Schweiz": {
-  "en": "Zurich, Switzerland",
-  "fr": "Zurich, Suisse",
-  "es": "Zúrich, Suiza"
  },
  "E-Mail:": {
   "en": "Email:",
@@ -4779,11 +4419,6 @@
   "fr": "Ce qui apporte des vues est démultiplié ; ce qui stagne est abandonné. Rapport mensuel chiffré.",
   "es": "Lo que genera visualizaciones se multiplica; lo que no, se descarta. Informe mensual con cifras."
  },
- "Was Sie davon haben": {
-  "en": "What you get out of it",
-  "fr": "Ce que vous y gagnez",
-  "es": "Lo que gana con ello"
- },
  "Was automatisch passiert": {
   "en": "What happens automatically",
   "fr": "Ce qui se passe automatiquement",
@@ -5148,5 +4783,1710 @@
   "en": "We will prepare a personal quote for you — free of charge and without obligation.",
   "fr": "Nous vous préparons une offre personnalisée — gratuite et sans engagement.",
   "es": "Le preparamos una oferta personalizada, gratuita y sin compromiso."
+ },
+ "Ab hier sparen Sie Zeit, nicht nur Klicks.": {
+  "en": "From here on you save time, not just clicks.",
+  "fr": "À partir d'ici, vous gagnez du temps, pas seulement des clics.",
+  "es": "A partir de aquí ahorra tiempo, no solo clics."
+ },
+ "Abends noch Texte und Bilder suchen": {
+  "en": "Hunting for copy and images in the evening",
+  "fr": "Chercher textes et images le soir",
+  "es": "Buscar textos e imágenes por la noche"
+ },
+ "Alle Produkte auf einen Blick.": {
+  "en": "All products at a glance.",
+  "fr": "Tous les produits en un coup d'œil.",
+  "es": "Todos los productos de un vistazo."
+ },
+ "Alle auf demselben Stand": {
+  "en": "Everyone on the same page",
+  "fr": "Tout le monde au même niveau",
+  "es": "Todos al mismo nivel"
+ },
+ "Alle drei Monate etwas Fertiges": {
+  "en": "Something finished every three months",
+  "fr": "Un résultat concret tous les trois mois",
+  "es": "Algo terminado cada tres meses"
+ },
+ "Alle drei Wochen etwas Benutzbares": {
+  "en": "Something usable every three weeks",
+  "fr": "Quelque chose d'utilisable toutes les trois semaines",
+  "es": "Algo utilizable cada tres semanas"
+ },
+ "Allgemeine KI versteht Ihre Fachsprache nicht verlässlich.": {
+  "en": "General-purpose AI does not reliably understand your specialist language.",
+  "fr": "L'IA généraliste ne comprend pas votre jargon de façon fiable.",
+  "es": "La IA generalista no entiende su lenguaje técnico de forma fiable."
+ },
+ "Allgemeine Warnungen": {
+  "en": "General warnings",
+  "fr": "Mises en garde générales",
+  "es": "Advertencias generales"
+ },
+ "Alter Webdesigner nicht erreichbar": {
+  "en": "Former web designer can't be reached",
+  "fr": "Ancien webdesigner injoignable",
+  "es": "El antiguo diseñador web no responde"
+ },
+ "Anfrage aus der Mail in die Liste abtippen": {
+  "en": "Retyping the enquiry from the email into the list",
+  "fr": "Recopier la demande de l'e-mail dans la liste",
+  "es": "Copiar a mano la solicitud del correo a la lista"
+ },
+ "Anfrage wird aufgenommen und wartet morgens auf Sie": {
+  "en": "The enquiry is recorded and waiting for you in the morning",
+  "fr": "La demande est enregistrée et vous attend le matin",
+  "es": "La solicitud queda registrada y le espera por la mañana"
+ },
+ "Anfragen untergehen": {
+  "en": "enquiries get lost",
+  "fr": "des demandes se perdent",
+  "es": "se pierden solicitudes"
+ },
+ "Anfragen verstreut über Mail, Telefon, Zettel": {
+  "en": "Enquiries scattered across email, phone and sticky notes",
+  "fr": "Demandes éparpillées entre e-mail, téléphone et post-it",
+  "es": "Solicitudes repartidas entre correo, teléfono y notas"
+ },
+ "Antwort am selben Tag möglich": {
+  "en": "A reply on the same day is possible",
+  "fr": "Réponse possible le jour même",
+  "es": "Respuesta posible el mismo día"
+ },
+ "Antwort nach Tagen": {
+  "en": "A reply after days",
+  "fr": "Réponse après plusieurs jours",
+  "es": "Respuesta al cabo de días"
+ },
+ "Antwort sofort, auch nachts und am Sonntag": {
+  "en": "An answer straight away, even at night and on Sundays",
+  "fr": "Réponse immédiate, même la nuit et le dimanche",
+  "es": "Respuesta inmediata, también de noche y en domingo"
+ },
+ "Auch auf Französisch, Italienisch, Englisch": {
+  "en": "Also in French, Italian and English",
+  "fr": "Aussi en français, italien et anglais",
+  "es": "También en francés, italiano e inglés"
+ },
+ "Auf Ihrer Website steht noch die Aktion vom letzten Sommer – weil niemand zuständig ist.": {
+  "en": "Your website still shows last summer's offer – because nobody is responsible for it.",
+  "fr": "Votre site affiche encore l'offre de l'été dernier – parce que personne n'en est responsable.",
+  "es": "Su web sigue mostrando la oferta del verano pasado, porque nadie se encarga."
+ },
+ "Auf dem Handy muss man zoomen": {
+  "en": "You have to zoom on a phone",
+  "fr": "Il faut zoomer sur le téléphone",
+  "es": "En el móvil hay que hacer zoom"
+ },
+ "Aus Ihren Fotos entsteht ein Clip für jedes Objekt, ohne Drehteam.": {
+  "en": "Your photos become a clip for every property, without a film crew.",
+  "fr": "Vos photos deviennent un clip pour chaque bien, sans équipe de tournage.",
+  "es": "Sus fotos se convierten en un clip para cada inmueble, sin equipo de rodaje."
+ },
+ "Aus vorhandenen Fotos, in Tagen": {
+  "en": "From existing photos, within days",
+  "fr": "À partir de photos existantes, en quelques jours",
+  "es": "A partir de fotos existentes, en pocos días"
+ },
+ "Automatische Erinnerung": {
+  "en": "Automatic reminder",
+  "fr": "Rappel automatique",
+  "es": "Recordatorio automático"
+ },
+ "Bauchgefühl": {
+  "en": "Gut feeling",
+  "fr": "Au feeling",
+  "es": "Intuición"
+ },
+ "Beispiele aus Ihrem Alltag": {
+  "en": "Examples from your everyday work",
+  "fr": "Des exemples tirés de votre quotidien",
+  "es": "Ejemplos de su día a día"
+ },
+ "Beispiele aus dem Lehrbuch": {
+  "en": "Textbook examples",
+  "fr": "Des exemples de manuel",
+  "es": "Ejemplos de manual"
+ },
+ "Beleg fotografieren statt abtippen, Mails vorsortiert, Protokoll entsteht von selbst.": {
+  "en": "Photograph receipts instead of typing them in, emails pre-sorted, minutes written automatically.",
+  "fr": "Photographier les justificatifs au lieu de les saisir, e-mails pré-triés, procès-verbal rédigé automatiquement.",
+  "es": "Fotografiar los justificantes en lugar de teclearlos, correos preclasificados y actas que se redactan solas."
+ },
+ "Belege, Mails und Protokolle erledigen Sie abends oder am Wochenende.": {
+  "en": "You deal with receipts, emails and minutes in the evening or at the weekend.",
+  "fr": "Vous traitez justificatifs, e-mails et procès-verbaux le soir ou le week-end.",
+  "es": "Se ocupa de justificantes, correos y actas por la noche o el fin de semana."
+ },
+ "Belegstapel am Sonntagabend": {
+  "en": "A pile of receipts on Sunday evening",
+  "fr": "Une pile de justificatifs le dimanche soir",
+  "es": "Un montón de justificantes el domingo por la noche"
+ },
+ "Bereit? Ein Klick, und wir reden.": {
+  "en": "Ready? One click and we'll talk.",
+  "fr": "Prêt ? Un clic et nous en parlons.",
+  "es": "¿Listo? Un clic y hablamos."
+ },
+ "Besucher abends auf Ihrer Seite sind": {
+  "en": "visitors are on your site in the evening",
+  "fr": "des visiteurs consultent votre site le soir",
+  "es": "hay visitantes en su web por la noche"
+ },
+ "Besucher sehen in Sekunden, was Sie anbieten und wie man Sie erreicht.": {
+  "en": "Visitors see within seconds what you offer and how to reach you.",
+  "fr": "Les visiteurs voient en quelques secondes ce que vous proposez et comment vous joindre.",
+  "es": "Los visitantes ven en segundos qué ofrece y cómo contactarle."
+ },
+ "Bewertungen ohne Antwort": {
+  "en": "Reviews without a reply",
+  "fr": "Avis sans réponse",
+  "es": "Reseñas sin respuesta"
+ },
+ "Bewertungen sichtbar – und Sie wissen, wie man antwortet": {
+  "en": "Reviews visible – and you know how to reply",
+  "fr": "Avis visibles – et vous savez comment y répondre",
+  "es": "Reseñas visibles, y usted sabe cómo responder"
+ },
+ "Bilder im einheitlichen Stil": {
+  "en": "Images in a consistent style",
+  "fr": "Images dans un style uniforme",
+  "es": "Imágenes con un estilo uniforme"
+ },
+ "Bilder zusammengesucht": {
+  "en": "Images gathered from here and there",
+  "fr": "Images glanées ici et là",
+  "es": "Imágenes reunidas de aquí y de allá"
+ },
+ "Da bin ich wieder.": {
+  "en": "Here I am again.",
+  "fr": "Me revoilà.",
+  "es": "Aquí estoy otra vez."
+ },
+ "Darum geht es": {
+  "en": "What it's about",
+  "fr": "De quoi il s'agit",
+  "es": "De qué se trata"
+ },
+ "Das Ergebnis": {
+  "en": "The result",
+  "fr": "Le résultat",
+  "es": "El resultado"
+ },
+ "Das Erstgespräch ist kostenlos.": {
+  "en": "The first consultation is free.",
+  "fr": "Le premier entretien est gratuit.",
+  "es": "La primera consulta es gratuita."
+ },
+ "Das Problem": {
+  "en": "The problem",
+  "fr": "Le problème",
+  "es": "El problema"
+ },
+ "Das Wissen Ihres Betriebs steckt in Ordnern und in den Köpfen einzelner Mitarbeitender.": {
+  "en": "Your company's knowledge sits in folders and in the heads of individual employees.",
+  "fr": "Le savoir de votre entreprise se trouve dans des classeurs et dans la tête de quelques collaborateurs.",
+  "es": "El conocimiento de su empresa está en carpetas y en la cabeza de algunos empleados."
+ },
+ "Das sind die Menschen hinter Helvetia Digital.": {
+  "en": "These are the people behind Helvetia Digital.",
+  "fr": "Voici les personnes derrière Helvetia Digital.",
+  "es": "Estas son las personas detrás de Helvetia Digital."
+ },
+ "Dasselbe Video in weiteren Sprachen, mit Untertiteln oder gesprochen.": {
+  "en": "The same video in more languages, with subtitles or a voice-over.",
+  "fr": "La même vidéo dans d'autres langues, sous-titrée ou doublée.",
+  "es": "El mismo vídeo en más idiomas, con subtítulos o doblado."
+ },
+ "Daten gehen zu einem fremden Anbieter": {
+  "en": "Data goes to an outside provider",
+  "fr": "Les données partent chez un prestataire externe",
+  "es": "Los datos van a un proveedor externo"
+ },
+ "Daten landen automatisch am richtigen Ort": {
+  "en": "Data lands in the right place automatically",
+  "fr": "Les données arrivent automatiquement au bon endroit",
+  "es": "Los datos llegan solos al lugar correcto"
+ },
+ "Der Betrieb biegt sich um die Software": {
+  "en": "The business bends around the software",
+  "fr": "L'entreprise se plie au logiciel",
+  "es": "La empresa se adapta al software"
+ },
+ "Der Entwurf liegt in kurzer Zeit vor, gebaut aus Ihren bisherigen Offerten und Ihren Preisen. Sie prüfen und senden.": {
+  "en": "The draft is ready in a short time, built from your previous quotes and your prices. You check and send.",
+  "fr": "Le projet est prêt en peu de temps, construit à partir de vos offres précédentes et de vos prix. Vous vérifiez et envoyez.",
+  "es": "El borrador está listo en poco tiempo, elaborado con sus presupuestos anteriores y sus precios. Usted revisa y envía."
+ },
+ "Derselbe Kunde bekommt drei Briefe": {
+  "en": "The same customer gets three letters",
+  "fr": "Le même client reçoit trois courriers",
+  "es": "El mismo cliente recibe tres cartas"
+ },
+ "Die Handgriffe laufen von selbst durch. Sie entscheiden weiterhin, Sie tippen nur nichts mehr ab.": {
+  "en": "The routine steps run by themselves. You still decide, you just stop retyping.",
+  "fr": "Les gestes répétitifs s'enchaînent tout seuls. Vous décidez toujours, vous ne recopiez plus rien.",
+  "es": "Las tareas repetitivas se ejecutan solas. Usted sigue decidiendo, pero ya no copia nada a mano."
+ },
+ "Die Software folgt Ihrem Ablauf": {
+  "en": "The software follows your workflow",
+  "fr": "Le logiciel suit votre façon de travailler",
+  "es": "El software sigue su forma de trabajar"
+ },
+ "Diese Fragen beantwortet die Website selbst. Alles andere landet mit Name und Nummer bei Ihnen.": {
+  "en": "The website answers these questions itself. Everything else reaches you with a name and number.",
+  "fr": "Le site répond lui-même à ces questions. Tout le reste vous parvient avec nom et numéro.",
+  "es": "La web responde sola a estas preguntas. Todo lo demás le llega con nombre y teléfono."
+ },
+ "Diese fünf Punkte schauen wir an.": {
+  "en": "These are the five points we look at.",
+  "fr": "Voici les cinq points que nous examinons.",
+  "es": "Estos son los cinco puntos que revisamos."
+ },
+ "Doppelte erkannt und zusammengelegt": {
+  "en": "Duplicates detected and merged",
+  "fr": "Doublons détectés et fusionnés",
+  "es": "Duplicados detectados y unificados"
+ },
+ "Drehtermin, Team, Wartezeit": {
+  "en": "Shooting date, crew, waiting time",
+  "fr": "Date de tournage, équipe, attente",
+  "es": "Fecha de rodaje, equipo, espera"
+ },
+ "Drei Wege zu mehr Anfragen.": {
+  "en": "Three ways to get more enquiries.",
+  "fr": "Trois façons d'obtenir plus de demandes.",
+  "es": "Tres formas de conseguir más solicitudes."
+ },
+ "Ehrlich gesagt:": {
+  "en": "To be honest:",
+  "fr": "En toute franchise :",
+  "es": "Con sinceridad:"
+ },
+ "Ein Beitrag pro Woche": {
+  "en": "One post a week",
+  "fr": "Une publication par semaine",
+  "es": "Una publicación a la semana"
+ },
+ "Ein Bestand, eine Struktur": {
+  "en": "One dataset, one structure",
+  "fr": "Une seule base, une seule structure",
+  "es": "Una sola base, una sola estructura"
+ },
+ "Ein Fahrplan mit Reihenfolge": {
+  "en": "A roadmap with a clear order",
+  "fr": "Une feuille de route ordonnée",
+  "es": "Una hoja de ruta con un orden claro"
+ },
+ "Ein Fahrplan über zwölf Monate, ein Ansprechpartner, ein festes Monatsbudget.": {
+  "en": "A roadmap over twelve months, one contact person, one fixed monthly budget.",
+  "fr": "Une feuille de route sur douze mois, un interlocuteur, un budget mensuel fixe.",
+  "es": "Una hoja de ruta de doce meses, un interlocutor y un presupuesto mensual fijo."
+ },
+ "Ein Format": {
+  "en": "One format",
+  "fr": "Un seul format",
+  "es": "Un solo formato"
+ },
+ "Ein Modell, das Ihre Begriffe kennt und im Ton Ihres Betriebs schreibt.": {
+  "en": "A model that knows your terms and writes in your company's tone.",
+  "fr": "Un modèle qui connaît vos termes et écrit dans le ton de votre entreprise.",
+  "es": "Un modelo que conoce sus términos y escribe con el tono de su empresa."
+ },
+ "Ein Videodreh lohnt sich nur fürs Vorzeigeobjekt – alle anderen bleiben bei Fotos.": {
+  "en": "A video shoot only pays off for the showpiece property – all the others stay with photos.",
+  "fr": "Un tournage ne vaut la peine que pour le bien phare – tous les autres en restent aux photos.",
+  "es": "Un rodaje solo compensa para el inmueble estrella; todos los demás se quedan con fotos."
+ },
+ "Ein einheitlicher Stil": {
+  "en": "One consistent style",
+  "fr": "Un style uniforme",
+  "es": "Un estilo uniforme"
+ },
+ "Ein halber Tag an Ihren eigenen Aufgaben. Alle gehen mit drei Dingen raus, die sie am Montag anwenden.": {
+  "en": "Half a day on your own tasks. Everyone leaves with three things they can use on Monday.",
+  "fr": "Une demi-journée sur vos propres tâches. Chacun repart avec trois choses à appliquer dès lundi.",
+  "es": "Medio día con sus propias tareas. Todos se llevan tres cosas para aplicar el lunes."
+ },
+ "Ein langes Video, wenige Aufrufe": {
+  "en": "One long video, few views",
+  "fr": "Une longue vidéo, peu de vues",
+  "es": "Un vídeo largo, pocas visualizaciones"
+ },
+ "Ein sauberer Bestand, auf dem alles Weitere aufbauen kann.": {
+  "en": "A clean dataset that everything else can build on.",
+  "fr": "Une base propre sur laquelle tout le reste peut s'appuyer.",
+  "es": "Una base limpia sobre la que construir todo lo demás."
+ },
+ "Eine Anwendung, die genau Ihren Betrieb abbildet. Quellcode und Daten gehören Ihnen.": {
+  "en": "An application that mirrors your business exactly. Source code and data belong to you.",
+  "fr": "Une application qui reflète exactement votre entreprise. Le code source et les données vous appartiennent.",
+  "es": "Una aplicación que refleja exactamente su empresa. El código fuente y los datos son suyos."
+ },
+ "Eine Frage, eine Antwort mit Quelle": {
+  "en": "One question, one answer with its source",
+  "fr": "Une question, une réponse avec sa source",
+  "es": "Una pregunta, una respuesta con su fuente"
+ },
+ "Eine Offerte dauert Tage – und manche Anfragen beantworten Sie aus Zeitmangel gar nicht.": {
+  "en": "A quote takes days – and for lack of time you don't answer some enquiries at all.",
+  "fr": "Une offre prend des jours – et faute de temps, vous ne répondez pas du tout à certaines demandes.",
+  "es": "Un presupuesto tarda días, y por falta de tiempo algunas solicitudes se quedan sin respuesta."
+ },
+ "Eine feste Ansprechperson": {
+  "en": "One dedicated contact person",
+  "fr": "Un interlocuteur attitré",
+  "es": "Una persona de contacto fija"
+ },
+ "Einige im Team nutzen KI täglich, andere gar nicht – und niemand weiss, was erlaubt ist.": {
+  "en": "Some of the team use AI every day, others not at all – and nobody knows what is allowed.",
+  "fr": "Certains utilisent l'IA tous les jours, d'autres pas du tout – et personne ne sait ce qui est permis.",
+  "es": "Algunos del equipo usan la IA a diario, otros nada, y nadie sabe qué está permitido."
+ },
+ "Einzelaufträge ohne Zusammenhang": {
+  "en": "One-off jobs with no connection",
+  "fr": "Des mandats isolés sans lien entre eux",
+  "es": "Encargos sueltos sin relación entre sí"
+ },
+ "Erinnerung geht von selbst raus": {
+  "en": "The reminder goes out by itself",
+  "fr": "Le rappel part tout seul",
+  "es": "El recordatorio se envía solo"
+ },
+ "Fachbegriffe werden falsch verstanden": {
+  "en": "Technical terms are misunderstood",
+  "fr": "Les termes techniques sont mal compris",
+  "es": "Los términos técnicos se malinterpretan"
+ },
+ "Fachsprache sitzt": {
+  "en": "Specialist language spot on",
+  "fr": "Le jargon est maîtrisé",
+  "es": "El lenguaje técnico es el correcto"
+ },
+ "Fertige Texte, die ein Kunde versteht": {
+  "en": "Finished copy that a customer understands",
+  "fr": "Des textes finis qu'un client comprend",
+  "es": "Textos terminados que un cliente entiende"
+ },
+ "Fertiger Entwurf zum Prüfen": {
+  "en": "A finished draft to check",
+  "fr": "Un projet fini à vérifier",
+  "es": "Un borrador terminado para revisar"
+ },
+ "Fester Rhythmus, jeden Monat": {
+  "en": "A fixed rhythm, every month",
+  "fr": "Un rythme fixe, chaque mois",
+  "es": "Un ritmo fijo, cada mes"
+ },
+ "Foto machen, bestätigen, erledigt": {
+  "en": "Take a photo, confirm, done",
+  "fr": "Prendre une photo, confirmer, terminé",
+  "es": "Hacer una foto, confirmar y listo"
+ },
+ "Fotos, Leistungen und Beschreibung hinterlegt": {
+  "en": "Photos, services and description added",
+  "fr": "Photos, prestations et description renseignées",
+  "es": "Fotos, servicios y descripción completados"
+ },
+ "Frage um 22 Uhr bleibt unbeantwortet": {
+  "en": "A question at 10 pm goes unanswered",
+  "fr": "Une question à 22 h reste sans réponse",
+  "es": "Una pregunta a las 22 h queda sin respuesta"
+ },
+ "Freier Termin bleibt leer": {
+  "en": "A free slot stays empty",
+  "fr": "Un créneau libre reste vide",
+  "es": "Un hueco libre se queda vacío"
+ },
+ "Fünf Baustellen, fünf Dienstleister – und niemand hat das Ganze im Blick.": {
+  "en": "Five projects, five suppliers – and nobody keeps an eye on the whole.",
+  "fr": "Cinq chantiers, cinq prestataires – et personne n'a la vue d'ensemble.",
+  "es": "Cinco frentes, cinco proveedores, y nadie tiene la visión de conjunto."
+ },
+ "Für Anfragen, die keinen Feierabend kennen.": {
+  "en": "For enquiries that don't keep office hours.",
+  "fr": "Pour les demandes qui ne connaissent pas d'horaires.",
+  "es": "Para las solicitudes que no entienden de horarios."
+ },
+ "Gefunden werden, wo Ihre Kunden suchen.": {
+  "en": "Be found where your customers search.",
+  "fr": "Être trouvé là où vos clients cherchent.",
+  "es": "Que le encuentren donde buscan sus clientes."
+ },
+ "Genauer erklärt": {
+  "en": "Explained in more detail",
+  "fr": "Expliqué plus en détail",
+  "es": "Explicado con más detalle"
+ },
+ "Gesammelt an einem Ort": {
+  "en": "Collected in one place",
+  "fr": "Rassemblées en un seul endroit",
+  "es": "Reunidas en un solo lugar"
+ },
+ "Grüezi! Ich bin Kompi und zeige Ihnen den Weg.": {
+  "en": "Hello! I'm Kompi and I'll show you the way.",
+  "fr": "Bonjour ! Je suis Kompi et je vous montre le chemin.",
+  "es": "¡Hola! Soy Kompi y le muestro el camino."
+ },
+ "Handyfoto mit Blitz": {
+  "en": "Phone photo with flash",
+  "fr": "Photo au téléphone avec flash",
+  "es": "Foto de móvil con flash"
+ },
+ "Hier sehen Sie, was wir für Sie tun.": {
+  "en": "Here you can see what we do for you.",
+  "fr": "Voici ce que nous faisons pour vous.",
+  "es": "Aquí ve lo que hacemos por usted."
+ },
+ "Ihnen Anrufe durchrutschen": {
+  "en": "calls slip through",
+  "fr": "des appels vous échappent",
+  "es": "se le escapan llamadas"
+ },
+ "Ihnen die Zeit fehlt": {
+  "en": "you lack the time",
+  "fr": "le temps vous manque",
+  "es": "le falta tiempo"
+ },
+ "Ihr Ablauf besonders ist": {
+  "en": "your workflow is unusual",
+  "fr": "votre façon de travailler est particulière",
+  "es": "su forma de trabajar es particular"
+ },
+ "Ihr Betrieb liegt auf dem Startbildschirm: buchen, bestellen, Punkte sammeln – und Sie erreichen Ihre Kunden mit einer Nachricht.": {
+  "en": "Your business sits on the home screen: book, order, collect points – and you reach your customers with a message.",
+  "fr": "Votre entreprise est sur l'écran d'accueil : réserver, commander, cumuler des points – et vous joignez vos clients par un message.",
+  "es": "Su negocio está en la pantalla de inicio: reservar, pedir, acumular puntos, y usted llega a sus clientes con un mensaje."
+ },
+ "Ihr Eintrag stimmt, zeigt Bilder und Leistungen, und führt direkt zu Anruf und Route.": {
+  "en": "Your listing is correct, shows photos and services, and leads straight to a call and directions.",
+  "fr": "Votre fiche est correcte, montre photos et prestations, et mène directement à l'appel et à l'itinéraire.",
+  "es": "Su ficha es correcta, muestra fotos y servicios, y lleva directamente a la llamada y a la ruta."
+ },
+ "Ihr Team Daten von einem Programm ins andere überträgt": {
+  "en": "your team copies data from one program to another",
+  "fr": "votre équipe recopie des données d'un programme à l'autre",
+  "es": "su equipo pasa datos de un programa a otro"
+ },
+ "Ihr Team KI ausprobiert": {
+  "en": "your team is trying out AI",
+  "fr": "votre équipe teste l'IA",
+  "es": "su equipo está probando la IA"
+ },
+ "Ihr Team beantwortet jeden Tag dieselben fünf Fragen – am Telefon, mitten in der Arbeit.": {
+  "en": "Your team answers the same five questions every day – on the phone, in the middle of work.",
+  "fr": "Votre équipe répond chaque jour aux cinq mêmes questions – au téléphone, en plein travail.",
+  "es": "Su equipo responde cada día a las mismas cinco preguntas, por teléfono y en pleno trabajo."
+ },
+ "Ihr Team neugierig, aber unsicher ist": {
+  "en": "your team is curious but unsure",
+  "fr": "votre équipe est curieuse mais hésitante",
+  "es": "su equipo tiene curiosidad pero dudas"
+ },
+ "Ihr Telefon während der Arbeit klingelt": {
+  "en": "your phone rings while you work",
+  "fr": "votre téléphone sonne pendant le travail",
+  "es": "su teléfono suena mientras trabaja"
+ },
+ "Ihr Treuhänder Unterlagen zu spät oder unvollständig bekommt": {
+  "en": "your accountant gets documents late or incomplete",
+  "fr": "votre fiduciaire reçoit les documents en retard ou incomplets",
+  "es": "su gestor recibe los documentos tarde o incompletos"
+ },
+ "Ihr Video ist gut – aber ein Teil Ihrer Kunden versteht die Sprache nicht.": {
+  "en": "Your video is good – but some of your customers don't understand the language.",
+  "fr": "Votre vidéo est bonne – mais une partie de vos clients ne comprend pas la langue.",
+  "es": "Su vídeo es bueno, pero parte de sus clientes no entiende el idioma."
+ },
+ "Ihr früherer Webdesigner nicht mehr erreichbar ist": {
+  "en": "your former web designer can no longer be reached",
+  "fr": "votre ancien webdesigner n'est plus joignable",
+  "es": "su antiguo diseñador web ya no responde"
+ },
+ "Ihr letzter Beitrag ist Monate alt – wer nachschaut, fragt sich, ob es Sie noch gibt.": {
+  "en": "Your last post is months old – anyone who checks wonders whether you are still in business.",
+  "fr": "Votre dernière publication date de plusieurs mois – qui regarde se demande si vous existez encore.",
+  "es": "Su última publicación tiene meses; quien la ve se pregunta si sigue en activo."
+ },
+ "Ihre Bilder zusammen unruhig wirken": {
+  "en": "your images look restless side by side",
+  "fr": "vos images manquent d'unité côte à côte",
+  "es": "sus imágenes no encajan entre sí"
+ },
+ "Ihre Branche eine sehr eigene Sprache hat": {
+  "en": "your industry has a language all of its own",
+  "fr": "votre secteur a un langage bien à lui",
+  "es": "su sector tiene un lenguaje muy propio"
+ },
+ "Ihre Daten sind bei uns gut aufgehoben.": {
+  "en": "Your data is in good hands with us.",
+  "fr": "Vos données sont entre de bonnes mains chez nous.",
+  "es": "Sus datos están en buenas manos con nosotros."
+ },
+ "Ihre Daten über Jahre gewachsen sind": {
+  "en": "your data has grown over the years",
+  "fr": "vos données se sont accumulées au fil des ans",
+  "es": "sus datos han ido creciendo con los años"
+ },
+ "Ihre Inserate in der Masse untergehen": {
+  "en": "your listings get lost in the crowd",
+  "fr": "vos annonces se perdent dans la masse",
+  "es": "sus anuncios se pierden entre los demás"
+ },
+ "Ihre Kunden aus der Umgebung kommen": {
+  "en": "your customers come from the local area",
+  "fr": "vos clients viennent des environs",
+  "es": "sus clientes vienen de la zona"
+ },
+ "Ihre Kunden aus mehreren Sprachregionen kommen": {
+  "en": "your customers come from several language regions",
+  "fr": "vos clients viennent de plusieurs régions linguistiques",
+  "es": "sus clientes hablan varios idiomas"
+ },
+ "Ihre Kunden regelmässig wiederkommen": {
+  "en": "your customers come back regularly",
+  "fr": "vos clients reviennent régulièrement",
+  "es": "sus clientes vuelven con regularidad"
+ },
+ "Ihre Kundendaten liegen in vielen Listen – derselbe Kunde in vier Schreibweisen.": {
+  "en": "Your customer data is spread across many lists – the same customer spelled four different ways.",
+  "fr": "Vos données clients sont réparties dans de nombreuses listes – le même client écrit de quatre façons.",
+  "es": "Sus datos de clientes están repartidos en muchas listas: el mismo cliente escrito de cuatro maneras."
+ },
+ "Ihre Mitarbeitenden nutzen längst KI-Werkzeuge – nur weiss niemand, welche und mit welchen Daten.": {
+  "en": "Your employees have long been using AI tools – only nobody knows which ones or with what data.",
+  "fr": "Vos collaborateurs utilisent depuis longtemps des outils d'IA – mais personne ne sait lesquels ni avec quelles données.",
+  "es": "Sus empleados usan herramientas de IA desde hace tiempo, pero nadie sabe cuáles ni con qué datos."
+ },
+ "Ihre Mitarbeitenden unterwegs etwas erfassen": {
+  "en": "your employees record things on the move",
+  "fr": "vos collaborateurs saisissent des données en déplacement",
+  "es": "sus empleados registran datos sobre la marcha"
+ },
+ "Ihre Offerten sich zu grossen Teilen ähneln": {
+  "en": "your quotes are largely similar",
+  "fr": "vos offres se ressemblent en grande partie",
+  "es": "sus presupuestos se parecen en gran parte"
+ },
+ "Ihre Produkte sind gut – die Fotos stammen aus fünf verschiedenen Jahren.": {
+  "en": "Your products are good – the photos come from five different years.",
+  "fr": "Vos produits sont bons – les photos datent de cinq années différentes.",
+  "es": "Sus productos son buenos, pero las fotos son de cinco años distintos."
+ },
+ "Ihre Seite älter als ein paar Jahre ist": {
+  "en": "your site is more than a few years old",
+  "fr": "votre site a plus de quelques années",
+  "es": "su web tiene más de unos años"
+ },
+ "Ihre Software passt nicht zu Ihrem Ablauf – also arbeiten alle mit Excel drumherum.": {
+  "en": "Your software doesn't fit your workflow – so everyone works around it in Excel.",
+  "fr": "Votre logiciel ne correspond pas à votre façon de travailler – alors tout le monde bricole avec Excel.",
+  "es": "Su software no encaja con su forma de trabajar, así que todos lo suplen con Excel."
+ },
+ "Ihre Stammkunden kommen immer wieder – aber Sie haben keinen direkten Draht zu ihnen.": {
+  "en": "Your regulars keep coming back – but you have no direct line to them.",
+  "fr": "Vos habitués reviennent sans cesse – mais vous n'avez aucun lien direct avec eux.",
+  "es": "Sus clientes habituales vuelven una y otra vez, pero usted no tiene un canal directo con ellos."
+ },
+ "Ihre Website ist da – aber auf dem Handy findet niemand, was er sucht.": {
+  "en": "Your website exists – but on a phone nobody finds what they are looking for.",
+  "fr": "Votre site existe – mais sur téléphone, personne ne trouve ce qu'il cherche.",
+  "es": "Su web existe, pero en el móvil nadie encuentra lo que busca."
+ },
+ "Ihre Website mehrsprachig ist, Ihr Video aber nicht": {
+  "en": "your website is multilingual but your video is not",
+  "fr": "votre site est multilingue, mais pas votre vidéo",
+  "es": "su web está en varios idiomas, pero su vídeo no"
+ },
+ "Ihre Website: Der erste Eindruck zählt.": {
+  "en": "Your website: the first impression counts.",
+  "fr": "Votre site : la première impression compte.",
+  "es": "Su web: la primera impresión cuenta."
+ },
+ "Ihre jetzige Seite Ihr Angebot nicht erklärt": {
+  "en": "your current site doesn't explain what you offer",
+  "fr": "votre site actuel n'explique pas votre offre",
+  "es": "su web actual no explica lo que ofrece"
+ },
+ "Im Abo enthalten, innert zwei Werktagen": {
+  "en": "Included in the plan, within two working days",
+  "fr": "Compris dans l'abonnement, sous deux jours ouvrables",
+  "es": "Incluido en la cuota, en dos días laborables"
+ },
+ "Impressum und Datenschutz lückenhaft": {
+  "en": "Legal notice and privacy policy incomplete",
+  "fr": "Mentions légales et protection des données lacunaires",
+  "es": "Aviso legal y privacidad incompletos"
+ },
+ "In Ihrem langen Video stecken zwanzig gute Momente – gesehen hat sie fast niemand.": {
+  "en": "Your long video contains twenty good moments – hardly anyone has seen them.",
+  "fr": "Votre longue vidéo contient vingt bons moments – presque personne ne les a vus.",
+  "es": "Su vídeo largo tiene veinte buenos momentos, y casi nadie los ha visto."
+ },
+ "In den meisten Fällen reicht der Wissensassistent – das klären wir, bevor Sie etwas kaufen.": {
+  "en": "In most cases the knowledge assistant is enough – we clarify that before you buy anything.",
+  "fr": "Dans la plupart des cas, l'assistant de connaissances suffit – nous le clarifions avant tout achat.",
+  "es": "En la mayoría de los casos basta con el asistente de conocimiento; lo aclaramos antes de que compre nada."
+ },
+ "In der Sitzung mitschreiben": {
+  "en": "Taking notes during the meeting",
+  "fr": "Prendre des notes pendant la séance",
+  "es": "Tomar notas durante la reunión"
+ },
+ "In vier Schritten sind Sie online.": {
+  "en": "You are online in four steps.",
+  "fr": "En quatre étapes, vous êtes en ligne.",
+  "es": "En cuatro pasos está en línea."
+ },
+ "Jede Anfrage wird von Hand abgetippt, kopiert und nachgefasst – immer gleich, jeden Tag.": {
+  "en": "Every enquiry is retyped, copied and followed up by hand – the same way, every day.",
+  "fr": "Chaque demande est recopiée, dupliquée et relancée à la main – toujours pareil, chaque jour.",
+  "es": "Cada solicitud se teclea, se copia y se sigue a mano: siempre igual, cada día."
+ },
+ "Jede Offerte bei null anfangen": {
+  "en": "Starting every quote from scratch",
+  "fr": "Repartir de zéro pour chaque offre",
+  "es": "Empezar cada presupuesto desde cero"
+ },
+ "Jede und jeder findet es selbst": {
+  "en": "Everyone finds it themselves",
+  "fr": "Chacun le trouve par lui-même",
+  "es": "Cada uno lo encuentra por sí mismo"
+ },
+ "Jede Änderung kostet extra und dauert Wochen": {
+  "en": "Every change costs extra and takes weeks",
+  "fr": "Chaque modification coûte en plus et prend des semaines",
+  "es": "Cada cambio se cobra aparte y tarda semanas"
+ },
+ "Jeden Monat acht Beiträge und ein Newsletter. Sie geben nur noch frei.": {
+  "en": "Eight posts and one newsletter every month. You only approve.",
+  "fr": "Huit publications et une newsletter chaque mois. Vous n'avez plus qu'à valider.",
+  "es": "Ocho publicaciones y un boletín cada mes. Usted solo aprueba."
+ },
+ "Jeder Anruf angenommen, auch abends und samstags": {
+  "en": "Every call answered, including evenings and Saturdays",
+  "fr": "Chaque appel pris, même le soir et le samedi",
+  "es": "Todas las llamadas atendidas, también por la tarde y los sábados"
+ },
+ "Jeder Anruf wird angenommen, der Termin steht im Kalender, Sie bekommen eine Zusammenfassung.": {
+  "en": "Every call is answered, the appointment is in the calendar and you receive a summary.",
+  "fr": "Chaque appel est pris, le rendez-vous est dans l'agenda et vous recevez un résumé.",
+  "es": "Todas las llamadas se atienden, la cita queda en el calendario y usted recibe un resumen."
+ },
+ "Jeder Schritt ist nachvollziehbar": {
+  "en": "Every step can be traced",
+  "fr": "Chaque étape est traçable",
+  "es": "Cada paso queda registrado"
+ },
+ "Jeder Text muss nachbearbeitet werden": {
+  "en": "Every text has to be reworked",
+  "fr": "Chaque texte doit être retravaillé",
+  "es": "Cada texto hay que retocarlo"
+ },
+ "Jeder probiert für sich": {
+  "en": "Everyone experiments on their own",
+  "fr": "Chacun essaie dans son coin",
+  "es": "Cada uno prueba por su cuenta"
+ },
+ "Jedes Bild mit anderem Licht und Hintergrund": {
+  "en": "Every image with different light and background",
+  "fr": "Chaque image avec une lumière et un fond différents",
+  "es": "Cada imagen con una luz y un fondo distintos"
+ },
+ "Kann vollständig in Ihrem Haus laufen": {
+  "en": "Can run entirely on your own premises",
+  "fr": "Peut fonctionner entièrement chez vous",
+  "es": "Puede funcionar por completo en sus instalaciones"
+ },
+ "Kein Bild, keine Leistungen": {
+  "en": "No photo, no services",
+  "fr": "Pas de photo, pas de prestations",
+  "es": "Sin foto, sin servicios"
+ },
+ "Kein neuer Dreh nötig": {
+  "en": "No new shoot needed",
+  "fr": "Aucun nouveau tournage nécessaire",
+  "es": "No hace falta un nuevo rodaje"
+ },
+ "Kein Überblick, was ankommt": {
+  "en": "No idea what resonates",
+  "fr": "Aucune idée de ce qui plaît",
+  "es": "Sin saber qué funciona"
+ },
+ "Keine Lizenz pro Kopf": {
+  "en": "No licence per user",
+  "fr": "Pas de licence par utilisateur",
+  "es": "Sin licencia por usuario"
+ },
+ "Klar, was geht und was nicht": {
+  "en": "Clear on what is allowed and what is not",
+  "fr": "On sait ce qui est permis et ce qui ne l'est pas",
+  "es": "Claro qué se puede y qué no"
+ },
+ "Klare Preise, kein Kleingedrucktes.": {
+  "en": "Clear prices, no small print.",
+  "fr": "Des prix clairs, sans petits caractères.",
+  "es": "Precios claros, sin letra pequeña."
+ },
+ "Klare Regel auf einer Seite": {
+  "en": "A clear rule on one page",
+  "fr": "Une règle claire sur une page",
+  "es": "Una norma clara en una página"
+ },
+ "Klares Formular, Anfragen kommen geordnet an": {
+  "en": "A clear form, enquiries arrive in order",
+  "fr": "Un formulaire clair, les demandes arrivent en ordre",
+  "es": "Un formulario claro, las solicitudes llegan ordenadas"
+ },
+ "Klein anfangen: Hier steigen die meisten ein.": {
+  "en": "Start small: this is where most people begin.",
+  "fr": "Commencer petit : c'est ici que la plupart débutent.",
+  "es": "Empezar por poco: aquí empieza la mayoría."
+ },
+ "Kommen Ihre Kunden nur einmal im Jahr, reicht eine gute Website – dann sagen wir das auch.": {
+  "en": "If your customers only come once a year, a good website is enough – and we will tell you so.",
+  "fr": "Si vos clients ne viennent qu'une fois par an, un bon site suffit – et nous vous le disons.",
+  "es": "Si sus clientes solo vienen una vez al año, basta con una buena web, y se lo diremos."
+ },
+ "Kompi ausblenden": {
+  "en": "Hide Kompi",
+  "fr": "Masquer Kompi",
+  "es": "Ocultar a Kompi"
+ },
+ "Kompi einblenden": {
+  "en": "Show Kompi",
+  "fr": "Afficher Kompi",
+  "es": "Mostrar a Kompi"
+ },
+ "Konkrete Massnahmenliste": {
+  "en": "A concrete list of measures",
+  "fr": "Une liste concrète de mesures",
+  "es": "Una lista concreta de medidas"
+ },
+ "Kostenlos: Wir prüfen Ihre Website.": {
+  "en": "Free of charge: we check your website.",
+  "fr": "Gratuit : nous analysons votre site.",
+  "es": "Gratis: revisamos su web."
+ },
+ "Kundendaten in Gratis-Werkzeugen": {
+  "en": "Customer data in free tools",
+  "fr": "Des données clients dans des outils gratuits",
+  "es": "Datos de clientes en herramientas gratuitas"
+ },
+ "Kurz gesagt: links das Problem, rechts das Ergebnis.": {
+  "en": "In short: the problem on the left, the result on the right.",
+  "fr": "En bref : le problème à gauche, le résultat à droite.",
+  "es": "En resumen: el problema a la izquierda, el resultado a la derecha."
+ },
+ "Kurze Nachricht nach jedem Anruf, lesen wenn es passt": {
+  "en": "A short message after every call, read it when it suits you",
+  "fr": "Un court message après chaque appel, à lire quand cela vous convient",
+  "es": "Un mensaje breve tras cada llamada, para leerlo cuando le venga bien"
+ },
+ "Kurzer Monatsbericht": {
+  "en": "A short monthly report",
+  "fr": "Un bref rapport mensuel",
+  "es": "Un breve informe mensual"
+ },
+ "Leere Unterseiten, Stichworte statt Text": {
+  "en": "Empty subpages, keywords instead of copy",
+  "fr": "Sous-pages vides, mots-clés au lieu de textes",
+  "es": "Subpáginas vacías, palabras sueltas en lugar de texto"
+ },
+ "Lesbar und bedienbar mit einem Daumen": {
+  "en": "Readable and usable with one thumb",
+  "fr": "Lisible et utilisable d'un seul pouce",
+  "es": "Legible y manejable con un solo pulgar"
+ },
+ "Liste aller Werkzeuge mit Ampel": {
+  "en": "A list of all tools with a traffic-light rating",
+  "fr": "Liste de tous les outils avec feu tricolore",
+  "es": "Lista de todas las herramientas con semáforo"
+ },
+ "Live in rund vier Wochen": {
+  "en": "Live in around four weeks",
+  "fr": "En ligne en quatre semaines environ",
+  "es": "En línea en unas cuatro semanas"
+ },
+ "Lizenzgebühr pro Mitarbeitenden": {
+  "en": "Licence fee per employee",
+  "fr": "Licence par collaborateur",
+  "es": "Licencia por empleado"
+ },
+ "Lücken sind markiert": {
+  "en": "Gaps are flagged",
+  "fr": "Les lacunes sont signalées",
+  "es": "Los huecos quedan marcados"
+ },
+ "Lücken werden geraten": {
+  "en": "Gaps are guessed",
+  "fr": "Les lacunes sont devinées",
+  "es": "Los huecos se rellenan a ojo"
+ },
+ "Man fragt in normaler Sprache und bekommt die Antwort – mit Angabe, in welchem Dokument sie steht.": {
+  "en": "You ask in plain language and get the answer – with the document it comes from.",
+  "fr": "On pose la question en langage courant et on obtient la réponse – avec le document d'où elle vient.",
+  "es": "Se pregunta en lenguaje normal y se obtiene la respuesta, con el documento del que procede."
+ },
+ "Mitten aus der Arbeit gerissen": {
+  "en": "Pulled out of the middle of your work",
+  "fr": "Interrompu en plein travail",
+  "es": "Interrumpido en pleno trabajo"
+ },
+ "Monatelang warten, dann die Überraschung": {
+  "en": "Waiting for months, then the surprise",
+  "fr": "Des mois d'attente, puis la surprise",
+  "es": "Meses de espera y luego la sorpresa"
+ },
+ "Monatsbericht mit Zahlen": {
+  "en": "A monthly report with figures",
+  "fr": "Un rapport mensuel chiffré",
+  "es": "Informe mensual con cifras"
+ },
+ "Nachbestellen im gleichen Stil, jederzeit": {
+  "en": "Reorder in the same style at any time",
+  "fr": "Recommander dans le même style, à tout moment",
+  "es": "Volver a pedir con el mismo estilo cuando quiera"
+ },
+ "Nachfassen geht vergessen": {
+  "en": "Follow-ups get forgotten",
+  "fr": "Les relances passent à la trappe",
+  "es": "Los seguimientos se olvidan"
+ },
+ "Nachfassen wird vergessen": {
+  "en": "Following up is forgotten",
+  "fr": "La relance est oubliée",
+  "es": "El seguimiento se olvida"
+ },
+ "Neuer Dreh für jede Sprache": {
+  "en": "A new shoot for every language",
+  "fr": "Un nouveau tournage pour chaque langue",
+  "es": "Un rodaje nuevo para cada idioma"
+ },
+ "Neues Produkt = neuer Fototermin": {
+  "en": "New product = new photo shoot",
+  "fr": "Nouveau produit = nouvelle séance photo",
+  "es": "Producto nuevo = nueva sesión de fotos"
+ },
+ "Niemand weiss, ob es eine Sicherung gibt": {
+  "en": "Nobody knows whether there is a backup",
+  "fr": "Personne ne sait s'il existe une sauvegarde",
+  "es": "Nadie sabe si hay copia de seguridad"
+ },
+ "Niemand weiss, was genutzt wird": {
+  "en": "Nobody knows what is being used",
+  "fr": "Personne ne sait ce qui est utilisé",
+  "es": "Nadie sabe qué se está usando"
+ },
+ "Niemand weiss, wo eine Anfrage steht": {
+  "en": "Nobody knows where an enquiry stands",
+  "fr": "Personne ne sait où en est une demande",
+  "es": "Nadie sabe en qué punto está una solicitud"
+ },
+ "Noch Fragen? Hier stehen die häufigsten.": {
+  "en": "Any questions? The most common ones are here.",
+  "fr": "Des questions ? Voici les plus fréquentes.",
+  "es": "¿Dudas? Aquí están las más frecuentes."
+ },
+ "Nur eine Mailadresse irgendwo unten": {
+  "en": "Just an email address somewhere at the bottom",
+  "fr": "Juste une adresse e-mail quelque part en bas",
+  "es": "Solo una dirección de correo en algún lugar al final"
+ },
+ "Ohne Ton unverständlich": {
+  "en": "Makes no sense without sound",
+  "fr": "Incompréhensible sans le son",
+  "es": "Incomprensible sin sonido"
+ },
+ "Papierkram Ihre Freizeit frisst": {
+  "en": "paperwork eats up your free time",
+  "fr": "la paperasse dévore votre temps libre",
+  "es": "el papeleo se come su tiempo libre"
+ },
+ "Passend für Instagram, Website und Inserat": {
+  "en": "Ready for Instagram, website and listing",
+  "fr": "Adapté à Instagram, au site et à l'annonce",
+  "es": "Adaptado a Instagram, la web y el anuncio"
+ },
+ "Passt eine fertige Software zu Ihnen, empfehlen wir die.": {
+  "en": "If an off-the-shelf product suits you, we recommend it.",
+  "fr": "Si un logiciel existant vous convient, nous vous le recommandons.",
+  "es": "Si un programa ya existente le sirve, se lo recomendamos."
+ },
+ "Passt zu Ihnen, wenn …": {
+  "en": "A good fit if …",
+  "fr": "Fait pour vous si …",
+  "es": "Es para usted si …"
+ },
+ "Planbares Monatsbudget": {
+  "en": "A predictable monthly budget",
+  "fr": "Un budget mensuel prévisible",
+  "es": "Un presupuesto mensual previsible"
+ },
+ "Posteingang von Hand sortieren": {
+  "en": "Sorting the inbox by hand",
+  "fr": "Trier la boîte de réception à la main",
+  "es": "Ordenar la bandeja de entrada a mano"
+ },
+ "Posten, „wenn mal Zeit ist“": {
+  "en": "Posting “when there's time”",
+  "fr": "Publier « quand on a le temps »",
+  "es": "Publicar «cuando haya tiempo»"
+ },
+ "Probieren Sie es aus – drücken Sie Start.": {
+  "en": "Try it out – press Start.",
+  "fr": "Essayez – appuyez sur Démarrer.",
+  "es": "Pruébelo: pulse Iniciar."
+ },
+ "Produkte ansehen": {
+  "en": "View products",
+  "fr": "Voir les produits",
+  "es": "Ver productos"
+ },
+ "Projekt liegt, weil Material fehlt": {
+  "en": "Project stalled because material is missing",
+  "fr": "Projet à l'arrêt faute de contenu",
+  "es": "Proyecto parado porque falta material"
+ },
+ "Protokoll mit Aufgabenliste liegt bereit": {
+  "en": "Minutes with a task list are ready",
+  "fr": "Le procès-verbal avec liste de tâches est prêt",
+  "es": "El acta con lista de tareas está lista"
+ },
+ "Push-Nachricht an Ihre Stammkunden": {
+  "en": "Push notification to your regulars",
+  "fr": "Notification push à vos habitués",
+  "es": "Notificación push a sus clientes habituales"
+ },
+ "Rapporte auf Zetteln, abends abtippen": {
+  "en": "Reports on slips of paper, typed up in the evening",
+  "fr": "Rapports sur papier, recopiés le soir",
+  "es": "Partes en papel, pasados a limpio por la noche"
+ },
+ "Rechtlich sauber umgesetzt": {
+  "en": "Legally sound",
+  "fr": "Conforme sur le plan juridique",
+  "es": "Correcto desde el punto de vista legal"
+ },
+ "Regelmässig gesichert und überwacht": {
+  "en": "Backed up and monitored regularly",
+  "fr": "Sauvegardé et surveillé régulièrement",
+  "es": "Con copias de seguridad y supervisión periódicas"
+ },
+ "Rund dreissig kurze Clips im Monat, laufend veröffentlicht auf TikTok, Reels und Shorts.": {
+  "en": "Around thirty short clips a month, published continuously on TikTok, Reels and Shorts.",
+  "fr": "Une trentaine de clips courts par mois, publiés en continu sur TikTok, Reels et Shorts.",
+  "es": "Unos treinta clips cortos al mes, publicados de forma continua en TikTok, Reels y Shorts."
+ },
+ "Rückruf – der Kunde hat schon jemanden": {
+  "en": "Calling back – the customer already has someone",
+  "fr": "Rappel – le client a déjà trouvé quelqu'un",
+  "es": "Devuelve la llamada, pero el cliente ya tiene a otro"
+ },
+ "Sauber freigestellt, druckfertig": {
+  "en": "Cleanly cut out, ready for print",
+  "fr": "Détouré proprement, prêt à imprimer",
+  "es": "Recortado con limpieza, listo para imprimir"
+ },
+ "Schreiben Sie uns – wir antworten innert 24 Stunden.": {
+  "en": "Write to us – we reply within 24 hours.",
+  "fr": "Écrivez-nous – nous répondons sous 24 heures.",
+  "es": "Escríbanos: respondemos en 24 horas."
+ },
+ "Sie Anfragen liegen lassen müssen": {
+  "en": "you have to leave enquiries unanswered",
+  "fr": "vous devez laisser des demandes sans réponse",
+  "es": "tiene que dejar solicitudes sin responder"
+ },
+ "Sie Ihr Büro selbst machen": {
+  "en": "you do your own office work",
+  "fr": "vous gérez vous-même votre administration",
+  "es": "lleva usted mismo la administración"
+ },
+ "Sie Ihren Eintrag seit Jahren nicht angeschaut haben": {
+  "en": "you haven't looked at your listing for years",
+  "fr": "vous n'avez pas consulté votre fiche depuis des années",
+  "es": "lleva años sin mirar su ficha"
+ },
+ "Sie KI einführen wollen, ohne Wildwuchs": {
+  "en": "you want to introduce AI without a free-for-all",
+  "fr": "vous voulez introduire l'IA sans que cela parte dans tous les sens",
+  "es": "quiere introducir la IA sin que cada uno vaya por libre"
+ },
+ "Sie Kamera, Standort oder Unterschrift auf dem Handy brauchen": {
+  "en": "you need the camera, location or a signature on the phone",
+  "fr": "vous avez besoin de l'appareil photo, de la localisation ou d'une signature sur le téléphone",
+  "es": "necesita la cámara, la ubicación o una firma en el móvil"
+ },
+ "Sie Konten haben, die brachliegen": {
+  "en": "you have accounts lying dormant",
+  "fr": "vous avez des comptes à l'abandon",
+  "es": "tiene cuentas abandonadas"
+ },
+ "Sie Vorträge, Podcasts oder längere Videos haben": {
+  "en": "you have talks, podcasts or longer videos",
+  "fr": "vous avez des conférences, des podcasts ou de longues vidéos",
+  "es": "tiene charlas, pódcast o vídeos largos"
+ },
+ "Sie bei der Arbeit nicht ans Telefon können": {
+  "en": "you can't answer the phone while working",
+  "fr": "vous ne pouvez pas répondre au téléphone en travaillant",
+  "es": "no puede atender el teléfono mientras trabaja"
+ },
+ "Sie ein Digitalprojekt planen": {
+  "en": "you are planning a digital project",
+  "fr": "vous préparez un projet numérique",
+  "es": "está planificando un proyecto digital"
+ },
+ "Sie einen Shop, eine Karte oder eine Broschüre haben": {
+  "en": "you have a shop, a menu or a brochure",
+  "fr": "vous avez une boutique, une carte ou une brochure",
+  "es": "tiene una tienda, una carta o un folleto"
+ },
+ "Sie gute Fotos haben": {
+  "en": "you have good photos",
+  "fr": "vous avez de bonnes photos",
+  "es": "tiene buenas fotos"
+ },
+ "Sie immer wieder dieselben Fragen hören": {
+  "en": "you keep hearing the same questions",
+  "fr": "vous entendez sans cesse les mêmes questions",
+  "es": "oye una y otra vez las mismas preguntas"
+ },
+ "Sie mehrere Dinge gleichzeitig angehen wollen": {
+  "en": "you want to tackle several things at once",
+  "fr": "vous voulez mener plusieurs chantiers à la fois",
+  "es": "quiere abordar varias cosas a la vez"
+ },
+ "Sie mehrere Listen oder ein altes System haben": {
+  "en": "you have several lists or an old system",
+  "fr": "vous avez plusieurs listes ou un ancien système",
+  "es": "tiene varias listas o un sistema antiguo"
+ },
+ "Sie mehrere Objekte, Gerichte oder Produkte zeigen": {
+  "en": "you present several properties, dishes or products",
+  "fr": "vous présentez plusieurs biens, plats ou produits",
+  "es": "muestra varios inmuebles, platos o productos"
+ },
+ "Sie messbare Ziele wollen": {
+  "en": "you want measurable goals",
+  "fr": "vous voulez des objectifs mesurables",
+  "es": "quiere objetivos medibles"
+ },
+ "Sie mit Kundendaten arbeiten": {
+  "en": "you work with customer data",
+  "fr": "vous travaillez avec des données clients",
+  "es": "trabaja con datos de clientes"
+ },
+ "Sie nachweisen wollen, dass Sie sorgfältig handeln": {
+  "en": "you want to be able to show that you act with due care",
+  "fr": "vous voulez pouvoir démontrer votre diligence",
+  "es": "quiere poder demostrar que actúa con diligencia"
+ },
+ "Sie nicht gern schreiben": {
+  "en": "you don't enjoy writing",
+  "fr": "vous n'aimez pas écrire",
+  "es": "no le gusta escribir"
+ },
+ "Sie nicht selbst koordinieren möchten": {
+  "en": "you would rather not coordinate it yourself",
+  "fr": "vous ne souhaitez pas coordonner vous-même",
+  "es": "prefiere no coordinarlo usted mismo"
+ },
+ "Sie noch gar keine Website haben": {
+  "en": "you don't have a website yet",
+  "fr": "vous n'avez pas encore de site",
+  "es": "todavía no tiene web"
+ },
+ "Sie regelmässig Offerten schreiben": {
+  "en": "you write quotes regularly",
+  "fr": "vous rédigez régulièrement des offres",
+  "es": "redacta presupuestos con regularidad"
+ },
+ "Sie schicken eine Nachricht, wir ändern es innert zwei Werktagen. Ohne Einzelrechnung.": {
+  "en": "You send a message, we change it within two working days. No separate invoice.",
+  "fr": "Vous envoyez un message, nous modifions sous deux jours ouvrables. Sans facture séparée.",
+  "es": "Usted envía un mensaje y lo cambiamos en dos días laborables. Sin factura aparte."
+ },
+ "Sie seit Jahren mit Notlösungen arbeiten": {
+  "en": "you have been making do with workarounds for years",
+  "fr": "vous travaillez depuis des années avec des solutions de fortune",
+  "es": "lleva años trabajando con apaños"
+ },
+ "Sie sich nicht um Technik kümmern wollen": {
+  "en": "you don't want to deal with the technical side",
+  "fr": "vous ne voulez pas vous occuper de la technique",
+  "es": "no quiere ocuparse de la parte técnica"
+ },
+ "Sie sind beim Kunden, das Telefon klingelt – und der Anrufer wählt die nächste Nummer.": {
+  "en": "You are with a customer, the phone rings – and the caller dials the next number.",
+  "fr": "Vous êtes chez un client, le téléphone sonne – et l'appelant compose le numéro suivant.",
+  "es": "Está con un cliente, suena el teléfono, y quien llama marca el siguiente número."
+ },
+ "Sie viele Handbücher, Verträge oder Anleitungen haben": {
+  "en": "you have many manuals, contracts or instructions",
+  "fr": "vous avez beaucoup de manuels, de contrats ou de notices",
+  "es": "tiene muchos manuales, contratos o instrucciones"
+ },
+ "Sie wissen, dass Sie posten sollten, aber nicht dazu kommen": {
+  "en": "you know you should post but never get round to it",
+  "fr": "vous savez qu'il faudrait publier, mais n'y arrivez pas",
+  "es": "sabe que debería publicar, pero no encuentra el momento"
+ },
+ "Sie wissen, was im Einsatz ist, was zulässig ist – und haben eine klare Regel für alle.": {
+  "en": "You know what is in use and what is permitted – and you have a clear rule for everyone.",
+  "fr": "Vous savez ce qui est utilisé et ce qui est permis – et vous avez une règle claire pour tous.",
+  "es": "Sabe qué se usa y qué está permitido, y tiene una norma clara para todos."
+ },
+ "Sie Änderungen aufschieben": {
+  "en": "you keep putting off changes",
+  "fr": "vous repoussez les modifications",
+  "es": "va aplazando los cambios"
+ },
+ "Sie über Ihre Region hinaus bekannt werden wollen": {
+  "en": "you want to be known beyond your region",
+  "fr": "vous voulez être connu au-delà de votre région",
+  "es": "quiere darse a conocer más allá de su región"
+ },
+ "So sieht Ihre Seite auf dem Handy aus.": {
+  "en": "This is how your site looks on a phone.",
+  "fr": "Voici votre site sur un téléphone.",
+  "es": "Así se ve su web en el móvil."
+ },
+ "So ändert sich Ihr Alltag.": {
+  "en": "This is how your day-to-day changes.",
+  "fr": "Voici comment votre quotidien change.",
+  "es": "Así cambia su día a día."
+ },
+ "Stempelkarte aus Karton, Termine per Telefon": {
+  "en": "Cardboard stamp card, appointments by phone",
+  "fr": "Carte de fidélité en carton, rendez-vous par téléphone",
+  "es": "Tarjeta de sellos de cartón, citas por teléfono"
+ },
+ "Suchen Sie sich einfach einen freien Termin aus.": {
+  "en": "Simply pick a free slot.",
+  "fr": "Choisissez simplement un créneau libre.",
+  "es": "Elija simplemente un hueco libre."
+ },
+ "Suchen in zwanzig Ordnern": {
+  "en": "Searching through twenty folders",
+  "fr": "Chercher dans vingt classeurs",
+  "es": "Buscar en veinte carpetas"
+ },
+ "Termin direkt im Kalender eingetragen": {
+  "en": "Appointment entered straight into the calendar",
+  "fr": "Rendez-vous inscrit directement dans l'agenda",
+  "es": "Cita anotada directamente en el calendario"
+ },
+ "Termine heute nur telefonisch laufen": {
+  "en": "appointments are currently arranged by phone only",
+  "fr": "les rendez-vous se prennent aujourd'hui uniquement par téléphone",
+  "es": "hoy las citas solo se conciertan por teléfono"
+ },
+ "Tipp: Der Website-Check ist kostenlos.": {
+  "en": "Tip: the website check is free.",
+  "fr": "Conseil : l'analyse de site est gratuite.",
+  "es": "Consejo: la revisión de la web es gratuita."
+ },
+ "Tonfall passt von Anfang an": {
+  "en": "The tone is right from the start",
+  "fr": "Le ton est juste dès le départ",
+  "es": "El tono es el adecuado desde el principio"
+ },
+ "Treuepunkte und Termin in zwei Tippern": {
+  "en": "Loyalty points and an appointment in two taps",
+  "fr": "Points de fidélité et rendez-vous en deux gestes",
+  "es": "Puntos de fidelidad y cita en dos toques"
+ },
+ "Täglich sichtbar": {
+  "en": "Visible every day",
+  "fr": "Visible chaque jour",
+  "es": "Visible cada día"
+ },
+ "Unerwartete Rechnungen": {
+  "en": "Unexpected invoices",
+  "fr": "Factures inattendues",
+  "es": "Facturas inesperadas"
+ },
+ "Unsicher? Fragen kostet nichts.": {
+  "en": "Not sure? Asking costs nothing.",
+  "fr": "Un doute ? Demander ne coûte rien.",
+  "es": "¿Dudas? Preguntar no cuesta nada."
+ },
+ "Unsicherheit bei Kundendaten": {
+  "en": "Uncertainty about customer data",
+  "fr": "Incertitude concernant les données clients",
+  "es": "Incertidumbre con los datos de clientes"
+ },
+ "Untertitel – funktioniert auch stumm": {
+  "en": "Subtitles – works with the sound off too",
+  "fr": "Sous-titres – fonctionne aussi sans le son",
+  "es": "Subtítulos: funciona también sin sonido"
+ },
+ "Unterwegs erfasst – auch ohne Internet": {
+  "en": "Recorded on the move – even offline",
+  "fr": "Saisi en déplacement – même hors ligne",
+  "es": "Registrado sobre la marcha, también sin conexión"
+ },
+ "Video für jedes Objekt": {
+  "en": "A video for every property",
+  "fr": "Une vidéo pour chaque bien",
+  "es": "Un vídeo para cada inmueble"
+ },
+ "Video nur auf Deutsch": {
+  "en": "Video in German only",
+  "fr": "Vidéo uniquement en allemand",
+  "es": "Vídeo solo en alemán"
+ },
+ "Video nur für das beste Objekt": {
+  "en": "A video only for the best property",
+  "fr": "Une vidéo seulement pour le meilleur bien",
+  "es": "Vídeo solo para el mejor inmueble"
+ },
+ "Viele Excel-Listen, niemand hat den Überblick": {
+  "en": "Many Excel lists, nobody has the overview",
+  "fr": "Beaucoup de listes Excel, personne n'a la vue d'ensemble",
+  "es": "Muchas listas de Excel y nadie tiene la visión de conjunto"
+ },
+ "Viele kurze Clips, jeder eine neue Chance": {
+  "en": "Many short clips, each one a new chance",
+  "fr": "Beaucoup de clips courts, chacun une nouvelle chance",
+  "es": "Muchos clips cortos, cada uno una nueva oportunidad"
+ },
+ "Vier Beispiele – blättern Sie ruhig durch.": {
+  "en": "Four examples – feel free to browse.",
+  "fr": "Quatre exemples – parcourez-les tranquillement.",
+  "es": "Cuatro ejemplos: ojéelos con calma."
+ },
+ "Vorsortiert, mit Antwort-Entwurf": {
+  "en": "Pre-sorted, with a draft reply",
+  "fr": "Pré-triée, avec un projet de réponse",
+  "es": "Preclasificada, con borrador de respuesta"
+ },
+ "Warten auf das grosse Ganze": {
+  "en": "Waiting for the big picture",
+  "fr": "Attendre le grand tout",
+  "es": "Esperar al proyecto completo"
+ },
+ "Was sich für Sie ändert": {
+  "en": "What changes for you",
+  "fr": "Ce qui change pour vous",
+  "es": "Qué cambia para usted"
+ },
+ "Wegweiser öffnen": {
+  "en": "Open the guide",
+  "fr": "Ouvrir le guide",
+  "es": "Abrir la guía"
+ },
+ "Wer Sie bei Google sucht, findet falsche Öffnungszeiten – und ruft gar nicht erst an.": {
+  "en": "Anyone searching for you on Google finds the wrong opening hours – and doesn't even call.",
+  "fr": "Qui vous cherche sur Google trouve de mauvais horaires – et n'appelle même pas.",
+  "es": "Quien le busca en Google encuentra un horario equivocado y ni siquiera llama."
+ },
+ "Wir prüfen technisch – Rechtsberatung ist nicht Teil davon.": {
+  "en": "We review the technical side – legal advice is not part of it.",
+  "fr": "Nous examinons l'aspect technique – le conseil juridique n'en fait pas partie.",
+  "es": "Revisamos la parte técnica; el asesoramiento jurídico no está incluido."
+ },
+ "Wir schreiben und bebildern. Sie führen ein Gespräch und korrigieren nur noch.": {
+  "en": "We write and illustrate. You have one conversation and only make corrections.",
+  "fr": "Nous rédigeons et illustrons. Vous avez un entretien et ne faites plus que corriger.",
+  "es": "Nosotros redactamos e ilustramos. Usted tiene una conversación y solo corrige."
+ },
+ "Wissen bleibt im Betrieb": {
+  "en": "Knowledge stays in the company",
+  "fr": "Le savoir reste dans l'entreprise",
+  "es": "El conocimiento se queda en la empresa"
+ },
+ "Wissen geht bei Kündigung verloren": {
+  "en": "Knowledge is lost when someone leaves",
+  "fr": "Le savoir se perd lors d'un départ",
+  "es": "El conocimiento se pierde cuando alguien se va"
+ },
+ "Wohin möchten Sie?": {
+  "en": "Where would you like to go?",
+  "fr": "Où souhaitez-vous aller ?",
+  "es": "¿Adónde quiere ir?"
+ },
+ "Zehn Bilder im gleichen Stil, ohne Fototermin, in wenigen Tagen.": {
+  "en": "Ten images in the same style, without a photo shoot, within a few days.",
+  "fr": "Dix images dans le même style, sans séance photo, en quelques jours.",
+  "es": "Diez imágenes con el mismo estilo, sin sesión de fotos, en pocos días."
+ },
+ "Zehn Minuten Freigabe im Monat": {
+  "en": "Ten minutes of approval a month",
+  "fr": "Dix minutes de validation par mois",
+  "es": "Diez minutos de aprobación al mes"
+ },
+ "Zeiten stimmen überall, auch an Feiertagen": {
+  "en": "Hours are correct everywhere, including public holidays",
+  "fr": "Les horaires sont justes partout, même les jours fériés",
+  "es": "El horario es correcto en todas partes, también en festivos"
+ },
+ "Zwei Minuten ausfüllen, wir melden uns.": {
+  "en": "Two minutes to fill in, and we get back to you.",
+  "fr": "Deux minutes à remplir, et nous vous recontactons.",
+  "es": "Dos minutos para rellenarlo y nos ponemos en contacto."
+ },
+ "auf Google andere Zeiten stehen als an Ihrer Tür": {
+  "en": "Google shows different hours from the ones on your door",
+  "fr": "Google affiche d'autres horaires que ceux de votre porte",
+  "es": "Google muestra un horario distinto al de su puerta"
+ },
+ "auf Ihrer Seite Veraltetes steht": {
+  "en": "there is outdated information on your site",
+  "fr": "votre site contient des informations dépassées",
+  "es": "en su web hay información desfasada"
+ },
+ "derselbe Ablauf bei Ihnen dutzende Male im Monat vorkommt": {
+  "en": "the same process comes up dozens of times a month",
+  "fr": "le même processus revient des dizaines de fois par mois",
+  "es": "el mismo proceso se repite decenas de veces al mes"
+ },
+ "ein Shooting zu teuer oder zu umständlich ist": {
+  "en": "a photo shoot is too expensive or too much hassle",
+  "fr": "une séance photo est trop chère ou trop compliquée",
+  "es": "una sesión de fotos es demasiado cara o complicada"
+ },
+ "immer dieselben Personen gefragt werden": {
+  "en": "the same people are always the ones asked",
+  "fr": "ce sont toujours les mêmes personnes que l'on sollicite",
+  "es": "siempre se pregunta a las mismas personas"
+ },
+ "keine fertige Software wirklich passt": {
+  "en": "no off-the-shelf software really fits",
+  "fr": "aucun logiciel existant ne convient vraiment",
+  "es": "ningún programa ya existente encaja de verdad"
+ },
+ "neue Mitarbeitende lange brauchen, bis sie selbständig sind": {
+  "en": "new employees take a long time to become independent",
+  "fr": "les nouveaux collaborateurs mettent longtemps à devenir autonomes",
+  "es": "los nuevos empleados tardan en ser autónomos"
+ },
+ "viele gleichartige Texte entstehen": {
+  "en": "many similar texts are produced",
+  "fr": "beaucoup de textes similaires sont produits",
+  "es": "se producen muchos textos parecidos"
+ },
+ "Öffnungszeiten von früher": {
+  "en": "Opening hours from years ago",
+  "fr": "Des horaires d'autrefois",
+  "es": "Horario de hace años"
+ },
+ "„3 verpasste Anrufe“ am Abend": {
+  "en": "“3 missed calls” in the evening",
+  "fr": "« 3 appels manqués » le soir",
+  "es": "«3 llamadas perdidas» por la tarde"
+ },
+ "„Die Texte schreibe ich selbst“ – und drei Monate später ist die Seite immer noch nicht fertig.": {
+  "en": "“I'll write the copy myself” – and three months later the site still isn't finished.",
+  "fr": "« J'écrirai les textes moi-même » – et trois mois plus tard, le site n'est toujours pas terminé.",
+  "es": "«Los textos los escribo yo», y tres meses después la web sigue sin terminar."
+ },
+ "„Frag den Meier, der weiss das“": {
+  "en": "“Ask Meier, he knows”",
+  "fr": "« Demande à Meier, il sait »",
+  "es": "«Pregúntale a Meier, él lo sabe»"
+ },
+ "„Haben Sie samstags offen?“ – zehnmal am Tag": {
+  "en": "“Are you open on Saturdays?” – ten times a day",
+  "fr": "« Êtes-vous ouvert le samedi ? » – dix fois par jour",
+  "es": "«¿Abren los sábados?», diez veces al día"
+ },
+ "Webseiten für KMU, die gefunden werden und Anfragen bringen.": {
+  "en": "Websites for SMEs that get found and bring in enquiries.",
+  "fr": "Des sites web pour PME que l'on trouve et qui génèrent des demandes.",
+  "es": "Sitios web para pymes que se encuentran y generan solicitudes."
+ },
+ "Drei Dinge, die Ihr Auftritt für Sie erledigt": {
+  "en": "Three things your online presence does for you",
+  "fr": "Trois choses que votre présence en ligne fait pour vous",
+  "es": "Tres cosas que su presencia en línea hace por usted"
+ },
+ "Coiffeur in der Nähe": {
+  "en": "Hairdresser near me",
+  "fr": "Coiffeur à proximité",
+  "es": "Peluquería cerca de mí"
+ },
+ "Ihr Betrieb": {
+  "en": "Your business",
+  "fr": "Votre entreprise",
+  "es": "Su negocio"
+ },
+ "Jetzt geöffnet": {
+  "en": "Open now",
+  "fr": "Ouvert actuellement",
+  "es": "Abierto ahora"
+ },
+ "Anrufen": {
+  "en": "Call",
+  "fr": "Appeler",
+  "es": "Llamar"
+ },
+ "Route": {
+  "en": "Directions",
+  "fr": "Itinéraire",
+  "es": "Cómo llegar"
+ },
+ "Website": {
+  "en": "Website",
+  "fr": "Site web",
+  "es": "Sitio web"
+ },
+ "Gefunden werden": {
+  "en": "Getting found",
+  "fr": "Être trouvé",
+  "es": "Que le encuentren"
+ },
+ "Wer in Ihrer Nähe sucht, findet Sie.": {
+  "en": "Anyone searching nearby finds you.",
+  "fr": "Qui cherche près de chez vous vous trouve.",
+  "es": "Quien busca cerca de usted le encuentra."
+ },
+ "Mit den richtigen Öffnungszeiten, Bildern und einem Knopf zum Anrufen.": {
+  "en": "With the right opening hours, photos and a button to call.",
+  "fr": "Avec les bons horaires, des photos et un bouton pour appeler.",
+  "es": "Con el horario correcto, fotos y un botón para llamar."
+ },
+ "Zur Sichtbarkeit": {
+  "en": "About visibility",
+  "fr": "Vers la visibilité",
+  "es": "Ir a visibilidad"
+ },
+ "Termin anfragen": {
+  "en": "Request an appointment",
+  "fr": "Demander un rendez-vous",
+  "es": "Solicitar cita"
+ },
+ "Überzeugen": {
+  "en": "Convincing",
+  "fr": "Convaincre",
+  "es": "Convencer"
+ },
+ "In fünf Sekunden ist klar, was Sie anbieten.": {
+  "en": "In five seconds it is clear what you offer.",
+  "fr": "En cinq secondes, on comprend ce que vous proposez.",
+  "es": "En cinco segundos queda claro qué ofrece."
+ },
+ "Auf dem Handy genauso wie am Computer. Kein Zoomen, kein Suchen.": {
+  "en": "On a phone just as on a computer. No zooming, no searching.",
+  "fr": "Sur téléphone comme sur ordinateur. Sans zoomer, sans chercher.",
+  "es": "En el móvil igual que en el ordenador. Sin hacer zoom, sin buscar."
+ },
+ "Zur Website": {
+  "en": "About the website",
+  "fr": "Vers le site web",
+  "es": "Ir a la web"
+ },
+ "Verpasster Anruf": {
+  "en": "Missed call",
+  "fr": "Appel manqué",
+  "es": "Llamada perdida"
+ },
+ "14:32 Uhr, Sie waren beim Kunden": {
+  "en": "2:32 pm, you were with a customer",
+  "fr": "14 h 32, vous étiez chez un client",
+  "es": "14:32, estaba con un cliente"
+ },
+ "Assistent hat abgenommen": {
+  "en": "The assistant answered",
+  "fr": "L'assistant a répondu",
+  "es": "El asistente ha respondido"
+ },
+ "Anliegen geklärt": {
+  "en": "Request clarified",
+  "fr": "Demande clarifiée",
+  "es": "Consulta aclarada"
+ },
+ "Termin eingetragen": {
+  "en": "Appointment booked",
+  "fr": "Rendez-vous inscrit",
+  "es": "Cita anotada"
+ },
+ "Dienstag, 14:00 Uhr": {
+  "en": "Tuesday, 2:00 pm",
+  "fr": "Mardi, 14 h 00",
+  "es": "Martes, 14:00"
+ },
+ "Nichts verpassen": {
+  "en": "Missing nothing",
+  "fr": "Ne rien manquer",
+  "es": "No perderse nada"
+ },
+ "Kein Anruf geht mehr verloren.": {
+  "en": "No call gets lost any more.",
+  "fr": "Plus aucun appel ne se perd.",
+  "es": "Ya no se pierde ninguna llamada."
+ },
+ "Ein Assistent nimmt ab, wenn Sie arbeiten, und trägt den Termin ein.": {
+  "en": "An assistant picks up while you work and books the appointment.",
+  "fr": "Un assistant décroche pendant que vous travaillez et inscrit le rendez-vous.",
+  "es": "Un asistente contesta mientras usted trabaja y anota la cita."
+ },
+ "Zur Automatisierung": {
+  "en": "About automation",
+  "fr": "Vers l'automatisation",
+  "es": "Ir a automatización"
+ },
+ "Ihre Kunden entscheiden in Sekunden, ob sie Ihnen vertrauen.": {
+  "en": "Your customers decide within seconds whether they trust you.",
+  "fr": "Vos clients décident en quelques secondes s'ils vous font confiance.",
+  "es": "Sus clientes deciden en segundos si confían en usted."
+ },
+ "Passt auf jeden Bildschirm": {
+  "en": "Fits every screen",
+  "fr": "S'adapte à chaque écran",
+  "es": "Se adapta a cualquier pantalla"
+ },
+ "Führt zur Anfrage": {
+  "en": "Leads to an enquiry",
+  "fr": "Mène à la demande",
+  "es": "Lleva a la solicitud"
+ },
+ "So kann Ihre Website aussehen": {
+  "en": "This is what your website could look like",
+  "fr": "Voici à quoi votre site peut ressembler",
+  "es": "Así puede ser su sitio web"
+ },
+ "In vier Schritten online": {
+  "en": "Online in four steps",
+  "fr": "En ligne en quatre étapes",
+  "es": "En línea en cuatro pasos"
+ },
+ "Kostenlos. Wir hören zu.": {
+  "en": "Free of charge. We listen.",
+  "fr": "Gratuit. Nous vous écoutons.",
+  "es": "Gratis. Le escuchamos."
+ },
+ "Sie sehen die Startseite, bevor wir weiterbauen.": {
+  "en": "You see the home page before we build the rest.",
+  "fr": "Vous voyez la page d'accueil avant que nous construisions la suite.",
+  "es": "Usted ve la página de inicio antes de que construyamos el resto."
+ },
+ "Schnell gebaut, gemeinsam abgenommen.": {
+  "en": "Built quickly, approved together.",
+  "fr": "Réalisé rapidement, validé ensemble.",
+  "es": "Construido con rapidez, aprobado juntos."
+ },
+ "Wir bleiben für Sie erreichbar.": {
+  "en": "We remain available for you.",
+  "fr": "Nous restons à votre disposition.",
+  "es": "Seguimos a su disposición."
+ },
+ "Wir arbeiten nach Schweizer Datenschutzgesetz und DSGVO.": {
+  "en": "We work in line with the Swiss Data Protection Act and the GDPR.",
+  "fr": "Nous travaillons selon la loi suisse sur la protection des données et le RGPD.",
+  "es": "Trabajamos conforme a la ley suiza de protección de datos y al RGPD."
+ },
+ "Impressum, Datenschutz, Cookies": {
+  "en": "Legal notice, privacy, cookies",
+  "fr": "Mentions légales, protection des données, cookies",
+  "es": "Aviso legal, privacidad, cookies"
+ },
+ "Festpreise, klare Abläufe": {
+  "en": "Fixed prices, clear processes",
+  "fr": "Prix fixes, processus clairs",
+  "es": "Precios fijos, procesos claros"
+ },
+ "Wir prüfen sie kostenlos in 5 Punkten. Auswertung innerhalb von 48 Stunden.": {
+  "en": "We check it free of charge on 5 points. Assessment within 48 hours.",
+  "fr": "Nous l'analysons gratuitement en 5 points. Évaluation sous 48 heures.",
+  "es": "La revisamos gratis en 5 puntos. Valoración en 48 horas."
+ },
+ "Wir melden uns innerhalb von 24 Stunden.": {
+  "en": "We get back to you within 24 hours.",
+  "fr": "Nous vous répondons sous 24 heures.",
+  "es": "Le respondemos en 24 horas."
+ },
+ "Wir bauen Ihren Auftritt und sorgen dafür, dass er gefunden wird.": {
+  "en": "We build your online presence and make sure it gets found.",
+  "fr": "Nous construisons votre présence en ligne et veillons à ce qu'on la trouve.",
+  "es": "Construimos su presencia en línea y nos ocupamos de que se encuentre."
+ },
+ "Ihre Website entscheidet in Sekunden über Vertrauen. Wir bauen sie so, dass Besucher anfragen.": {
+  "en": "Your website decides within seconds whether people trust you. We build it so that visitors get in touch.",
+  "fr": "Votre site décide en quelques secondes de la confiance. Nous le construisons pour que les visiteurs vous contactent.",
+  "es": "Su web decide en segundos si confían en usted. La construimos para que los visitantes le contacten."
+ },
+ "Die beste Website nützt wenig, wenn sie niemand findet. Wir bringen Sie dorthin, wo Ihre Kunden suchen.": {
+  "en": "The best website is of little use if nobody finds it. We put you where your customers search.",
+  "fr": "Le meilleur site ne sert pas à grand-chose si personne ne le trouve. Nous vous plaçons là où vos clients cherchent.",
+  "es": "La mejor web sirve de poco si nadie la encuentra. Le situamos donde buscan sus clientes."
+ },
+ "Nur dort, wo es Ihnen wirklich Arbeit abnimmt.": {
+  "en": "Only where it genuinely takes work off your hands.",
+  "fr": "Uniquement là où cela vous décharge réellement.",
+  "es": "Solo donde de verdad le quita trabajo."
+ },
+ "Assistenten beantworten Fragen und nehmen Anrufe an. Rund um die Uhr, konform mit DSG und DSGVO.": {
+  "en": "Assistants answer questions and take calls. Around the clock, compliant with the Swiss FADP and the GDPR.",
+  "fr": "Des assistants répondent aux questions et prennent les appels. 24 heures sur 24, conformes à la LPD et au RGPD.",
+  "es": "Los asistentes responden preguntas y atienden llamadas. Las 24 horas, conforme a la LPD suiza y al RGPD."
+ },
+ "Treueprogramm, Bestellung oder interne Abläufe: Wenn die Website nicht mehr reicht, bauen wir die App dazu.": {
+  "en": "Loyalty programme, ordering or internal processes: when the website is no longer enough, we build the app to go with it.",
+  "fr": "Programme de fidélité, commande ou processus internes : quand le site ne suffit plus, nous développons l'application.",
+  "es": "Programa de fidelidad, pedidos o procesos internos: cuando la web ya no basta, desarrollamos la app."
+ },
+ "Im kostenlosen Erstgespräch finden wir es gemeinsam heraus.": {
+  "en": "In the free initial consultation we work it out together.",
+  "fr": "Lors du premier entretien gratuit, nous le déterminons ensemble.",
+  "es": "En la primera consulta gratuita lo vemos juntos."
+ },
+ "Erzählen Sie uns von Ihrem Vorhaben – wir melden uns innerhalb von 24 Stunden mit einer ehrlichen Einschätzung. Kostenlos und unverbindlich.": {
+  "en": "Tell us about your project – we will get back to you within 24 hours with an honest assessment. Free and without obligation.",
+  "fr": "Parlez-nous de votre projet – nous revenons vers vous sous 24 heures avec une évaluation honnête. Gratuit et sans engagement.",
+  "es": "Cuéntenos su proyecto: le respondemos en 24 horas con una valoración honesta. Gratis y sin compromiso."
+ },
+ "Ob Salon, Werkstatt oder Café.": {
+  "en": "Whether salon, workshop or café.",
+  "fr": "Salon, atelier ou café.",
+  "es": "Ya sea salón, taller o cafetería."
+ },
+ "Für Betriebe wie Ihren": {
+  "en": "For businesses like yours",
+  "fr": "Pour des entreprises comme la vôtre",
+  "es": "Para negocios como el suyo"
+ },
+ "Coiffeuse frisiert eine Kundin im Salon": {
+  "en": "Hairdresser styling a client's hair in the salon",
+  "fr": "Coiffeuse coiffant une cliente au salon",
+  "es": "Peluquera peinando a una clienta en el salón"
+ },
+ "Coiffeur und Beauty": {
+  "en": "Hair and beauty",
+  "fr": "Coiffure et beauté",
+  "es": "Peluquería y belleza"
+ },
+ "Hände eines Installateurs an einer Heizungsanlage": {
+  "en": "Hands of an installer working on a heating system",
+  "fr": "Mains d'un installateur sur une installation de chauffage",
+  "es": "Manos de un instalador en un sistema de calefacción"
+ },
+ "Handwerk": {
+  "en": "Trades",
+  "fr": "Artisanat",
+  "es": "Oficios"
+ },
+ "Café-Inhaberin steht in ihrem Lokal": {
+  "en": "Café owner standing in her premises",
+  "fr": "Propriétaire de café debout dans son établissement",
+  "es": "Propietaria de una cafetería en su local"
+ },
+ "Gastronomie": {
+  "en": "Hospitality",
+  "fr": "Restauration",
+  "es": "Hostelería"
+ },
+ "Stand: 21. Juli 2026": {
+  "en": "Last updated: 21 July 2026",
+  "fr": "Mise à jour : 21 juillet 2026",
+  "es": "Última actualización: 21 de julio de 2026"
+ },
+ "Zürich, Schweiz": {
+  "en": "Zurich, Switzerland",
+  "fr": "Zurich, Suisse",
+  "es": "Zúrich, Suiza"
  }
 }

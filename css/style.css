@@ -1171,3 +1171,178 @@ html:not([data-geraet]) .car-slide{position:static;margin:0;transform:none;opaci
 .ohne-js b{color:var(--text)}
 .ohne-js a{color:var(--blue-bright)}
 .ohne-js .btn-primary{margin-top:14px}
+
+/* ============================================================
+   Kompi — Begleit-Figur (js/figur.js, seit 13.11.2026)
+   ============================================================ */
+.figur{
+  position:fixed;right:18px;bottom:12px;z-index:90;width:128px;
+  transition:transform 0ms cubic-bezier(.45,.05,.3,1);
+  pointer-events:none;
+}
+.figur[hidden],.figur-zurueck[hidden],.figur-menu[hidden]{display:none}
+.figur > *{pointer-events:auto}
+.figur-knopf{
+  display:block;width:128px;height:164px;padding:0;border:0;background:none;cursor:pointer;position:relative;
+  -webkit-tap-highlight-color:transparent;
+}
+.figur-knopf::after{
+  content:"";position:absolute;left:14%;right:14%;bottom:2px;height:12px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);z-index:-1;
+}
+.figur-knopf:focus-visible{outline:2px solid var(--blue-bright);outline-offset:4px;border-radius:18px}
+.figur-bild,.figur-3d{display:block;width:100%;height:100%}
+.figur-bild[hidden],.figur-3d[hidden]{display:none}
+.figur-bild svg{display:block;width:100%;height:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.figur:not(.drei) .figur-bild{animation:figur-wippen 3.2s ease-in-out infinite}
+.figur:not(.drei) .figur-augen{transform-box:fill-box;transform-origin:center;animation:figur-blinzeln 4.4s infinite}
+.figur:not(.drei) .figur-nadel{transform-box:fill-box;transform-origin:center;animation:figur-nadel 5s ease-in-out infinite}
+@keyframes figur-wippen{50%{transform:translateY(-3px)}}
+@keyframes figur-blinzeln{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.12)}}
+@keyframes figur-nadel{0%,100%{transform:rotate(-34deg)}50%{transform:rotate(-48deg)}}
+
+.figur-blase,.figur-menu{
+  position:absolute;right:6px;bottom:calc(100% + 2px);
+  background:rgba(13,21,36,.96);border:1px solid var(--gold-line);border-radius:16px 16px 4px 16px;
+  box-shadow:0 14px 40px rgba(0,0,0,.5);
+}
+.figur[data-seite="links"] .figur-blase,.figur[data-seite="links"] .figur-menu{right:auto;left:6px;border-radius:16px 16px 16px 4px}
+.figur-blase{
+  width:max-content;max-width:230px;padding:10px 14px;font-size:13.5px;line-height:1.45;color:var(--text);
+  opacity:0;transform:translateY(6px) scale(.97);transform-origin:bottom right;pointer-events:none;
+  transition:opacity .35s var(--ease),transform .35s var(--ease);
+}
+.figur-blase.an{opacity:1;transform:none}
+.figur.faehrt .figur-blase{opacity:0}
+.figur-menu{width:216px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.figur-menu b{font-size:13.5px;font-weight:650;letter-spacing:-.01em;margin-bottom:4px}
+.figur-menu a{
+  display:block;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--text);text-decoration:none;
+  background:var(--card);border:1px solid var(--border);
+}
+.figur-menu a:focus-visible,.figur-aus:focus-visible,.figur-zurueck:focus-visible{outline:2px solid var(--blue-bright);outline-offset:2px}
+.figur-aus{margin-top:4px;padding:6px 4px;border:0;background:none;color:var(--faint);font:inherit;font-size:12.5px;text-align:left;cursor:pointer}
+.figur-zurueck{
+  position:fixed;right:16px;bottom:16px;z-index:90;width:42px;height:42px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;color:var(--gold);
+  background:rgba(13,21,36,.92);border:1px solid var(--gold-line);box-shadow:0 8px 24px rgba(0,0,0,.4);
+}
+.figur-zurueck svg{width:22px;height:22px}
+@media (hover:hover){
+  .figur-menu a:hover{background:var(--card-hover);border-color:var(--blue-line)}
+  .figur-aus:hover{color:var(--text)}
+  .figur-zurueck:hover{border-color:var(--gold)}
+}
+@media (max-width:900px){
+  .figur{right:8px;bottom:6px;width:84px}
+  .figur-knopf{width:84px;height:108px}
+  .figur-blase{max-width:190px;font-size:13px;padding:9px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  .figur-bild,.figur-augen,.figur-nadel{animation:none !important}
+  .figur-blase{transition:opacity .2s}
+}
+html[data-leistung="schwach"] .figur-bild svg{filter:none}
+@media print{.figur,.figur-zurueck{display:none !important}}
+/* Der Pause-Knopf des Hero-Videos sitzt links, damit Kompi (unten rechts) ihn nicht verdeckt */
+.hero-pause{right:auto;left:26px}
+@media(max-width:640px){.hero-pause{right:auto;left:16px}}
+
+/* ============================================================
+   Nutzen-Szenen der Startseite (seit 13.11.2026)
+   Je Szene: eine kleine gebaute Grafik (echter Text, kein Bild) + ein Satz.
+   ============================================================ */
+.szenen .section-head{margin-bottom:26px}
+.szene{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;padding:44px 0}
+.szene + .szene{border-top:1px solid var(--border)}
+.szene.umgekehrt .szene-bild{order:2}
+.szene-marke{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.szene-text h3{font-family:var(--font-display);font-size:clamp(1.6rem,3.1vw,2.3rem);line-height:1.12;letter-spacing:-.03em;margin-bottom:14px}
+.szene-text p{font-size:1.05rem;line-height:1.6;color:var(--muted);font-weight:350;max-width:420px;margin-bottom:20px}
+.szene-bild{
+  position:relative;min-height:320px;border-radius:var(--radius-lg);border:1px solid var(--border);
+  background:radial-gradient(120% 90% at 25% 0%,rgba(47,127,212,.17),transparent 62%),var(--bg-2);
+  display:flex;align-items:center;justify-content:center;padding:36px;overflow:hidden;
+}
+.szene.umgekehrt .szene-bild{background:radial-gradient(120% 90% at 80% 0%,rgba(201,166,96,.13),transparent 62%),var(--bg-2)}
+
+.mock{width:min(100%,350px);display:flex;flex-direction:column;gap:10px;font-size:13.5px;line-height:1.4}
+.mock > *{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.szene.in .mock > *{opacity:1;transform:none}
+.szene.in .mock > :nth-child(2){transition-delay:.16s}
+.szene.in .mock > :nth-child(3){transition-delay:.32s}
+.szene.in .mock > :nth-child(4){transition-delay:.48s}
+.szene.in .mock > :nth-child(5){transition-delay:.64s}
+.mock svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mock b{font-weight:650;color:var(--text);display:block}
+.mock-etikett{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.mock-etikett.hell{color:var(--blue-bright);margin-top:6px}
+
+.mock-leiste{display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--border-strong);color:var(--muted)}
+.mock-treffer{display:flex;gap:13px;align-items:flex-start;padding:15px 16px;border-radius:14px;background:rgba(47,127,212,.09);border:1px solid var(--blue-line)}
+.mock-treffer > div{display:flex;flex-direction:column;gap:3px;flex:1}
+.mock-pin{width:34px;height:34px;border-radius:10px;background:var(--blue-soft);border:1px solid var(--blue-line);display:flex;align-items:center;justify-content:center;color:var(--blue-bright);flex:none}
+.mock-sterne{color:var(--gold);letter-spacing:.12em;font-size:12.5px}
+.mock-offen{color:var(--green);font-size:12.5px}
+.mock-knoepfe{display:flex;gap:8px}
+.mock-knoepfe span{flex:1;text-align:center;padding:9px 6px;border-radius:999px;border:1px solid var(--border-strong);color:var(--text);font-size:12.5px;font-weight:550}
+.mock-knoepfe span:first-child{background:var(--blue);border-color:var(--blue)}
+.mock-treffer.blass{background:var(--card);border-color:var(--border)}
+.mock-treffer.blass .mock-pin{background:rgba(255,255,255,.04);border-color:var(--border)}
+.mock-treffer.blass i,.mock-seite i{display:block;height:7px;border-radius:4px;background:rgba(255,255,255,.1)}
+.mock-treffer.blass i.kurz,.mock-seite i.kurz{width:55%}
+.szene.in .mock-suche > .mock-treffer.blass{opacity:.55}
+
+.mock-paar{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+.mock-seite{display:flex;flex-direction:column;gap:8px;padding:16px 14px;border-radius:14px;min-height:210px}
+.mock-seite.alt{background:rgba(255,255,255,.035);border:1px dashed var(--border-strong)}
+.mock-seite.alt i{height:5px;background:rgba(255,255,255,.14)}
+.mock-seite.alt i:nth-of-type(odd){width:92%}
+.mock-seite.alt i:nth-of-type(3n){width:70%}
+.mock-seite.neu{background:rgba(47,127,212,.09);border:1px solid var(--blue-line)}
+.mock-seite.neu .mock-etikett{color:var(--blue-bright)}
+.mock-seite.neu b{height:54px;border-radius:9px;background:linear-gradient(135deg,rgba(47,127,212,.55),rgba(201,166,96,.4))}
+.mock-seite.neu em{margin-top:auto;font-style:normal;text-align:center;padding:9px 6px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px;font-weight:600}
+
+.mock-zeile{display:flex;gap:13px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--border);color:var(--blue-bright)}
+.mock-zeile > div{display:flex;flex-direction:column;gap:2px}
+.mock-zeile span{color:var(--muted);font-size:12.5px}
+.mock-zeile.verpasst{color:#d0707a;border-style:dashed}
+.mock-zeile.verpasst b{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(208,112,122,.7)}
+.mock-zeile.gut{color:var(--green);background:rgba(111,211,156,.07);border-color:rgba(111,211,156,.32)}
+
+@media (max-width:860px){
+  .szene{grid-template-columns:1fr;gap:26px;padding:34px 0}
+  .szene.umgekehrt .szene-bild{order:0}
+  .szene-bild{min-height:0;padding:26px 20px}
+  .szene-text p{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){.mock > *{opacity:1;transform:none;transition:none}}
+html:not([data-geraet]) .mock > *{opacity:1;transform:none}
+html[data-leistung="schwach"] .mock > *{transition-duration:.3s}
+
+/* Gebaute Grafiken auch ausserhalb der Startseiten-Szenen (z. B. Leistungen) + kleine Merkmal-Chips */
+.reveal.in .mock > *{opacity:1;transform:none}
+.reveal.in .mock > :nth-child(2){transition-delay:.16s}
+.reveal.in .mock > :nth-child(3){transition-delay:.32s}
+.reveal.in .mock > :nth-child(4){transition-delay:.48s}
+.reveal.in .mock-suche > .mock-treffer.blass{opacity:.55}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0}
+.chips li{font-size:13px;line-height:1.4;padding:7px 13px;border-radius:999px;background:var(--card);border:1px solid var(--border);color:var(--muted)}
+
+/* Foto-Band «Für Betriebe wie Ihren» (Startseite, seit 13.11.2026) */
+.betriebe-band{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.betriebe-band figure{position:relative;margin:0;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);aspect-ratio:4/3;background:var(--bg-2)}
+.betriebe-band img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.92) brightness(.9);transform:scale(1.06);transition:transform 1.2s var(--ease)}
+.betriebe-band.in img{transform:none}
+.betriebe-band figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:38px 18px 15px;font-family:var(--font-display);font-size:1.05rem;font-weight:650;letter-spacing:-.015em;color:#fff;
+  background:linear-gradient(180deg,transparent,rgba(4,7,13,.82));
+}
+@media(hover:hover){.betriebe-band figure:hover img{transform:scale(1.04)}}
+@media (max-width:760px){
+  .betriebe-band{grid-template-columns:1fr;gap:12px}
+  .betriebe-band figure{aspect-ratio:16/9}
+}
+@media (prefers-reduced-motion:reduce){.betriebe-band img{transform:none;transition:none}}
+html:not([data-geraet]) .betriebe-band img{transform:none}

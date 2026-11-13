@@ -31,6 +31,7 @@
     uhr:     'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z|M12 7v5l3 2',
     person:  'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2|M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM22 21v-2a4 4 0 0 0-3-3.9',
     haken:   'M20 6 9 17l-5-5',
+    kreuz:   'M18 6 6 18M6 6l12 12',
     pfeil:   'M5 12h14M13 6l6 6-6 6',
     zurueck: 'M19 12H5M11 18l-6-6 6-6'
   };
@@ -168,8 +169,38 @@
 
     var h = "";
 
-    h += abschnitt(T("Was das ist"),
-      '<p style="font-size:1.05rem;line-height:1.72;font-weight:350;max-width:820px">' + esc(tx(p.wasIstDas)) + '</p>');
+    /* — Darum geht es: Problem und Ergebnis in je einer Zeile — */
+    if (p.problem && p.ergebnis){
+      h += abschnitt(T("Darum geht es"),
+        '<div class="kp-fokus">' +
+          '<div class="kp-fokus-feld" data-art="problem"><div class="kp-fokus-label">' + T("Das Problem") + '</div>' +
+            '<p>' + esc(tx(p.problem)) + '</p></div>' +
+          '<div class="kp-fokus-pfeil" aria-hidden="true">' + icon("pfeil") + '</div>' +
+          '<div class="kp-fokus-feld" data-art="ergebnis"><div class="kp-fokus-label">' + T("Das Ergebnis") + '</div>' +
+            '<p>' + esc(tx(p.ergebnis)) + '</p></div>' +
+        '</div>');
+    }
+
+    /* — Vorher → Nachher — */
+    if (p.wandel && p.wandel.length){
+      h += abschnitt(T("Was sich für Sie ändert"),
+        '<div class="kp-wandel">' +
+          '<div class="kp-wandel-kopf" aria-hidden="true"><span>' + T("Vorher") + '</span><span></span><span>' + T("Nachher") + '</span></div>' +
+          p.wandel.map(function(w){
+            return '<div class="kp-wandel-zeile">' +
+              '<div class="kp-wandel-feld" data-art="vorher">' + icon("kreuz") + '<span><span class="kp-nur-vorlesen">' + T("Vorher") + ': </span>' + esc(tx(w[0])) + '</span></div>' +
+              '<div class="kp-wandel-pfeil" aria-hidden="true">' + icon("pfeil") + '</div>' +
+              '<div class="kp-wandel-feld" data-art="nachher">' + icon("haken") + '<span><span class="kp-nur-vorlesen">' + T("Nachher") + ': </span>' + esc(tx(w[1])) + '</span></div>' +
+            '</div>';
+          }).join("") +
+        '</div>' +
+        (p.passt && p.passt.length ?
+          '<div class="kp-passt">' +
+            '<div class="kp-passt-titel">' + T("Passt zu Ihnen, wenn …") + '</div>' +
+            '<ul>' + p.passt.map(function(t){ return '<li>' + esc(tx(t)) + '</li>'; }).join("") + '</ul>' +
+            (p.hinweis ? '<p class="kp-hinweis"><b>' + T("Ehrlich gesagt:") + '</b> ' + esc(tx(p.hinweis)) + '</p>' : '') +
+          '</div>' : ''));
+    }
 
     h += abschnitt(T("So läuft es ab"),
       '<div class="kp-schritte">' + p.schritte.map(function(s, i){
@@ -185,13 +216,18 @@
         '<div id="demoZiel"></div>');
     }
 
-    h += abschnitt(T("Was Sie davon haben"),
-      '<div class="kp-mehrwert-karte">' +
-        '<div class="kp-mehrwert-kopf"><div>' + icon("person") + '</div><h3>' + T("Ihr Nutzen") + '</h3></div>' +
-        '<div class="kp-punkte">' + p.nutzen.map(function(t){
-          return '<div class="kp-punkt-zeile">' + icon("haken") + '<span>' + esc(tx(t)) + '</span></div>';
-        }).join("") + '</div>' +
-      '</div>');
+    /* — Der ausführliche Text bleibt erhalten, aber eingeklappt — */
+    h += '<section class="reveal"><details class="kp-genauer">' +
+        '<summary><span>' + T("Genauer erklärt") + '</span>' + icon("pfeil") + '</summary>' +
+        '<div class="kp-genauer-inhalt">' +
+          '<div><div class="kp-res-titel">' + T("Was das ist") + '</div>' +
+            '<p>' + esc(tx(p.wasIstDas)) + '</p></div>' +
+          '<div><div class="kp-res-titel">' + T("Ihr Nutzen") + '</div>' +
+            '<div class="kp-punkte">' + p.nutzen.map(function(t){
+              return '<div class="kp-punkt-zeile">' + icon("haken") + '<span>' + esc(tx(t)) + '</span></div>';
+            }).join("") + '</div></div>' +
+        '</div>' +
+      '</details></section>';
 
     h += abschnitt(T("Preis"),
       '<div class="kp-preisfelder">' +
