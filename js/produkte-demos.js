@@ -157,6 +157,12 @@
   function tx(s){
     return window.HD ? window.HD.text(s) : String(s).replace(/\{\{preis:[\w-]+\|([^}]*)\}\}/g, "$1");
   }
+  /* Szenario-Texte sind reiner Text: vor dem Einsetzen ins HTML absichern */
+  function esc(t){
+    return String(t).replace(/[&<>"]/g, function(z){
+      return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[z];
+    });
+  }
   /* Kopie eines Szenarios mit übersetzten Texten – Rollen (zeilen[i][1]) und
      Farbtöne (balken[i][1]) sind Kennungen und bleiben (siehe tools/js-texte.mjs) */
   function uebersetze(sz){
@@ -218,22 +224,22 @@
 
   /* ---------- fluss ---------- */
   function baueFluss(sz, buehne){
-    var html = '<div class="kp-demo-label">' + sz.label + '</div><div class="kp-fluss">';
+    var html = '<div class="kp-demo-label">' + esc(sz.label) + '</div><div class="kp-fluss">';
     sz.knoten.forEach(function(k, i){
       if (i) html += PFEIL;
-      html += '<div class="kp-knoten" data-nr="' + i + '">' + k + '</div>';
+      html += '<div class="kp-knoten" data-nr="' + i + '">' + esc(k) + '</div>';
     });
     html += '</div>';
     if (sz.vergleich){
-      html += '<div class="kp-demo-label" style="margin-top:18px">' + (sz.label2 || T("Zeitaufwand im Vergleich")) + '</div><div class="kp-vergleich">';
+      html += '<div class="kp-demo-label" style="margin-top:18px">' + esc(sz.label2 || T("Zeitaufwand im Vergleich")) + '</div><div class="kp-vergleich">';
       sz.vergleich.forEach(function(b){
-        html += '<div class="kp-balken-zeile"><span>' + b[0] + '</span>' +
-                '<div class="kp-balken-bahn"><div class="kp-balken-fuell" data-ton="' + b[1] + '" data-breite="' + b[2] + '"></div></div>' +
-                '<span class="kp-balken-wert">' + b[3] + '</span></div>';
+        html += '<div class="kp-balken-zeile"><span>' + esc(b[0]) + '</span>' +
+                '<div class="kp-balken-bahn"><div class="kp-balken-fuell" data-ton="' + esc(b[1]) + '" data-breite="' + Number(b[2]) + '"></div></div>' +
+                '<span class="kp-balken-wert">' + esc(b[3]) + '</span></div>';
       });
       html += '</div>';
     }
-    html += '<div class="kp-ergebnis">' + HAKEN + '<span>' + sz.ergebnis + '</span></div>';
+    html += '<div class="kp-ergebnis">' + HAKEN + '<span>' + esc(sz.ergebnis) + '</span></div>';
     buehne.innerHTML = html;
   }
 
@@ -261,13 +267,13 @@
 
   /* ---------- vergleich ---------- */
   function baueVergleich(sz, buehne){
-    var html = '<div class="kp-demo-label">' + sz.label + '</div><div class="kp-vergleich">';
+    var html = '<div class="kp-demo-label">' + esc(sz.label) + '</div><div class="kp-vergleich">';
     sz.balken.forEach(function(b, i){
-      html += '<div class="kp-balken-zeile"><span>' + b[0] + '</span>' +
-              '<div class="kp-balken-bahn"><div class="kp-balken-fuell" data-nr="' + i + '" data-ton="' + b[1] + '" data-breite="' + b[2] + '"></div></div>' +
+      html += '<div class="kp-balken-zeile"><span>' + esc(b[0]) + '</span>' +
+              '<div class="kp-balken-bahn"><div class="kp-balken-fuell" data-nr="' + i + '" data-ton="' + esc(b[1]) + '" data-breite="' + Number(b[2]) + '"></div></div>' +
               '<span class="kp-balken-wert" data-nr="' + i + '">—</span></div>';
     });
-    html += '</div><div class="kp-ergebnis">' + HAKEN + '<span>' + sz.ergebnis + '</span></div>';
+    html += '</div><div class="kp-ergebnis">' + HAKEN + '<span>' + esc(sz.ergebnis) + '</span></div>';
     buehne.innerHTML = html;
   }
 
