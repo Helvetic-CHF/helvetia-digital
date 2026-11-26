@@ -6488,5 +6488,245 @@
   "en": "Zurich, Switzerland",
   "fr": "Zurich, Suisse",
   "es": "Zúrich, Suiza"
+ },
+ "KI-Agent nach Mass": {
+  "en": "Custom AI agent",
+  "fr": "Agent IA sur mesure",
+  "es": "Agente de IA a medida"
+ },
+ "Ein digitaler Mitarbeiter erledigt eine ganze Aufgabe – Sie geben nur noch frei.": {
+  "en": "A digital employee handles a whole task – you just approve.",
+  "fr": "Un collaborateur numérique accomplit toute une tâche – vous n’avez plus qu’à valider.",
+  "es": "Un empleado digital se encarga de una tarea completa: usted solo da el visto bueno."
+ },
+ "Lesen, prüfen, vergleichen, Entwurf vorlegen: ein KI-Agent für genau eine Aufgabe in Ihrem Betrieb.": {
+  "en": "Read, check, compare, present a draft: an AI agent for exactly one task in your business.",
+  "fr": "Lire, vérifier, comparer, présenter un projet : un agent IA pour une tâche précise dans votre entreprise.",
+  "es": "Leer, revisar, comparar y presentar un borrador: un agente de IA para una tarea concreta de su empresa."
+ },
+ "Eine Aufgabe frisst jede Woche Stunden, und kein Standardprogramm nimmt sie Ihnen ab, weil jeder Fall ein bisschen anders ist.": {
+  "en": "One task eats up hours every week, and no standard software can take it off your hands because every case is slightly different.",
+  "fr": "Une tâche vous coûte des heures chaque semaine, et aucun logiciel standard ne peut vous en décharger, car chaque cas est un peu différent.",
+  "es": "Una tarea le consume horas cada semana y ningún programa estándar se la quita de encima, porque cada caso es un poco distinto."
+ },
+ "Ein KI-Agent erledigt die Aufgabe Schritt für Schritt mit Ihren Programmen und legt Ihnen das Ergebnis zur Freigabe vor.": {
+  "en": "An AI agent completes the task step by step using your software and presents the result for your approval.",
+  "fr": "Un agent IA accomplit la tâche étape par étape avec vos logiciels et vous soumet le résultat pour validation.",
+  "es": "Un agente de IA realiza la tarea paso a paso con sus programas y le presenta el resultado para su aprobación."
+ },
+ "Jeder Vertrag, jede Anfrage wird von Hand durchgearbeitet": {
+  "en": "Every contract, every enquiry is worked through by hand",
+  "fr": "Chaque contrat, chaque demande est traité à la main",
+  "es": "Cada contrato y cada consulta se revisa a mano"
+ },
+ "Der Agent liest, prüft und markiert das Wichtige": {
+  "en": "The agent reads, checks and flags what matters",
+  "fr": "L’agent lit, vérifie et signale l’essentiel",
+  "es": "El agente lee, revisa y señala lo importante"
+ },
+ "Das Wissen steckt in einem einzigen Kopf": {
+  "en": "The know-how sits in one single head",
+  "fr": "Le savoir est dans une seule tête",
+  "es": "El conocimiento está en una sola cabeza"
+ },
+ "Der Ablauf ist festgehalten und läuft auch in den Ferien": {
+  "en": "The process is documented and keeps running during holidays",
+  "fr": "Le processus est documenté et fonctionne aussi pendant les vacances",
+  "es": "El proceso está documentado y funciona también en vacaciones"
+ },
+ "Unklar, was eine KI mit Ihren Daten macht": {
+  "en": "Unclear what an AI does with your data",
+  "fr": "On ne sait pas ce qu’une IA fait de vos données",
+  "es": "No está claro qué hace una IA con sus datos"
+ },
+ "Jeder Schritt ist protokolliert, Sie geben Wichtiges frei": {
+  "en": "Every step is logged, you approve what matters",
+  "fr": "Chaque étape est consignée, vous validez l’essentiel",
+  "es": "Cada paso queda registrado y usted aprueba lo importante"
+ },
+ "jeder Fall etwas anders aussieht, aber nach denselben Regeln beurteilt wird": {
+  "en": "every case looks a little different but is judged by the same rules",
+  "fr": "chaque cas est un peu différent mais jugé selon les mêmes règles",
+  "es": "cada caso es algo distinto, pero se evalúa con las mismas reglas"
+ },
+ "Ihr Team Stunden mit Lesen, Prüfen und Zusammenfassen verbringt": {
+  "en": "your team spends hours reading, checking and summarising",
+  "fr": "votre équipe passe des heures à lire, vérifier et résumer",
+  "es": "su equipo pasa horas leyendo, revisando y resumiendo"
+ },
+ "Sie KI nutzen wollen, ohne die Kontrolle abzugeben": {
+  "en": "you want to use AI without giving up control",
+  "fr": "vous voulez utiliser l’IA sans perdre le contrôle",
+  "es": "quiere usar la IA sin perder el control"
+ },
+ "Läuft Ihr Ablauf immer gleich, reicht das Automatisierungs-Paket – das klären wir im Erstgespräch, bevor Sie etwas kaufen.": {
+  "en": "If your process always runs the same way, the automation package is enough – we clarify this in the first meeting, before you buy anything.",
+  "fr": "Si votre processus est toujours identique, le pack d’automatisation suffit – nous le clarifions lors du premier entretien, avant tout achat.",
+  "es": "Si su proceso es siempre igual, basta con el paquete de automatización; lo aclaramos en la primera reunión, antes de que compre nada."
+ },
+ "Aufgabe klären": {
+  "en": "Define the task",
+  "fr": "Clarifier la tâche",
+  "es": "Definir la tarea"
+ },
+ "Welche Aufgabe, wie oft, was darf nie schiefgehen? Reicht etwas Einfacheres, sagen wir es Ihnen.": {
+  "en": "Which task, how often, what must never go wrong? If something simpler is enough, we will tell you.",
+  "fr": "Quelle tâche, à quelle fréquence, qu’est-ce qui ne doit jamais mal tourner ? Si une solution plus simple suffit, nous vous le disons.",
+  "es": "¿Qué tarea, con qué frecuencia, qué no debe fallar nunca? Si basta con algo más sencillo, se lo decimos."
+ },
+ "Bauplan festhalten": {
+  "en": "Write down the blueprint",
+  "fr": "Établir le plan",
+  "es": "Fijar el plan"
+ },
+ "Werkzeuge, Freigaben, Grenzen und Testfälle aus Ihren echten Beispielen — schriftlich, bevor gebaut wird.": {
+  "en": "Tools, approvals, limits and test cases from your real examples — in writing, before anything is built.",
+  "fr": "Outils, validations, limites et cas de test tirés de vos exemples réels — par écrit, avant la construction.",
+  "es": "Herramientas, aprobaciones, límites y casos de prueba a partir de sus ejemplos reales, por escrito y antes de construir."
+ },
+ "Bauen und parallel testen": {
+  "en": "Build and test in parallel",
+  "fr": "Construire et tester en parallèle",
+  "es": "Construir y probar en paralelo"
+ },
+ "Der Agent läuft zuerst neben dem bisherigen Weg, bis die Ergebnisse sitzen.": {
+  "en": "The agent first runs alongside your current process until the results are right.",
+  "fr": "L’agent fonctionne d’abord en parallèle de votre méthode actuelle, jusqu’à ce que les résultats soient justes.",
+  "es": "El agente funciona primero junto al proceso actual hasta que los resultados sean correctos."
+ },
+ "Übergeben und betreuen": {
+  "en": "Hand over and support",
+  "fr": "Remettre et accompagner",
+  "es": "Entregar y acompañar"
+ },
+ "Schulung, Protokoll und Aus-Schalter — auf Wunsch mit laufender Betreuung.": {
+  "en": "Training, log and off switch — with ongoing support if you wish.",
+  "fr": "Formation, journal et interrupteur d’arrêt — avec un suivi continu si vous le souhaitez.",
+  "es": "Formación, registro e interruptor de apagado, con soporte continuo si lo desea."
+ },
+ "Lesen, Prüfen und Zusammenfassen übernimmt der Agent": {
+  "en": "The agent takes over reading, checking and summarising",
+  "fr": "L’agent se charge de lire, vérifier et résumer",
+  "es": "El agente se encarga de leer, revisar y resumir"
+ },
+ "Sie geben Wichtiges frei, bevor etwas rausgeht": {
+  "en": "You approve what matters before anything goes out",
+  "fr": "Vous validez l’essentiel avant tout envoi",
+  "es": "Usted aprueba lo importante antes de que salga nada"
+ },
+ "Nur offizielle Schnittstellen — keine Sperren umgangen": {
+  "en": "Official interfaces only — no blocks bypassed",
+  "fr": "Uniquement des interfaces officielles — aucun blocage contourné",
+  "es": "Solo interfaces oficiales, sin saltarse ningún bloqueo"
+ },
+ "Jeder Schritt nachvollziehbar protokolliert": {
+  "en": "Every step traceably logged",
+  "fr": "Chaque étape consignée de façon traçable",
+  "es": "Cada paso registrado de forma trazable"
+ },
+ "Wer einen Agenten mit Kundendaten arbeiten lässt, braucht die Datenschutzfrage sauber beantwortet.": {
+  "en": "Anyone who lets an agent work with customer data needs the data protection question properly answered.",
+  "fr": "Qui confie des données clients à un agent doit avoir réglé proprement la question de la protection des données.",
+  "es": "Quien deja que un agente trabaje con datos de clientes necesita tener bien resuelta la cuestión de la protección de datos."
+ },
+ "Agent starten": {
+  "en": "Start agent",
+  "fr": "Lancer l’agent",
+  "es": "Iniciar agente"
+ },
+ "Was der Agent erledigt": {
+  "en": "What the agent does",
+  "fr": "Ce que fait l’agent",
+  "es": "Lo que hace el agente"
+ },
+ "Ihre Freigabe": {
+  "en": "Your approval",
+  "fr": "Votre validation",
+  "es": "Su aprobación"
+ },
+ "6 von 24 Klauseln markiert · je mit Zitat, Erklärung und Gegenvorschlag · nichts geht ohne Ihr Ja raus": {
+  "en": "6 of 24 clauses flagged · each with quote, explanation and counter-proposal · nothing goes out without your yes",
+  "fr": "6 clauses sur 24 signalées · chacune avec citation, explication et contre-proposition · rien ne part sans votre accord",
+  "es": "6 de 24 cláusulas señaladas · cada una con cita, explicación y contrapropuesta · nada sale sin su sí"
+ },
+ "Alle Seiten lesen": {
+  "en": "Read every page",
+  "fr": "Lire toutes les pages",
+  "es": "Leer todas las páginas"
+ },
+ "Ausstieg": {
+  "en": "Exit",
+  "fr": "Sortie",
+  "es": "Salida"
+ },
+ "Beispiel: Vertragsprüfung": {
+  "en": "Example: contract review",
+  "fr": "Exemple : vérification de contrat",
+  "es": "Ejemplo: revisión de contrato"
+ },
+ "Fallen prüfen": {
+  "en": "Check traps",
+  "fr": "Vérifier les pièges",
+  "es": "Revisar trampas"
+ },
+ "Freelancer-Vertrag, 60 Seiten, 24 Klauseln": {
+  "en": "Freelance contract, 60 pages, 24 clauses",
+  "fr": "Contrat de freelance, 60 pages, 24 clauses",
+  "es": "Contrato de autónomo, 60 páginas, 24 cláusulas"
+ },
+ "Gefundene Fallen nach Risiko": {
+  "en": "Traps found, by risk",
+  "fr": "Pièges trouvés, par risque",
+  "es": "Trampas encontradas, por riesgo"
+ },
+ "Gegenvorschläge schreiben": {
+  "en": "Write counter-proposals",
+  "fr": "Rédiger des contre-propositions",
+  "es": "Redactar contrapropuestas"
+ },
+ "Haftung": {
+  "en": "Liability",
+  "fr": "Responsabilité",
+  "es": "Responsabilidad"
+ },
+ "IP-Rechte": {
+  "en": "IP rights",
+  "fr": "Droits PI",
+  "es": "Derechos PI"
+ },
+ "Jede Klausel bewerten": {
+  "en": "Score every clause",
+  "fr": "Évaluer chaque clause",
+  "es": "Evaluar cada cláusula"
+ },
+ "Verlängerung": {
+  "en": "Renewal",
+  "fr": "Reconduction",
+  "es": "Renovación"
+ },
+ "Zahlung": {
+  "en": "Payment",
+  "fr": "Paiement",
+  "es": "Pago"
+ },
+ "hoch": {
+  "en": "high",
+  "fr": "élevé",
+  "es": "alto"
+ },
+ "mittel": {
+  "en": "medium",
+  "fr": "moyen",
+  "es": "medio"
+ },
+ "Ein KI-Agent ist ein digitaler Mitarbeiter für eine klar umrissene Aufgabe. Anders als ein Chatbot beantwortet er nicht nur Fragen, sondern arbeitet selbst: Er liest Dokumente und Mails, nutzt Ihre Programme über offizielle Schnittstellen, entscheidet unterwegs, was als Nächstes zu tun ist, und legt Ihnen einen fertigen Entwurf vor. Beispiele: Verträge auf riskante Klauseln prüfen, Offertanfragen vorsortieren und fehlende Angaben nachfragen oder Ausschreibungen regelmässig zusammentragen. Sie sehen jederzeit, was er tut: jede Fundstelle mit Zitat, Erklärung in einfachen Worten und Gegenvorschlag, nach Wichtigkeit geordnet, dazu ein Protokoll jedes Schritts. Bezahlen, Verschicken oder Unterschreiben bleibt bei Ihnen — der Agent fragt vorher. Bei Verträgen ersetzt er keine Rechtsberatung, er bereitet sie vor. Weil jeder Betrieb anders arbeitet, bauen wir jeden Agenten nach Mass; den Preis nennen wir nach dem Erstgespräch.": {
+  "en": "An AI agent is a digital employee for one clearly defined task. Unlike a chatbot, it does not just answer questions – it does the work itself: it reads documents and emails, uses your software through official interfaces, decides along the way what to do next and presents you with a finished draft. Examples: checking contracts for risky clauses, pre-sorting quote requests and asking for missing details, or regularly gathering tenders. You can always see what it is doing: every finding with a quote, a plain-language explanation and a counter-proposal, ranked by importance, plus a log of every step. Paying, sending or signing stays with you — the agent asks first. For contracts it does not replace legal advice, it prepares it. Because every business works differently, we build every agent to measure; we quote the price after the first meeting.",
+  "fr": "Un agent IA est un collaborateur numérique dédié à une tâche clairement définie. Contrairement à un chatbot, il ne se contente pas de répondre aux questions, il travaille lui-même : il lit documents et e-mails, utilise vos logiciels via des interfaces officielles, décide en cours de route de la suite et vous présente un projet abouti. Exemples : vérifier les clauses à risque des contrats, trier les demandes d’offre et réclamer les informations manquantes, ou rassembler régulièrement les appels d’offres. Vous voyez à tout moment ce qu’il fait : chaque constat avec citation, explication en mots simples et contre-proposition, classé par importance, ainsi qu’un journal de chaque étape. Payer, envoyer ou signer reste votre affaire — l’agent demande d’abord. Pour les contrats, il ne remplace pas un conseil juridique, il le prépare. Comme chaque entreprise fonctionne différemment, nous construisons chaque agent sur mesure ; le prix est fixé après le premier entretien.",
+  "es": "Un agente de IA es un empleado digital para una tarea claramente definida. A diferencia de un chatbot, no solo responde preguntas, sino que trabaja por sí mismo: lee documentos y correos, usa sus programas a través de interfaces oficiales, decide sobre la marcha qué hacer a continuación y le presenta un borrador terminado. Ejemplos: revisar contratos en busca de cláusulas de riesgo, preclasificar solicitudes de presupuesto y pedir los datos que faltan, o recopilar licitaciones con regularidad. Usted ve en todo momento lo que hace: cada hallazgo con cita, explicación en palabras sencillas y contrapropuesta, ordenado por importancia, además de un registro de cada paso. Pagar, enviar o firmar sigue siendo cosa suya: el agente pregunta antes. En los contratos no sustituye el asesoramiento jurídico, lo prepara. Como cada empresa trabaja de forma distinta, construimos cada agente a medida; el precio se lo indicamos tras la primera reunión."
+ },
+ "Konkurrenz": {
+  "en": "Non-compete",
+  "fr": "Concurrence",
+  "es": "Competencia"
  }
 }

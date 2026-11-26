@@ -50,6 +50,14 @@
       vergleich:[["Von Hand","grau",100,"25 Min."],["Automatisch","gruen",4,"40 Sek."]],
       ergebnis:"Offerte liegt zur Freigabe bereit · 24 Minuten gespart, bei jeder Anfrage" },
 
+    agent: { art:"fluss", titel:"Beispiel: Vertragsprüfung", status:"Freelancer-Vertrag, 60 Seiten, 24 Klauseln", knopf:"Agent starten",
+      label:"Was der Agent erledigt",
+      knoten:["Alle Seiten lesen","Jede Klausel bewerten","Fallen prüfen","Gegenvorschläge schreiben","Ihre Freigabe"],
+      label2:"Gefundene Fallen nach Risiko",
+      vergleich:[["Haftung","blau",100,"hoch"],["IP-Rechte","blau",100,"hoch"],["Konkurrenz","blau",100,"hoch"],
+                 ["Verlängerung","grau",60,"mittel"],["Zahlung","grau",60,"mittel"],["Ausstieg","grau",60,"mittel"]],
+      ergebnis:"6 von 24 Klauseln markiert · je mit Zitat, Erklärung und Gegenvorschlag · nichts geht ohne Ihr Ja raus" },
+
     website: { art:"vergleich", titel:"Alte gegen neue Seite", status:"Gemessen auf dem Handy", knopf:"Vergleich starten",
       label:"Was sich ändert",
       balken:[
@@ -154,7 +162,7 @@
   function uebersetze(sz){
     var k = {};
     Object.keys(sz).forEach(function(f){ k[f] = sz[f]; });
-    ["titel", "status", "knopf", "label", "ergebnis"].forEach(function(f){ if (k[f]) k[f] = tx(k[f]); });
+    ["titel", "status", "knopf", "label", "label2", "ergebnis"].forEach(function(f){ if (k[f]) k[f] = tx(k[f]); });
     if (k.zeilen) k.zeilen = k.zeilen.map(function(z){ return [tx(z[0]), z[1], tx(z[2])]; });
     if (k.knoten) k.knoten = k.knoten.map(tx);
     ["balken", "vergleich"].forEach(function(f){
@@ -217,7 +225,7 @@
     });
     html += '</div>';
     if (sz.vergleich){
-      html += '<div class="kp-demo-label" style="margin-top:18px">' + T("Zeitaufwand im Vergleich") + '</div><div class="kp-vergleich">';
+      html += '<div class="kp-demo-label" style="margin-top:18px">' + (sz.label2 || T("Zeitaufwand im Vergleich")) + '</div><div class="kp-vergleich">';
       sz.vergleich.forEach(function(b){
         html += '<div class="kp-balken-zeile"><span>' + b[0] + '</span>' +
                 '<div class="kp-balken-bahn"><div class="kp-balken-fuell" data-ton="' + b[1] + '" data-breite="' + b[2] + '"></div></div>' +

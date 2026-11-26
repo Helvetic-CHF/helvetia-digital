@@ -549,6 +549,34 @@ const PRODUKTE = [
   danach: ["ki-pruefung", "Wer ein eigenes Modell betreibt, braucht die Datenschutzfrage sauber beantwortet."]
 },
 
+{
+  id: "ki-agent", stufe: 4, icon: "agent", objekt: "ebenen", badge: "Neu",
+  name: "KI-Agent nach Mass",
+  kurz: "Ein digitaler Mitarbeiter erledigt eine ganze Aufgabe – Sie geben nur noch frei.",
+  einzeiler: "Lesen, prüfen, vergleichen, Entwurf vorlegen: ein KI-Agent für genau eine Aufgabe in Ihrem Betrieb.",
+  preis: "Auf Anfrage", anfrage: true,
+  problem: "Eine Aufgabe frisst jede Woche Stunden, und kein Standardprogramm nimmt sie Ihnen ab, weil jeder Fall ein bisschen anders ist.",
+  ergebnis: "Ein KI-Agent erledigt die Aufgabe Schritt für Schritt mit Ihren Programmen und legt Ihnen das Ergebnis zur Freigabe vor.",
+  wandel: [["Jeder Vertrag, jede Anfrage wird von Hand durchgearbeitet", "Der Agent liest, prüft und markiert das Wichtige"], ["Das Wissen steckt in einem einzigen Kopf", "Der Ablauf ist festgehalten und läuft auch in den Ferien"], ["Unklar, was eine KI mit Ihren Daten macht", "Jeder Schritt ist protokolliert, Sie geben Wichtiges frei"]],
+  passt: ["jeder Fall etwas anders aussieht, aber nach denselben Regeln beurteilt wird", "Ihr Team Stunden mit Lesen, Prüfen und Zusammenfassen verbringt", "Sie KI nutzen wollen, ohne die Kontrolle abzugeben"],
+  hinweis: "Läuft Ihr Ablauf immer gleich, reicht das Automatisierungs-Paket – das klären wir im Erstgespräch, bevor Sie etwas kaufen.",
+  wasIstDas: "Ein KI-Agent ist ein digitaler Mitarbeiter für eine klar umrissene Aufgabe. Anders als ein Chatbot beantwortet er nicht nur Fragen, sondern arbeitet selbst: Er liest Dokumente und Mails, nutzt Ihre Programme über offizielle Schnittstellen, entscheidet unterwegs, was als Nächstes zu tun ist, und legt Ihnen einen fertigen Entwurf vor. Beispiele: Verträge auf riskante Klauseln prüfen, Offertanfragen vorsortieren und fehlende Angaben nachfragen oder Ausschreibungen regelmässig zusammentragen. Sie sehen jederzeit, was er tut: jede Fundstelle mit Zitat, Erklärung in einfachen Worten und Gegenvorschlag, nach Wichtigkeit geordnet, dazu ein Protokoll jedes Schritts. Bezahlen, Verschicken oder Unterschreiben bleibt bei Ihnen — der Agent fragt vorher. Bei Verträgen ersetzt er keine Rechtsberatung, er bereitet sie vor. Weil jeder Betrieb anders arbeitet, bauen wir jeden Agenten nach Mass; den Preis nennen wir nach dem Erstgespräch.",
+  schritte: [
+    ["Aufgabe klären", "Welche Aufgabe, wie oft, was darf nie schiefgehen? Reicht etwas Einfacheres, sagen wir es Ihnen."],
+    ["Bauplan festhalten", "Werkzeuge, Freigaben, Grenzen und Testfälle aus Ihren echten Beispielen — schriftlich, bevor gebaut wird."],
+    ["Bauen und parallel testen", "Der Agent läuft zuerst neben dem bisherigen Weg, bis die Ergebnisse sitzen."],
+    ["Übergeben und betreuen", "Schulung, Protokoll und Aus-Schalter — auf Wunsch mit laufender Betreuung."]
+  ],
+  demo: "agent",
+  nutzen: [
+    "Lesen, Prüfen und Zusammenfassen übernimmt der Agent",
+    "Sie geben Wichtiges frei, bevor etwas rausgeht",
+    "Nur offizielle Schnittstellen — keine Sperren umgangen",
+    "Jeder Schritt nachvollziehbar protokolliert"
+  ],
+  danach: ["ki-pruefung", "Wer einen Agenten mit Kundendaten arbeiten lässt, braucht die Datenschutzfrage sauber beantwortet."]
+},
+
 /* ═══════════ 5 · BERATUNG & SCHULUNG ═══════════ */
 {
   id: "ki-pruefung", stufe: 5, icon: "paragraf", objekt: "karte",
