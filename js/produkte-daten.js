@@ -21,6 +21,7 @@ const NISCHEN = [
     ziel: "Für Fragen, die vor der Umsetzung geklärt sein müssen — was darf Ihr Betrieb mit KI, und was kann Ihr Team damit anfangen?" }
 ];
 
+/* garantie je Produkt: entwurf | abo | material | anfrage – Texte in js/produkte.js (GARANTIE), Übersicht auf produkte.html#garantie (14.12.2026) */
 /* zugeklappt: true = Band startet geschlossen, Knopf „Produkte anzeigen“ klappt die Karten auf (BSC 14.12.2026) */
 /* Alte Produkt-Kennungen (zusammengelegt am 14.12.2026) → neue Kennung; alte Links funktionieren weiter */
 const ALIAS = { "automatisierung": "ablaeufe", "buero-automatisierung": "ablaeufe",
@@ -29,7 +30,7 @@ const ALIAS = { "automatisierung": "ablaeufe", "buero-automatisierung": "ablaeuf
 const PRODUKTE = [
 
 {
-  id: "google-profil", nische: "gefunden", einstieg: true, icon: "auge", objekt: "karte",
+  id: "google-profil", nische: "gefunden", garantie: "entwurf", einstieg: true, icon: "auge", objekt: "karte",
   name: "Google-Profil & Sichtbarkeits-Check",
   kurz: "Profil eingerichtet, Einträge korrigiert, Bericht was fehlt.",
   einzeiler: "Ihr Betrieb taucht endlich dort auf, wo Ihre Kunden tatsächlich suchen.",
@@ -55,7 +56,7 @@ const PRODUKTE = [
   danach: ["website-basis", "Das Profil schickt Leute auf Ihre Website. Wenn die von 2018 ist, verlieren Sie sie dort wieder."]
 },
 {
-  id: "website-basis", nische: "website", einstieg: true, icon: "fenster", objekt: "browser",
+  id: "website-basis", nische: "website", garantie: "entwurf", einstieg: true, icon: "fenster", objekt: "browser",
   name: "Website Basis",
   kurz: "Bis zu 10 Seiten, mobil, Formular, SEO-Grundlagen.",
   einzeiler: "Ein Auftritt, der in den ersten fünf Sekunden Vertrauen schafft — auf dem Handy genauso wie am Rechner.",
@@ -81,7 +82,7 @@ const PRODUKTE = [
   danach: ["chatbot-basis", "Die Seite bringt jetzt Anfragen. Die Frage ist, wer sie abends um zehn beantwortet."]
 },
 {
-  id: "website-premium", nische: "website", icon: "wuerfel", objekt: "browser",
+  id: "website-premium", nische: "website", garantie: "entwurf", icon: "wuerfel", objekt: "browser",
   name: "Website Premium",
   kurz: "Mit Texten, Bildauswahl und Struktur — kein Baukasten.",
   einzeiler: "Die Seite, bei der auch die Texte und Bilder von uns kommen — nicht nur die Technik.",
@@ -107,7 +108,7 @@ const PRODUKTE = [
   danach: ["betreuungs-abo", "Eine gute Seite veraltet trotzdem. Die Frage ist nur, wer sie pflegt."]
 },
 {
-  id: "chatbot-basis", nische: "website", einstieg: true, icon: "chat", objekt: "chat",
+  id: "chatbot-basis", nische: "website", garantie: "entwurf", einstieg: true, icon: "chat", objekt: "chat",
   name: "KI-Chatbot",
   kurz: "Beantwortet die immer gleichen Fragen, rund um die Uhr.",
   einzeiler: "Die fünf Fragen, die jeder stellt, beantwortet er allein — auch nachts und am Sonntag.",
@@ -133,7 +134,7 @@ const PRODUKTE = [
   danach: ["telefonassistent", "Der Chat fängt ab, wer schreibt. Wer anruft, landet weiterhin im Leeren."]
 },
 {
-  id: "ki-bilder", nische: "bilder", auch: ["website"], einstieg: true, icon: "bild", objekt: "karte",
+  id: "ki-bilder", nische: "bilder", garantie: "material", auch: ["website"], einstieg: true, icon: "bild", objekt: "karte",
   name: "KI-Bilder & Produktfotos",
   kurz: "Produktbilder ohne Fotoshooting. Zehn Motive, druckfertig.",
   einzeiler: "Zehn saubere Produktbilder, ohne dass ein Fotograf kommen muss.",
@@ -159,7 +160,7 @@ const PRODUKTE = [
   danach: ["werbevideos", "Wenn die Bilder gut ankommen, ist die nächste Frage fast immer: geht das auch als Video?"]
 },
 {
-  id: "uebersetzung", nische: "website", auch: ["bilder"], einstieg: true, icon: "sprache", objekt: "karte",
+  id: "uebersetzung", nische: "website", garantie: "material", auch: ["bilder"], einstieg: true, icon: "sprache", objekt: "karte",
   name: "Übersetzung & Untertitel",
   kurz: "Video in fünf Sprachen — die Stimme bleibt dieselbe.",
   einzeiler: "Ein Video, fünf Sprachen — und es klingt weiterhin nach Ihnen.",
@@ -186,7 +187,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "telefonassistent", nische: "individuell", icon: "telefon", objekt: "telefon", badge: "Beliebt",
+  id: "telefonassistent", nische: "individuell", garantie: "entwurf", icon: "telefon", objekt: "telefon", badge: "Beliebt",
   name: "KI-Telefonassistent",
   kurz: "Nimmt Anrufe an, bucht Termine, verpasst nichts.",
   einzeiler: "Ein Mitarbeiter, der ans Telefon geht, wenn niemand sonst kann — und den Termin gleich einträgt.",
@@ -212,7 +213,7 @@ const PRODUKTE = [
   danach: ["ablaeufe", "Der Assistent nimmt die Anrufe entgegen — aber die Offerte schreiben Sie immer noch selbst."]
 },
 {
-  id: "content-betreuung", nische: "gefunden", icon: "balken", objekt: "karte",
+  id: "content-betreuung", nische: "gefunden", garantie: "abo", icon: "balken", objekt: "karte",
   name: "Content- & Social-Betreuung",
   kurz: "Posts, Newsletter und Bilder — monatlich, verlässlich.",
   einzeiler: "Ihr Betrieb ist jeden Monat sichtbar, ohne dass jemand bei Ihnen daran denken muss.",
@@ -238,7 +239,7 @@ const PRODUKTE = [
   danach: ["werbevideos", "Text und Bild laufen. Videos sind das, was in der Zeitleiste tatsächlich hängenbleibt."]
 },
 {
-  id: "werbevideos", nische: "bilder", icon: "film", objekt: "karte",
+  id: "werbevideos", nische: "bilder", garantie: "material", icon: "film", objekt: "karte",
   name: "Werbe- & Immobilienvideos",
   kurz: "Aus Fotos wird ein Clip. Ein Dreh kostet {{preis:dreh|1’500}} — das hier ab {{preis:dreh-ab|1’200}}.",
   einzeiler: "Aus vorhandenen Fotos entsteht ein Video, ohne dass ein Team anrücken muss.",
@@ -264,7 +265,7 @@ const PRODUKTE = [
   danach: ["clipping", "Ein Video ist ein Video. In dreissig Clips zerlegt und laufend veröffentlicht wird daraus Reichweite."]
 },
 {
-  id: "clipping", nische: "gefunden", icon: "schere", objekt: "karte", badge: "Neu",
+  id: "clipping", nische: "gefunden", garantie: "abo", icon: "schere", objekt: "karte", badge: "Neu",
   name: "Clipping & Reichweite",
   kurz: "Aus einem Video werden 30 Clips im Monat — auf TikTok, Reels und Shorts.",
   einzeiler: "Viele kurze Clips statt ein Beitrag — so entstehen Aufrufe, die man sonst teuer kaufen müsste.",
@@ -290,7 +291,7 @@ const PRODUKTE = [
   danach: ["content-betreuung", "Die Clips bringen Leute aufs Profil. Was sie dort vorfinden, muss dann auch gepflegt sein."]
 },
 {
-  id: "betreuungs-abo", nische: "betreuung", icon: "schild", objekt: "karte",
+  id: "betreuungs-abo", nische: "betreuung", garantie: "abo", icon: "schild", objekt: "karte",
   name: "Betreuungs-Abo",
   kurz: "Pflege, Inhalte, Google-Profil — Sie müssen nichts tun.",
   einzeiler: "Ihre Seite bleibt aktuell, sicher und auffindbar, ohne dass Sie sich kümmern müssen.",
@@ -317,7 +318,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "ablaeufe", nische: "individuell", icon: "knoten", objekt: "knoten",
+  id: "ablaeufe", nische: "individuell", garantie: "entwurf", icon: "knoten", objekt: "knoten",
   name: "Abläufe automatisieren",
   kurz: "Anfragen, Belege, Mails und Protokolle laufen ohne Handarbeit durch.",
   einzeiler: "Was heute jemand von Hand abtippt, sortiert oder nachfasst, läuft ab morgen von allein durch.",
@@ -348,7 +349,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "offerten-assistent", nische: "individuell", icon: "offerte", objekt: "knoten",
+  id: "offerten-assistent", nische: "individuell", garantie: "entwurf", icon: "offerte", objekt: "knoten",
   name: "Offerten- & Ausschreibungs-Assistent",
   kurz: "Antwortet auf Ausschreibungen in Stunden statt Tagen.",
   einzeiler: "Mehr Aufträge beim gleichen Team, weil Sie schneller antworten als die Konkurrenz.",
@@ -374,7 +375,7 @@ const PRODUKTE = [
   danach: ["wissensassistent", "Der Assistent kennt Ihre Offerten. Der nächste Schritt ist: er kennt alles."]
 },
 {
-  id: "wissensassistent", nische: "individuell", icon: "buch", objekt: "buch",
+  id: "wissensassistent", nische: "individuell", garantie: "entwurf", icon: "buch", objekt: "buch",
   name: "KI-Wissensassistent",
   kurz: "Beantwortet Fragen aus Ihren eigenen Dokumenten — mit Quellenangabe.",
   einzeiler: "Ihr gesamtes Firmenwissen wird durchsuchbar — mit Angabe, wo es steht.",
@@ -400,7 +401,7 @@ const PRODUKTE = [
   danach: ["daten-ki", "Wenn der Assistent Ihre Dokumente kennt, ist der nächste Schritt ein Modell, das Ihre Sprache spricht."]
 },
 {
-  id: "eigene-app", nische: "individuell", icon: "handy", objekt: "handy",
+  id: "eigene-app", nische: "individuell", garantie: "entwurf", icon: "handy", objekt: "handy",
   name: "Eigene App",
   kurz: "iOS und Android, ein Backend, Push-Nachrichten, Veröffentlichung inklusive.",
   einzeiler: "Wenn eine Website nicht mehr reicht — Treueprogramm, Bestellung, interne Abläufe.",
@@ -427,7 +428,7 @@ const PRODUKTE = [
   danach: ["kundenportal", "Eine App für Kunden ist der halbe Weg. Der ganze ist die Software dahinter."]
 },
 {
-  id: "daten-ki", nische: "individuell", icon: "daten", objekt: "knoten",
+  id: "daten-ki", nische: "individuell", garantie: "entwurf", icon: "daten", objekt: "knoten",
   name: "Ihre Daten für KI",
   kurz: "Erst Ordnung in Listen und Altsysteme, dann auf Wunsch ein Modell, das Ihre Sprache spricht.",
   einzeiler: "Die unsichtbare Vorstufe, ohne die alle anderen KI-Projekte scheitern.",
@@ -458,7 +459,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "kundenportal", nische: "individuell", icon: "raster", objekt: "ebenen",
+  id: "kundenportal", nische: "individuell", garantie: "anfrage", icon: "raster", objekt: "ebenen",
   name: "Branchen-Software / Kundenportal",
   kurz: "Nach Mass gebaut für genau Ihren Ablauf. Nichts von der Stange.",
   einzeiler: "Software, die genau Ihren Ablauf abbildet — nicht umgekehrt.",
@@ -485,7 +486,7 @@ const PRODUKTE = [
   danach: ["digitalisierungs-programm", "Wenn die Software läuft, gehören Auftritt, Abläufe und Betreuung in einen Vertrag."]
 },
 {
-  id: "digitalisierungs-programm", nische: "individuell", icon: "stern", objekt: "ebenen",
+  id: "digitalisierungs-programm", nische: "individuell", garantie: "anfrage", icon: "stern", objekt: "ebenen",
   name: "Digitalisierungs-Programm",
   kurz: "Auftritt, Automatisierung, Software und Betreuung als ein Vertrag.",
   einzeiler: "Ein Vertrag über ein Jahr statt fünf Einzelaufträge — planbar für Sie.",
@@ -512,7 +513,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "ki-agent", nische: "werkstatt", icon: "agent", objekt: "ebenen", badge: "Neu",
+  id: "ki-agent", nische: "werkstatt", garantie: "anfrage", icon: "agent", objekt: "ebenen", badge: "Neu",
   name: "KI-Agent nach Mass",
   kurz: "Ein digitaler Mitarbeiter erledigt eine ganze Aufgabe – Sie geben nur noch frei.",
   einzeiler: "Lesen, prüfen, vergleichen, Entwurf vorlegen: ein KI-Agent für genau eine Aufgabe in Ihrem Betrieb.",
@@ -540,7 +541,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "ki-pruefung", nische: "beratung", icon: "paragraf", objekt: "karte",
+  id: "ki-pruefung", nische: "beratung", garantie: "anfrage", icon: "paragraf", objekt: "karte",
   name: "KI-Prüfung & Datenschutz-Beratung",
   kurz: "Was darf Ihr Betrieb mit KI, was nicht — nach Schweizer DSG und DSGVO.",
   einzeiler: "Schriftlich festhalten, was erlaubt ist — bevor jemand im Betrieb Kundendaten irgendwo hineinkopiert.",
@@ -567,7 +568,7 @@ const PRODUKTE = [
   danach: ["schulung", "Eine Richtlinie, die niemand erklärt hat, wird nicht befolgt."]
 },
 {
-  id: "schulung", nische: "beratung", icon: "kappe", objekt: "karte",
+  id: "schulung", nische: "beratung", garantie: "anfrage", icon: "kappe", objekt: "karte",
   name: "Schulung & Workshop",
   kurz: "Halber Tag „KI im Alltag“ für Ihr Team, an Ihren eigenen Aufgaben.",
   einzeiler: "Ihr Team lernt in einem halben Tag, was wirklich hilft — und was nur Zeit frisst.",

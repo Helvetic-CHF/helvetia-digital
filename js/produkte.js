@@ -78,6 +78,18 @@
     "ki-bilder":SICHTBAR, "uebersetzung":SICHTBAR, "content-betreuung":SICHTBAR, "werbevideos":SICHTBAR, "clipping":SICHTBAR,
     "ki-pruefung":BERATUNG, "schulung":BERATUNG
   };
+  /* Geld-zurück-Garantie je Produktart (Feld garantie in produkte-daten.js); Übersicht auf produkte.html#garantie */
+  var GARANTIE = {
+    entwurf: { kurz: T("14 Tage Geld-zurück-Garantie ab erstem Entwurf"),
+      lang: T("Gefällt Ihnen der erste Entwurf nicht, melden Sie sich innert 14 Tagen nach der Übergabe – Sie erhalten Ihr Geld zurück. Mit Ihrer Freigabe des Entwurfs endet die Garantie.") },
+    abo: { kurz: T("Erster Monat mit Geld-zurück-Garantie"),
+      lang: T("Sind Sie im ersten Monat nicht zufrieden, melden Sie sich innert 14 Tagen nach dem Start – Sie erhalten die erste Monatsgebühr zurück. Danach ist das Abo monatlich kündbar.") },
+    material: { kurz: T("14 Tage Geld-zurück-Garantie, solange nicht verwendet"),
+      lang: T("Korrekturrunden sind inklusive. Gefällt Ihnen das Ergebnis trotzdem nicht, melden Sie sich innert 14 Tagen nach der Übergabe – Sie erhalten Ihr Geld zurück, sofern Sie das Material noch nicht verwendet haben.") },
+    anfrage: { kurz: T("Erst Klarheit, dann Ihre Entscheidung"),
+      lang: T("Bei Vorhaben auf Anfrage klären wir zuerst gemeinsam Umfang und Preis. Erst danach entscheiden Sie, ob und wie es weitergeht.") }
+  };
+
   function anfrageLink(p){
     var kat = KATEGORIE[p.id] || T("Individuelle Lösungen & Apps");
     return "kontakt.html?leistung=" + encodeURIComponent(kat) + "&produkt=" + encodeURIComponent(tx(p.name));
@@ -102,6 +114,8 @@
         '<span class="kp-preis-zahl" data-ton="' + ton + '">' + esc(tx(p.preis)) + '</span>' +
         (p.preisZusatz ? '<span class="kp-preis-alt">' + esc(tx(p.preisZusatz)) + '</span>' : '') +
       '</span>' +
+      (!verweis && p.garantie && p.garantie !== "anfrage" ?
+        '<span class="kp-karte-garantie">' + icon("schild") + T("Geld-zurück-Garantie") + '</span>' : '') +
     '</a>';
   }
 
@@ -228,6 +242,8 @@
                 (p.preisZusatz ? ' <span style="font-size:.85rem;font-weight:500;color:var(--muted)">' + esc(tx(p.preisZusatz)) + '</span>' : '') +
               '</span>' +
             '</div>' +
+            (p.garantie && GARANTIE[p.garantie] ?
+              '<a class="kp-garantie-zeile" href="produkte.html#garantie">' + icon("schild") + esc(GARANTIE[p.garantie].kurz) + '</a>' : '') +
           '</div>' +
           '<div class="kp-produkt-visual" id="produktVisual"></div>' +
         '</div>' +
@@ -323,7 +339,13 @@
           '<p style="font-size:.95rem;line-height:1.6;color:var(--muted);font-weight:350;margin:0">' + T("Im kostenlosen Erstgespräch klären wir, ob dieses Produkt zu Ihrem Vorhaben passt — ehrlich und ohne Verkaufsdruck.") + '</p>' +
           '<a class="btn-ghost" href="termin.html" style="width:fit-content">' + T("Erstgespräch buchen") + '</a>' +
         '</div>' +
-      '</div>');
+      '</div>' +
+      (p.garantie && GARANTIE[p.garantie] ?
+        '<div class="kp-garantie-feld">' + icon("schild") +
+          '<div><div class="kp-preisfeld-label">' + T("Ihre Sicherheit") + '</div>' +
+          '<p>' + esc(GARANTIE[p.garantie].lang) + '</p>' +
+          '<a href="produkte.html#garantie">' + T("Alle Garantie-Bedingungen") + '</a></div>' +
+        '</div>' : ''));
 
     var naechstes = produktVon(p.danach[0]);
     if (naechstes){

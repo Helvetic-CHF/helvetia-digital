@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../js/geraet.js?v=20260916b"></script>
 <!--I18N-->
-<script src="../js/i18n/en.js?v=20261214z"></script>
-<script src="../js/sprache.js?v=20261214z"></script>
-<script src="../js/waehrung.js?v=20261214z"></script>
+<script src="../js/i18n/en.js?v=20261214g"></script>
+<script src="../js/sprache.js?v=20261214g"></script>
+<script src="../js/waehrung.js?v=20261214g"></script>
 <!--/I18N-->
 <title>Products – Helvetia Digital</title>
 <meta name="description" content="21 products in six areas: getting found, website and chat, images and videos, ongoing care, custom solutions, consulting. Start small, grow sensibly.">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=20261113e">
-<link rel="stylesheet" href="../css/produkte.css?v=20261214z">
+<link rel="stylesheet" href="../css/produkte.css?v=20261214g">
 <link rel="stylesheet" href="../css/agenten.css?v=20261214z">
 </head>
 <body class="kp-seite">
@@ -317,6 +317,7 @@
             <li>No account, details deleted after the session</li>
             <li>Ready-made agents, good to go</li>
             <li>You only pay when you use it</li>
+            <li>No usable result? You get your money back</li>
           </ul>
           <a class="ag-knopf" href="kontakt.html" data-interesse="individuell:allgemein">Register interest</a>
         </div>
@@ -376,6 +377,33 @@
       </div>
     </div>
     <p class="kp-zahlung-hinweis reveal">Applies to all fixed-price products. Monthly services are paid month by month anyway.</p>
+
+    <!-- Geld-zurück-Garantie (seit 14.12.2026; Texte gleich wie GARANTIE in js/produkte.js) -->
+    <div class="kp-garantie reveal" id="garantie">
+      <div class="section-head">
+        <span class="eyebrow centered">No risk</span>
+        <h2>Money-back guarantee</h2>
+      </div>
+      <div class="kp-garantie-liste">
+        <div class="kp-garantie-punkt">
+          <h3>Websites, chatbots, apps and automations</h3>
+          <p>If you don’t like the first draft, let us know within 14 days of handover – you get your money back. The guarantee ends when you approve the draft.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Subscriptions</h3>
+          <p>If you are not satisfied in the first month, let us know within 14 days of the start – you get the first monthly fee back. After that, the subscription can be cancelled monthly.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Images, videos and translations</h3>
+          <p>Revision rounds are included. If you still don’t like the result, let us know within 14 days of handover – you get your money back, provided you have not yet used the material.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>On request</h3>
+          <p>For projects on request, we first agree on scope and price together. Only then do you decide whether and how to proceed.</p>
+        </div>
+      </div>
+      <p class="kp-zahlung-hinweis">Just let us know: by email or via the contact form.</p>
+    </div>
   </div>
 </section>
 
@@ -390,6 +418,10 @@
       <details>
         <summary>How do instalments work?</summary>
         <div class="faq-body">You pay the project price in six equal monthly instalments – no bank, no credit check, directly to us. The first instalment is due when the project starts. With full payment you benefit from the best price.</div>
+      </details>
+      <details>
+        <summary>What if I don’t like it?</summary>
+        <div class="faq-body">Then you get your money back: for projects until you approve the first draft, for subscriptions in the first month, for images and videos as long as you have not used them – in each case within 14 days. The details are above under “Money-back guarantee”.</div>
       </details>
       <details>
         <summary>How long does a website project take?</summary>
@@ -474,10 +506,10 @@
 </footer>
 <script src="../js/main.js?v=20261030a"></script>
 <script src="../js/figur.js?v=20261214z"></script>
-<script src="../js/produkte-daten.js?v=20261214z"></script>
+<script src="../js/produkte-daten.js?v=20261214g"></script>
 <script src="../js/produkte-3d.js?v=20260916b"></script>
 <script src="../js/produkte-demos.js?v=20261126b"></script>
-<script src="../js/produkte.js?v=20261214z"></script>
+<script src="../js/produkte.js?v=20261214g"></script>
 <script type="module">
   const abschnitt = document.getElementById('kompass');
   const canvas = document.getElementById('kompassCanvas');

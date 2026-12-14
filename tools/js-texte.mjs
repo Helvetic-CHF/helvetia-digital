@@ -18,7 +18,7 @@ const PREIS_TOKEN = /\{\{preis:[^}]*\}\}/g;
 const hatWorte = (s) => /[A-Za-zÀ-ÖØ-öø-ÿ]/.test(s.replace(PREIS_TOKEN, "").replace(/CHF/g, ""));
 
 // Felder ohne sichtbaren Text (Kennungen, Farben, Rollen)
-const OHNE_TEXT = new Set(["id", "nische", "auch", "anker", "icon", "objekt", "ton", "demo", "art", "symbol", "beschriftung", "seite"]);
+const OHNE_TEXT = new Set(["id", "nische", "auch", "anker", "garantie", "icon", "objekt", "ton", "demo", "art", "symbol", "beschriftung", "seite"]);
 
 function sammle(wert, schluessel) {
   if (OHNE_TEXT.has(schluessel)) return;

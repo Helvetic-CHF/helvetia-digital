@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../js/geraet.js?v=20260916b"></script>
 <!--I18N-->
-<script src="../js/i18n/es.js?v=20261214z"></script>
-<script src="../js/sprache.js?v=20261214z"></script>
-<script src="../js/waehrung.js?v=20261214z"></script>
+<script src="../js/i18n/es.js?v=20261214g"></script>
+<script src="../js/sprache.js?v=20261214g"></script>
+<script src="../js/waehrung.js?v=20261214g"></script>
 <!--/I18N-->
 <title>Productos – Helvetia Digital</title>
 <meta name="description" content="21 productos en seis áreas: que le encuentren, web y chat, imágenes y vídeos, mantenimiento, soluciones a medida, consultoría. Empezar en pequeño, crecer con sentido.">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=20261113e">
-<link rel="stylesheet" href="../css/produkte.css?v=20261214z">
+<link rel="stylesheet" href="../css/produkte.css?v=20261214g">
 <link rel="stylesheet" href="../css/agenten.css?v=20261214z">
 </head>
 <body class="kp-seite">
@@ -317,6 +317,7 @@
             <li>Sin cuenta, los datos se borran tras la sesión</li>
             <li>Agentes listos, para usar al instante</li>
             <li>Solo paga cuando lo usa</li>
+            <li>¿Sin un resultado útil? Le devolvemos su dinero</li>
           </ul>
           <a class="ag-knopf" href="kontakt.html" data-interesse="individuell:allgemein">Mostrar interés</a>
         </div>
@@ -376,6 +377,33 @@
       </div>
     </div>
     <p class="kp-zahlung-hinweis reveal">Válido para todos los productos de precio fijo. Las ofertas mensuales se pagan igualmente mes a mes.</p>
+
+    <!-- Geld-zurück-Garantie (seit 14.12.2026; Texte gleich wie GARANTIE in js/produkte.js) -->
+    <div class="kp-garantie reveal" id="garantie">
+      <div class="section-head">
+        <span class="eyebrow centered">Sin riesgo</span>
+        <h2>Garantía de devolución</h2>
+      </div>
+      <div class="kp-garantie-liste">
+        <div class="kp-garantie-punkt">
+          <h3>Webs, chatbots, apps y automatizaciones</h3>
+          <p>Si el primer borrador no le gusta, avísenos dentro de los 14 días posteriores a la entrega y le devolvemos su dinero. La garantía termina cuando aprueba el borrador.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Suscripciones</h3>
+          <p>Si no está satisfecho en el primer mes, avísenos dentro de los 14 días posteriores al inicio y le devolvemos la primera cuota mensual. Después, la suscripción se puede cancelar mes a mes.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Imágenes, vídeos y traducciones</h3>
+          <p>Las rondas de correcciones están incluidas. Si aun así el resultado no le gusta, avísenos dentro de los 14 días posteriores a la entrega y le devolvemos su dinero, siempre que no haya utilizado el material.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Bajo consulta</h3>
+          <p>En los proyectos bajo consulta, primero acordamos juntos el alcance y el precio. Solo después decide si seguir y cómo.</p>
+        </div>
+      </div>
+      <p class="kp-zahlung-hinweis">Basta con avisarnos: por correo electrónico o mediante el formulario de contacto.</p>
+    </div>
   </div>
 </section>
 
@@ -390,6 +418,10 @@
       <details>
         <summary>¿Cómo funciona el pago a plazos?</summary>
         <div class="faq-body">Paga el precio del proyecto en seis cuotas mensuales iguales, sin banco ni estudio de solvencia, directamente a nosotros. La primera cuota vence al iniciar el proyecto. Con el pago único se beneficia del mejor precio.</div>
+      </details>
+      <details>
+        <summary>¿Y si no me gusta?</summary>
+        <div class="faq-body">Entonces le devolvemos su dinero: en los proyectos hasta que apruebe el primer borrador, en las suscripciones durante el primer mes y en imágenes y vídeos mientras no los haya utilizado, siempre dentro de 14 días. Los detalles están más arriba, en «Garantía de devolución».</div>
       </details>
       <details>
         <summary>¿Cuánto dura un proyecto web?</summary>
@@ -474,10 +506,10 @@
 </footer>
 <script src="../js/main.js?v=20261030a"></script>
 <script src="../js/figur.js?v=20261214z"></script>
-<script src="../js/produkte-daten.js?v=20261214z"></script>
+<script src="../js/produkte-daten.js?v=20261214g"></script>
 <script src="../js/produkte-3d.js?v=20260916b"></script>
 <script src="../js/produkte-demos.js?v=20261126b"></script>
-<script src="../js/produkte.js?v=20261214z"></script>
+<script src="../js/produkte.js?v=20261214g"></script>
 <script type="module">
   const abschnitt = document.getElementById('kompass');
   const canvas = document.getElementById('kompassCanvas');

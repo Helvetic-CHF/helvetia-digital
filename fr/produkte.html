@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../js/geraet.js?v=20260916b"></script>
 <!--I18N-->
-<script src="../js/i18n/fr.js?v=20261214z"></script>
-<script src="../js/sprache.js?v=20261214z"></script>
-<script src="../js/waehrung.js?v=20261214z"></script>
+<script src="../js/i18n/fr.js?v=20261214g"></script>
+<script src="../js/sprache.js?v=20261214g"></script>
+<script src="../js/waehrung.js?v=20261214g"></script>
 <!--/I18N-->
 <title>Produits – Helvetia Digital</title>
 <meta name="description" content="21 produits dans six domaines : être trouvé, site web et chat, images et vidéos, suivi, solutions sur mesure, conseil. Commencer petit, développer judicieusement.">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=20261113e">
-<link rel="stylesheet" href="../css/produkte.css?v=20261214z">
+<link rel="stylesheet" href="../css/produkte.css?v=20261214g">
 <link rel="stylesheet" href="../css/agenten.css?v=20261214z">
 </head>
 <body class="kp-seite">
@@ -317,6 +317,7 @@
             <li>Sans compte, informations effacées après la session</li>
             <li>Des agents prêts, utilisables tout de suite</li>
             <li>Vous ne payez que si vous l'utilisez</li>
+            <li>Pas de résultat exploitable ? Vous êtes remboursé</li>
           </ul>
           <a class="ag-knopf" href="kontakt.html" data-interesse="individuell:allgemein">Signaler mon intérêt</a>
         </div>
@@ -376,6 +377,33 @@
       </div>
     </div>
     <p class="kp-zahlung-hinweis reveal">Valable pour tous les produits à prix fixe. Les offres mensuelles se paient de toute façon mois par mois.</p>
+
+    <!-- Geld-zurück-Garantie (seit 14.12.2026; Texte gleich wie GARANTIE in js/produkte.js) -->
+    <div class="kp-garantie reveal" id="garantie">
+      <div class="section-head">
+        <span class="eyebrow centered">Sans risque</span>
+        <h2>Garantie satisfait ou remboursé</h2>
+      </div>
+      <div class="kp-garantie-liste">
+        <div class="kp-garantie-punkt">
+          <h3>Sites web, chatbots, apps et automatisations</h3>
+          <p>Si la première ébauche ne vous plaît pas, signalez-le dans les 14 jours suivant la remise – vous êtes remboursé. La garantie prend fin avec votre validation de l’ébauche.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Abonnements</h3>
+          <p>Si vous n’êtes pas satisfait le premier mois, signalez-le dans les 14 jours suivant le début – la première mensualité vous est remboursée. Ensuite, l’abonnement est résiliable chaque mois.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Images, vidéos et traductions</h3>
+          <p>Les séries de corrections sont incluses. Si le résultat ne vous plaît toujours pas, signalez-le dans les 14 jours suivant la remise – vous êtes remboursé, à condition de ne pas encore avoir utilisé le matériel.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Sur demande</h3>
+          <p>Pour les projets sur demande, nous clarifions d’abord ensemble l’étendue et le prix. Ensuite seulement, vous décidez si et comment continuer.</p>
+        </div>
+      </div>
+      <p class="kp-zahlung-hinweis">Il suffit de nous le signaler : par e-mail ou via le formulaire de contact.</p>
+    </div>
   </div>
 </section>
 
@@ -390,6 +418,10 @@
       <details>
         <summary>Comment fonctionne le paiement échelonné ?</summary>
         <div class="faq-body">Vous payez le prix du projet en six mensualités égales – sans banque, sans contrôle de solvabilité, directement chez nous. La première mensualité est due au lancement du projet. En payant en une fois, vous profitez du meilleur prix.</div>
+      </details>
+      <details>
+        <summary>Et si cela ne me plaît pas ?</summary>
+        <div class="faq-body">Vous êtes alors remboursé : pour les projets jusqu’à la validation de la première ébauche, pour les abonnements le premier mois, pour les images et vidéos tant que vous ne les avez pas utilisées – à chaque fois dans les 14 jours. Les détails figurent plus haut sous « Garantie satisfait ou remboursé ».</div>
       </details>
       <details>
         <summary>Combien de temps dure un projet web ?</summary>
@@ -474,10 +506,10 @@
 </footer>
 <script src="../js/main.js?v=20261030a"></script>
 <script src="../js/figur.js?v=20261214z"></script>
-<script src="../js/produkte-daten.js?v=20261214z"></script>
+<script src="../js/produkte-daten.js?v=20261214g"></script>
 <script src="../js/produkte-3d.js?v=20260916b"></script>
 <script src="../js/produkte-demos.js?v=20261126b"></script>
-<script src="../js/produkte.js?v=20261214z"></script>
+<script src="../js/produkte.js?v=20261214g"></script>
 <script type="module">
   const abschnitt = document.getElementById('kompass');
   const canvas = document.getElementById('kompassCanvas');

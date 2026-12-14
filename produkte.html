@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="js/geraet.js?v=20260916b"></script>
 <!--I18N-->
-<script src="js/sprache.js?v=20261214z"></script>
-<script src="js/waehrung.js?v=20261214z"></script>
+<script src="js/sprache.js?v=20261214g"></script>
+<script src="js/waehrung.js?v=20261214g"></script>
 <!--/I18N-->
 <title>Produkte – Helvetia Digital</title>
 <meta name="description" content="21 Produkte in sechs Bereichen: gefunden werden, Website und Chat, Bilder und Videos, Betreuung, individuelle Lösungen, Beratung. Klein anfangen, sinnvoll ausbauen.">
@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=20261113e">
-<link rel="stylesheet" href="css/produkte.css?v=20261214z">
+<link rel="stylesheet" href="css/produkte.css?v=20261214g">
 <link rel="stylesheet" href="css/agenten.css?v=20261214z">
 </head>
 <body class="kp-seite">
@@ -317,6 +317,7 @@
             <li>Ohne Konto, Angaben werden nach der Sitzung gelöscht</li>
             <li>Fertige Agents, sofort startklar</li>
             <li>Sie zahlen nur, wenn Sie ihn nutzen</li>
+            <li>Kein brauchbares Ergebnis? Sie erhalten Ihr Geld zurück</li>
           </ul>
           <a class="ag-knopf" href="kontakt.html" data-interesse="individuell:allgemein">Interesse melden</a>
         </div>
@@ -376,6 +377,33 @@
       </div>
     </div>
     <p class="kp-zahlung-hinweis reveal">Gilt für alle Produkte mit Festpreis. Monatliche Angebote bezahlen Sie ohnehin Monat für Monat.</p>
+
+    <!-- Geld-zurück-Garantie (seit 14.12.2026; Texte gleich wie GARANTIE in js/produkte.js) -->
+    <div class="kp-garantie reveal" id="garantie">
+      <div class="section-head">
+        <span class="eyebrow centered">Ohne Risiko</span>
+        <h2>Geld-zurück-Garantie</h2>
+      </div>
+      <div class="kp-garantie-liste">
+        <div class="kp-garantie-punkt">
+          <h3>Websites, Chatbots, Apps und Automatisierungen</h3>
+          <p>Gefällt Ihnen der erste Entwurf nicht, melden Sie sich innert 14 Tagen nach der Übergabe – Sie erhalten Ihr Geld zurück. Mit Ihrer Freigabe des Entwurfs endet die Garantie.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Abos</h3>
+          <p>Sind Sie im ersten Monat nicht zufrieden, melden Sie sich innert 14 Tagen nach dem Start – Sie erhalten die erste Monatsgebühr zurück. Danach ist das Abo monatlich kündbar.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Bilder, Videos und Übersetzungen</h3>
+          <p>Korrekturrunden sind inklusive. Gefällt Ihnen das Ergebnis trotzdem nicht, melden Sie sich innert 14 Tagen nach der Übergabe – Sie erhalten Ihr Geld zurück, sofern Sie das Material noch nicht verwendet haben.</p>
+        </div>
+        <div class="kp-garantie-punkt">
+          <h3>Auf Anfrage</h3>
+          <p>Bei Vorhaben auf Anfrage klären wir zuerst gemeinsam Umfang und Preis. Erst danach entscheiden Sie, ob und wie es weitergeht.</p>
+        </div>
+      </div>
+      <p class="kp-zahlung-hinweis">Melden genügt: per E-Mail oder über das Kontaktformular.</p>
+    </div>
   </div>
 </section>
 
@@ -390,6 +418,10 @@
       <details>
         <summary>Wie läuft die Ratenzahlung ab?</summary>
         <div class="faq-body">Sie zahlen den Projektpreis in sechs gleichen Monatsraten – ohne Bank, ohne Bonitätsprüfung, direkt bei uns. Die erste Rate wird bei Projektstart fällig. Bei Vollzahlung profitieren Sie vom Bestpreis.</div>
+      </details>
+      <details>
+        <summary>Was, wenn es mir nicht gefällt?</summary>
+        <div class="faq-body">Dann bekommen Sie Ihr Geld zurück: bei Projekten bis zur Freigabe des ersten Entwurfs, bei Abos im ersten Monat, bei Bildern und Videos, solange Sie sie nicht verwendet haben – jeweils innert 14 Tagen. Die Einzelheiten stehen oben unter «Geld-zurück-Garantie».</div>
       </details>
       <details>
         <summary>Wie lange dauert ein Website-Projekt?</summary>
@@ -474,10 +506,10 @@
 </footer>
 <script src="js/main.js?v=20261030a"></script>
 <script src="js/figur.js?v=20261214z"></script>
-<script src="js/produkte-daten.js?v=20261214z"></script>
+<script src="js/produkte-daten.js?v=20261214g"></script>
 <script src="js/produkte-3d.js?v=20260916b"></script>
 <script src="js/produkte-demos.js?v=20261126b"></script>
-<script src="js/produkte.js?v=20261214z"></script>
+<script src="js/produkte.js?v=20261214g"></script>
 <script type="module">
   const abschnitt = document.getElementById('kompass');
   const canvas = document.getElementById('kompassCanvas');
