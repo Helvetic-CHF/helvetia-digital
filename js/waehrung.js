@@ -73,6 +73,7 @@
     "automatisierung":     { art:"fix",       b:"automatisierung" },
     "auto-monat":          { art:"plusMonat", b:"autoMonat" },
     "buero":               { art:"fix",       b:"buero" },
+    "ablaeufe-ab":         { art:"ab",        b:"buero" },
     "offerte":             { art:"fix",       b:"offerte" },
     "wissen":              { art:"fix",       b:"wissen" },
     "app-ab":              { art:"ab",        b:"app" },

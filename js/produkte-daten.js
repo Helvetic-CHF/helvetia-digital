@@ -3,24 +3,29 @@
    Enthält ausschliesslich Inhalte für Kunden. Preise hier ändern.
    ============================================================ */
 
-const STUFEN = [
-  { id: 1, name: "Einstieg", spanne: "{{preis:stufe-1|CHF 243 – 590}}", ton: "blau",
-    ziel: "Schnell umgesetzt, klein im Preis. Sie sehen innert Tagen, wie wir arbeiten — ohne grosse Entscheidung." },
-  { id: 2, name: "Aufbau", spanne: "{{preis:stufe-2|CHF 190/Mt. – 2’400}}", ton: "blau",
-    ziel: "Ihr Auftritt läuft — und wird laufend gepflegt. Hier entsteht Verlässlichkeit: Anrufe werden angenommen, Inhalte bleiben aktuell." },
-  { id: 3, name: "Abläufe", spanne: "{{preis:stufe-3|CHF 3’500 – 12’000}}", ton: "gold",
-    ziel: "Wir übernehmen, was heute Zeit frisst: Anfragen, Offerten, Belege. Ab hier geht es um gesparte Stunden, nicht um Design." },
-  { id: 4, name: "Software & Systeme", spanne: "Auf Anfrage", ton: "gold",
-    ziel: "Wenn Standardsoftware nicht mehr passt: gebaut für genau Ihren Betrieb, mit Quellcode und Daten in Ihrer Hand." },
-  { id: 5, name: "Beratung & Schulung", spanne: "Auf Anfrage", ton: "blau",
+const NISCHEN = [
+  { id: "gefunden", name: "Gefunden werden", icon: "auge", ton: "blau",
+    ziel: "Wer Sie sucht, soll Sie finden: bei Google, auf Social Media und überall, wo Ihre Kunden schauen." },
+  { id: "website", name: "Website & Chat", icon: "fenster", ton: "blau",
+    ziel: "Ihre Seite im Netz: schnell gebaut, auf jedem Handy gut lesbar und auf Wunsch mit einem Chat, der rund um die Uhr antwortet." },
+  { id: "bilder", name: "Bilder & Videos", icon: "film", ton: "blau",
+    ziel: "Bilder und Videos ohne Fotoshooting und ohne Drehteam, für Website, Inserat und Social Media." },
+  { id: "betreuung", name: "Rundum betreut", icon: "schild", ton: "blau",
+    ziel: "Sie müssen sich um nichts kümmern: Wir halten Seite, Inhalte und Google-Profil aktuell." },
+  { id: "individuell", name: "Individuelle Lösungen", icon: "knoten", ton: "gold",
+    ziel: "Für das, was in Ihrem Betrieb Zeit frisst: Anrufe, Abläufe, Offerten, eine eigene App oder Software, gebaut für genau Ihren Fall." },
+  { id: "beratung", name: "Beratung & Schulung", icon: "kappe", ton: "blau",
     ziel: "Für Fragen, die vor der Umsetzung geklärt sein müssen — was darf Ihr Betrieb mit KI, und was kann Ihr Team damit anfangen?" }
 ];
 
+/* Alte Produkt-Kennungen (zusammengelegt am 14.12.2026) → neue Kennung; alte Links funktionieren weiter */
+const ALIAS = { "automatisierung": "ablaeufe", "buero-automatisierung": "ablaeufe",
+                "datenaufbereitung": "daten-ki", "eigenes-modell": "daten-ki" };
+
 const PRODUKTE = [
 
-/* ═══════════ 1 · EINSTIEG ═══════════ */
 {
-  id: "google-profil", stufe: 1, icon: "auge", objekt: "karte",
+  id: "google-profil", nische: "gefunden", einstieg: true, icon: "auge", objekt: "karte",
   name: "Google-Profil & Sichtbarkeits-Check",
   kurz: "Profil eingerichtet, Einträge korrigiert, Bericht was fehlt.",
   einzeiler: "Ihr Betrieb taucht endlich dort auf, wo Ihre Kunden tatsächlich suchen.",
@@ -46,7 +51,7 @@ const PRODUKTE = [
   danach: ["website-basis", "Das Profil schickt Leute auf Ihre Website. Wenn die von 2018 ist, verlieren Sie sie dort wieder."]
 },
 {
-  id: "website-basis", stufe: 1, icon: "fenster", objekt: "browser",
+  id: "website-basis", nische: "website", einstieg: true, icon: "fenster", objekt: "browser",
   name: "Website Basis",
   kurz: "Bis zu 10 Seiten, mobil, Formular, SEO-Grundlagen.",
   einzeiler: "Ein Auftritt, der in den ersten fünf Sekunden Vertrauen schafft — auf dem Handy genauso wie am Rechner.",
@@ -72,87 +77,7 @@ const PRODUKTE = [
   danach: ["chatbot-basis", "Die Seite bringt jetzt Anfragen. Die Frage ist, wer sie abends um zehn beantwortet."]
 },
 {
-  id: "chatbot-basis", stufe: 1, icon: "chat", objekt: "chat",
-  name: "KI-Chatbot",
-  kurz: "Beantwortet die immer gleichen Fragen, rund um die Uhr.",
-  einzeiler: "Die fünf Fragen, die jeder stellt, beantwortet er allein — auch nachts und am Sonntag.",
-  preis: "{{preis:chatbot|CHF 243}}",
-  problem: "Ihr Team beantwortet jeden Tag dieselben fünf Fragen – am Telefon, mitten in der Arbeit.",
-  ergebnis: "Diese Fragen beantwortet die Website selbst. Alles andere landet mit Name und Nummer bei Ihnen.",
-  wandel: [["„Haben Sie samstags offen?“ – zehnmal am Tag", "Antwort sofort, auch nachts und am Sonntag"], ["Frage um 22 Uhr bleibt unbeantwortet", "Anfrage wird aufgenommen und wartet morgens auf Sie"], ["Anfragen verstreut über Mail, Telefon, Zettel", "Gesammelt an einem Ort"]],
-  passt: ["Sie immer wieder dieselben Fragen hören", "Ihr Telefon während der Arbeit klingelt", "Besucher abends auf Ihrer Seite sind"],
-  wasIstDas: "Ein Chatfenster auf Ihrer Website, in dem Besucher fragen können statt anzurufen. Er kennt Öffnungszeiten, Leistungen, Preise und die Anfahrt — alles, was Sie hinterlegen. Was er nicht weiss, sagt er ehrlich und nimmt stattdessen Name und Nummer auf. Er läuft nach Schweizer DSG und DSGVO.",
-  schritte: [
-    ["Fragen sammeln", "Welche fünf bis zehn Fragen stellen Ihre Kunden immer wieder?"],
-    ["Antworten hinterlegen", "In der Sprache Ihres Betriebs, nicht in Werbesprache."],
-    ["Auf der Seite einbauen", "Unten rechts, dezent, mit Hinweis dass es kein Mensch ist."],
-    ["Nachschärfen", "Nach zwei Wochen schauen wir gemeinsam, was gefragt wurde, und ergänzen."]
-  ],
-  demo: "chat",
-  nutzen: [
-    "Weniger Anrufe wegen Kleinigkeiten",
-    "Besucher bekommen sofort Antwort, auch nachts",
-    "Anfragen landen gesammelt statt verstreut",
-    "Datenschutzkonform nach DSG und DSGVO"
-  ],
-  danach: ["telefonassistent", "Der Chat fängt ab, wer schreibt. Wer anruft, landet weiterhin im Leeren."]
-},
-{
-  id: "ki-bilder", stufe: 1, icon: "bild", objekt: "karte",
-  name: "KI-Bilder & Produktfotos",
-  kurz: "Produktbilder ohne Fotoshooting. Zehn Motive, druckfertig.",
-  einzeiler: "Zehn saubere Produktbilder, ohne dass ein Fotograf kommen muss.",
-  preis: "{{preis:ki-bilder|CHF 590}}",
-  problem: "Ihre Produkte sind gut – die Fotos stammen aus fünf verschiedenen Jahren.",
-  ergebnis: "Zehn Bilder im gleichen Stil, ohne Fototermin, in wenigen Tagen.",
-  wandel: [["Jedes Bild mit anderem Licht und Hintergrund", "Ein einheitlicher Stil"], ["Neues Produkt = neuer Fototermin", "Nachbestellen im gleichen Stil, jederzeit"], ["Handyfoto mit Blitz", "Sauber freigestellt, druckfertig"]],
-  passt: ["Sie einen Shop, eine Karte oder eine Broschüre haben", "Ihre Bilder zusammen unruhig wirken", "ein Shooting zu teuer oder zu umständlich ist"],
-  wasIstDas: "Aus Ihren vorhandenen Handyfotos oder aus einer Beschreibung entstehen professionell wirkende Produktbilder — freigestellt, gleich ausgeleuchtet, im gleichen Stil. Für Onlineshops, Speisekarten, Broschüren und Social Media. Ein echtes Shooting kostet {{preis:shooting-ab|ab CHF 1’500}} und braucht einen Termin.",
-  schritte: [
-    ["Material sichten", "Was ist vorhanden — Handyfotos, alte Bilder, gar nichts?"],
-    ["Stil festlegen", "Hintergrund, Licht, Bildausschnitt — einmal entschieden, dann durchgezogen."],
-    ["Erzeugen & auswählen", "Wir erzeugen mehr als nötig, Sie wählen die besten zehn aus."],
-    ["Übergeben", "Druckfertig und fürs Web verkleinert, beide Grössen."]
-  ],
-  demo: "bilder",
-  nutzen: [
-    "Einheitliche Bilder ohne Fototermin",
-    "Ein Drittel vom Preis eines Shootings",
-    "In Tagen fertig statt in Wochen",
-    "Nachbestellen jederzeit möglich, im gleichen Stil"
-  ],
-  danach: ["werbevideos", "Wenn die Bilder gut ankommen, ist die nächste Frage fast immer: geht das auch als Video?"]
-},
-{
-  id: "uebersetzung", stufe: 1, icon: "sprache", objekt: "karte",
-  name: "Übersetzung & Untertitel",
-  kurz: "Video in fünf Sprachen — die Stimme bleibt dieselbe.",
-  einzeiler: "Ein Video, fünf Sprachen — und es klingt weiterhin nach Ihnen.",
-  preis: "{{preis:uebersetzung|CHF 450}}",
-  problem: "Ihr Video ist gut – aber ein Teil Ihrer Kunden versteht die Sprache nicht.",
-  ergebnis: "Dasselbe Video in weiteren Sprachen, mit Untertiteln oder gesprochen.",
-  wandel: [["Video nur auf Deutsch", "Auch auf Französisch, Italienisch, Englisch"], ["Ohne Ton unverständlich", "Untertitel – funktioniert auch stumm"], ["Neuer Dreh für jede Sprache", "Kein neuer Dreh nötig"]],
-  passt: ["Ihre Kunden aus mehreren Sprachregionen kommen", "Ihre Website mehrsprachig ist, Ihr Video aber nicht"],
-  wasIstDas: "Ihr vorhandenes Video wird in weitere Sprachen übertragen: Untertitel, oder gleich die gesprochene Fassung — wobei die Stimme des Originalsprechers erhalten bleibt. In der Schweiz mit vier Landessprachen ist das ein naheliegender Schritt, den kaum jemand anbietet.",
-  schritte: [
-    ["Video annehmen", "Das Original in bester verfügbarer Qualität."],
-    ["Text abschreiben", "Automatisch, dann von Hand korrigiert — Fachbegriffe stimmen sonst nicht."],
-    ["Übersetzen", "Nicht wörtlich, sondern so wie man es in der Sprache sagen würde."],
-    ["Vertonen oder untertiteln", "Je nach Wunsch. Bei Vertonung bleibt Ihre Stimmfarbe erhalten."]
-  ],
-  demo: "sprache",
-  nutzen: [
-    "Erreicht Kunden in ihrer eigenen Sprache",
-    "Kein neuer Dreh, kein neuer Sprecher",
-    "Untertitel bringen zusätzlich Reichweite in sozialen Medien",
-    "In zwei Tagen fertig"
-  ],
-  danach: ["werbevideos", "Wenn die Übersetzung sitzt, fehlt nur noch Nachschub an Videos."]
-},
-
-/* ═══════════ 2 · AUFBAU ═══════════ */
-{
-  id: "website-premium", stufe: 2, icon: "wuerfel", objekt: "browser",
+  id: "website-premium", nische: "website", icon: "wuerfel", objekt: "browser",
   name: "Website Premium",
   kurz: "Mit Texten, Bildauswahl und Struktur — kein Baukasten.",
   einzeiler: "Die Seite, bei der auch die Texte und Bilder von uns kommen — nicht nur die Technik.",
@@ -178,7 +103,86 @@ const PRODUKTE = [
   danach: ["betreuungs-abo", "Eine gute Seite veraltet trotzdem. Die Frage ist nur, wer sie pflegt."]
 },
 {
-  id: "telefonassistent", stufe: 2, icon: "telefon", objekt: "telefon", badge: "Beliebt",
+  id: "chatbot-basis", nische: "website", einstieg: true, icon: "chat", objekt: "chat",
+  name: "KI-Chatbot",
+  kurz: "Beantwortet die immer gleichen Fragen, rund um die Uhr.",
+  einzeiler: "Die fünf Fragen, die jeder stellt, beantwortet er allein — auch nachts und am Sonntag.",
+  preis: "{{preis:chatbot|CHF 243}}",
+  problem: "Ihr Team beantwortet jeden Tag dieselben fünf Fragen – am Telefon, mitten in der Arbeit.",
+  ergebnis: "Diese Fragen beantwortet die Website selbst. Alles andere landet mit Name und Nummer bei Ihnen.",
+  wandel: [["„Haben Sie samstags offen?“ – zehnmal am Tag", "Antwort sofort, auch nachts und am Sonntag"], ["Frage um 22 Uhr bleibt unbeantwortet", "Anfrage wird aufgenommen und wartet morgens auf Sie"], ["Anfragen verstreut über Mail, Telefon, Zettel", "Gesammelt an einem Ort"]],
+  passt: ["Sie immer wieder dieselben Fragen hören", "Ihr Telefon während der Arbeit klingelt", "Besucher abends auf Ihrer Seite sind"],
+  wasIstDas: "Ein Chatfenster auf Ihrer Website, in dem Besucher fragen können statt anzurufen. Er kennt Öffnungszeiten, Leistungen, Preise und die Anfahrt — alles, was Sie hinterlegen. Was er nicht weiss, sagt er ehrlich und nimmt stattdessen Name und Nummer auf. Er läuft nach Schweizer DSG und DSGVO.",
+  schritte: [
+    ["Fragen sammeln", "Welche fünf bis zehn Fragen stellen Ihre Kunden immer wieder?"],
+    ["Antworten hinterlegen", "In der Sprache Ihres Betriebs, nicht in Werbesprache."],
+    ["Auf der Seite einbauen", "Unten rechts, dezent, mit Hinweis dass es kein Mensch ist."],
+    ["Nachschärfen", "Nach zwei Wochen schauen wir gemeinsam, was gefragt wurde, und ergänzen."]
+  ],
+  demo: "chat",
+  nutzen: [
+    "Weniger Anrufe wegen Kleinigkeiten",
+    "Besucher bekommen sofort Antwort, auch nachts",
+    "Anfragen landen gesammelt statt verstreut",
+    "Datenschutzkonform nach DSG und DSGVO"
+  ],
+  danach: ["telefonassistent", "Der Chat fängt ab, wer schreibt. Wer anruft, landet weiterhin im Leeren."]
+},
+{
+  id: "ki-bilder", nische: "bilder", auch: ["website"], einstieg: true, icon: "bild", objekt: "karte",
+  name: "KI-Bilder & Produktfotos",
+  kurz: "Produktbilder ohne Fotoshooting. Zehn Motive, druckfertig.",
+  einzeiler: "Zehn saubere Produktbilder, ohne dass ein Fotograf kommen muss.",
+  preis: "{{preis:ki-bilder|CHF 590}}",
+  problem: "Ihre Produkte sind gut – die Fotos stammen aus fünf verschiedenen Jahren.",
+  ergebnis: "Zehn Bilder im gleichen Stil, ohne Fototermin, in wenigen Tagen.",
+  wandel: [["Jedes Bild mit anderem Licht und Hintergrund", "Ein einheitlicher Stil"], ["Neues Produkt = neuer Fototermin", "Nachbestellen im gleichen Stil, jederzeit"], ["Handyfoto mit Blitz", "Sauber freigestellt, druckfertig"]],
+  passt: ["Sie einen Shop, eine Karte oder eine Broschüre haben", "Ihre Bilder zusammen unruhig wirken", "ein Shooting zu teuer oder zu umständlich ist"],
+  wasIstDas: "Aus Ihren vorhandenen Handyfotos oder aus einer Beschreibung entstehen professionell wirkende Produktbilder — freigestellt, gleich ausgeleuchtet, im gleichen Stil. Für Onlineshops, Speisekarten, Broschüren und Social Media. Ein echtes Shooting kostet {{preis:shooting-ab|ab CHF 1’500}} und braucht einen Termin.",
+  schritte: [
+    ["Material sichten", "Was ist vorhanden — Handyfotos, alte Bilder, gar nichts?"],
+    ["Stil festlegen", "Hintergrund, Licht, Bildausschnitt — einmal entschieden, dann durchgezogen."],
+    ["Erzeugen & auswählen", "Wir erzeugen mehr als nötig, Sie wählen die besten zehn aus."],
+    ["Übergeben", "Druckfertig und fürs Web verkleinert, beide Grössen."]
+  ],
+  demo: "bilder",
+  nutzen: [
+    "Einheitliche Bilder ohne Fototermin",
+    "Ein Drittel vom Preis eines Shootings",
+    "In Tagen fertig statt in Wochen",
+    "Nachbestellen jederzeit möglich, im gleichen Stil"
+  ],
+  danach: ["werbevideos", "Wenn die Bilder gut ankommen, ist die nächste Frage fast immer: geht das auch als Video?"]
+},
+{
+  id: "uebersetzung", nische: "website", auch: ["bilder"], einstieg: true, icon: "sprache", objekt: "karte",
+  name: "Übersetzung & Untertitel",
+  kurz: "Video in fünf Sprachen — die Stimme bleibt dieselbe.",
+  einzeiler: "Ein Video, fünf Sprachen — und es klingt weiterhin nach Ihnen.",
+  preis: "{{preis:uebersetzung|CHF 450}}",
+  problem: "Ihr Video ist gut – aber ein Teil Ihrer Kunden versteht die Sprache nicht.",
+  ergebnis: "Dasselbe Video in weiteren Sprachen, mit Untertiteln oder gesprochen.",
+  wandel: [["Video nur auf Deutsch", "Auch auf Französisch, Italienisch, Englisch"], ["Ohne Ton unverständlich", "Untertitel – funktioniert auch stumm"], ["Neuer Dreh für jede Sprache", "Kein neuer Dreh nötig"]],
+  passt: ["Ihre Kunden aus mehreren Sprachregionen kommen", "Ihre Website mehrsprachig ist, Ihr Video aber nicht"],
+  wasIstDas: "Ihr vorhandenes Video wird in weitere Sprachen übertragen: Untertitel, oder gleich die gesprochene Fassung — wobei die Stimme des Originalsprechers erhalten bleibt. In der Schweiz mit vier Landessprachen ist das ein naheliegender Schritt, den kaum jemand anbietet.",
+  schritte: [
+    ["Video annehmen", "Das Original in bester verfügbarer Qualität."],
+    ["Text abschreiben", "Automatisch, dann von Hand korrigiert — Fachbegriffe stimmen sonst nicht."],
+    ["Übersetzen", "Nicht wörtlich, sondern so wie man es in der Sprache sagen würde."],
+    ["Vertonen oder untertiteln", "Je nach Wunsch. Bei Vertonung bleibt Ihre Stimmfarbe erhalten."]
+  ],
+  demo: "sprache",
+  nutzen: [
+    "Erreicht Kunden in ihrer eigenen Sprache",
+    "Kein neuer Dreh, kein neuer Sprecher",
+    "Untertitel bringen zusätzlich Reichweite in sozialen Medien",
+    "In zwei Tagen fertig"
+  ],
+  danach: ["werbevideos", "Wenn die Übersetzung sitzt, fehlt nur noch Nachschub an Videos."]
+},
+
+{
+  id: "telefonassistent", nische: "individuell", icon: "telefon", objekt: "telefon", badge: "Beliebt",
   name: "KI-Telefonassistent",
   kurz: "Nimmt Anrufe an, bucht Termine, verpasst nichts.",
   einzeiler: "Ein Mitarbeiter, der ans Telefon geht, wenn niemand sonst kann — und den Termin gleich einträgt.",
@@ -201,10 +205,10 @@ const PRODUKTE = [
     "Jeder Anruf ist nachvollziehbar dokumentiert",
     "Ihr Team wird nicht mehr aus der Arbeit gerissen"
   ],
-  danach: ["automatisierung", "Der Assistent nimmt die Anrufe entgegen — aber die Offerte schreiben Sie immer noch selbst."]
+  danach: ["ablaeufe", "Der Assistent nimmt die Anrufe entgegen — aber die Offerte schreiben Sie immer noch selbst."]
 },
 {
-  id: "content-betreuung", stufe: 2, icon: "balken", objekt: "karte",
+  id: "content-betreuung", nische: "gefunden", icon: "balken", objekt: "karte",
   name: "Content- & Social-Betreuung",
   kurz: "Posts, Newsletter und Bilder — monatlich, verlässlich.",
   einzeiler: "Ihr Betrieb ist jeden Monat sichtbar, ohne dass jemand bei Ihnen daran denken muss.",
@@ -230,7 +234,7 @@ const PRODUKTE = [
   danach: ["werbevideos", "Text und Bild laufen. Videos sind das, was in der Zeitleiste tatsächlich hängenbleibt."]
 },
 {
-  id: "werbevideos", stufe: 2, icon: "film", objekt: "karte",
+  id: "werbevideos", nische: "bilder", icon: "film", objekt: "karte",
   name: "Werbe- & Immobilienvideos",
   kurz: "Aus Fotos wird ein Clip. Ein Dreh kostet {{preis:dreh|1’500}} — das hier ab {{preis:dreh-ab|1’200}}.",
   einzeiler: "Aus vorhandenen Fotos entsteht ein Video, ohne dass ein Team anrücken muss.",
@@ -256,7 +260,7 @@ const PRODUKTE = [
   danach: ["clipping", "Ein Video ist ein Video. In dreissig Clips zerlegt und laufend veröffentlicht wird daraus Reichweite."]
 },
 {
-  id: "clipping", stufe: 2, icon: "schere", objekt: "karte", badge: "Neu",
+  id: "clipping", nische: "gefunden", auch: ["bilder"], icon: "schere", objekt: "karte", badge: "Neu",
   name: "Clipping & Reichweite",
   kurz: "Aus einem Video werden 30 Clips im Monat — auf TikTok, Reels und Shorts.",
   einzeiler: "Viele kurze Clips statt ein Beitrag — so entstehen Aufrufe, die man sonst teuer kaufen müsste.",
@@ -282,7 +286,7 @@ const PRODUKTE = [
   danach: ["content-betreuung", "Die Clips bringen Leute aufs Profil. Was sie dort vorfinden, muss dann auch gepflegt sein."]
 },
 {
-  id: "betreuungs-abo", stufe: 2, icon: "schild", objekt: "karte",
+  id: "betreuungs-abo", nische: "betreuung", icon: "schild", objekt: "karte",
   name: "Betreuungs-Abo",
   kurz: "Pflege, Inhalte, Google-Profil — Sie müssen nichts tun.",
   einzeiler: "Ihre Seite bleibt aktuell, sicher und auffindbar, ohne dass Sie sich kümmern müssen.",
@@ -305,21 +309,24 @@ const PRODUKTE = [
     "Google-Profil bleibt aktuell",
     "Ein Ansprechpartner statt Suche nach dem alten Webdesigner"
   ],
-  danach: ["automatisierung", "Wenn die Seite läuft, wird sichtbar, wo im Betrieb sonst noch Zeit verlorengeht."]
+  danach: ["ablaeufe", "Wenn die Seite läuft, wird sichtbar, wo im Betrieb sonst noch Zeit verlorengeht."]
 },
 
-/* ═══════════ 3 · ABLÄUFE ═══════════ */
 {
-  id: "automatisierung", stufe: 3, icon: "knoten", objekt: "knoten",
-  name: "Automatisierungs-Paket",
-  kurz: "Anfragen, Mails und CRM laufen ohne Handarbeit durch.",
-  einzeiler: "Was heute jemand von Hand abtippt, läuft ab morgen von allein durch.",
-  preis: "{{preis:automatisierung|CHF 6’500}}", preisZusatz: "{{preis:auto-monat|+ CHF 200/Mt.}}",
-  problem: "Jede Anfrage wird von Hand abgetippt, kopiert und nachgefasst – immer gleich, jeden Tag.",
+  id: "ablaeufe", nische: "individuell", icon: "knoten", objekt: "knoten",
+  name: "Abläufe automatisieren",
+  kurz: "Anfragen, Belege, Mails und Protokolle laufen ohne Handarbeit durch.",
+  einzeiler: "Was heute jemand von Hand abtippt, sortiert oder nachfasst, läuft ab morgen von allein durch.",
+  preis: "{{preis:ablaeufe-ab|ab CHF 4’900}}",
+  varianten: [
+    { name: "Büro-Paket", text: "Belege fotografieren statt abtippen, Mails vorsortiert, Protokolle mit Aufgabenliste.", preis: "{{preis:buero|CHF 4’900}}" },
+    { name: "Ablauf-Paket", text: "Anfragen landen automatisch im CRM, die Offerte liegt zur Freigabe bereit, nachgefasst wird von selbst.", preis: "{{preis:automatisierung|CHF 6’500}}", zusatz: "{{preis:auto-monat|+ CHF 200/Mt.}}" }
+  ],
+  problem: "Anfragen, Belege und Mails werden von Hand abgetippt, sortiert und nachgefasst – immer gleich, jeden Tag.",
   ergebnis: "Die Handgriffe laufen von selbst durch. Sie entscheiden weiterhin, Sie tippen nur nichts mehr ab.",
-  wandel: [["Anfrage aus der Mail in die Liste abtippen", "Daten landen automatisch am richtigen Ort"], ["Nachfassen wird vergessen", "Erinnerung geht von selbst raus"], ["Niemand weiss, wo eine Anfrage steht", "Jeder Schritt ist nachvollziehbar"]],
-  passt: ["derselbe Ablauf bei Ihnen dutzende Male im Monat vorkommt", "Anfragen untergehen", "Ihr Team Daten von einem Programm ins andere überträgt"],
-  wasIstDas: "Die immer gleichen Handgriffe in Ihrem Betrieb werden verkettet: Eine Anfrage kommt per Mail oder Formular, die Daten landen automatisch im CRM, eine Offerte wird erstellt und Ihnen zur Freigabe vorgelegt, nach dem Versand kommt die Erinnerung von selbst. Sie entscheiden weiterhin — Sie tippen nur nichts mehr ab.",
+  wandel: [["Anfrage aus der Mail in die Liste abtippen", "Daten landen automatisch am richtigen Ort"], ["Belegstapel am Sonntagabend", "Foto machen, bestätigen, erledigt"], ["Nachfassen wird vergessen", "Erinnerung geht von selbst raus"]],
+  passt: ["derselbe Ablauf bei Ihnen dutzende Male im Monat vorkommt", "Papierkram Ihre Freizeit frisst", "Anfragen untergehen"],
+  wasIstDas: "Die immer gleichen Handgriffe in Ihrem Betrieb werden verkettet. Im Büro heisst das: Belege werden fotografiert und wandern ausgelesen in die Buchhaltung, Mails kommen vorsortiert an, aus Besprechungen entstehen Protokolle. Bei Anfragen heisst das: Die Daten landen automatisch im CRM, eine Offerte liegt zur Freigabe bereit, und nach dem Versand kommt die Erinnerung von selbst. Sie entscheiden weiterhin, Sie tippen nur nichts mehr ab.",
   schritte: [
     ["Ablauf aufzeichnen", "Einen Tag mitschauen: was macht wer, wie oft, wie lange."],
     ["Die drei teuersten Stellen wählen", "Nicht alles automatisieren — nur was wirklich Zeit frisst."],
@@ -330,39 +337,14 @@ const PRODUKTE = [
   nutzen: [
     "Zwei Arbeitstage pro Monat zurück — bei gleichem Team",
     "Keine vergessenen Nachfassungen mehr",
-    "Anfragen gehen nicht mehr unter",
-    "Alles nachvollziehbar dokumentiert"
-  ],
-  danach: ["kundenportal", "Wenn die Abläufe laufen, wird sichtbar, dass die Software drumherum nicht passt."]
-},
-{
-  id: "buero-automatisierung", stufe: 3, icon: "beleg", objekt: "knoten",
-  name: "Büro-Automatisierung",
-  kurz: "Buchhaltung, Belege, Protokolle und Mails erledigen sich selbst.",
-  einzeiler: "Belege, Protokolle und Mailsortierung laufen im Hintergrund — gesparte Stunden sind verdientes Geld.",
-  preis: "{{preis:buero|CHF 4’900}}",
-  problem: "Belege, Mails und Protokolle erledigen Sie abends oder am Wochenende.",
-  ergebnis: "Beleg fotografieren statt abtippen, Mails vorsortiert, Protokoll entsteht von selbst.",
-  wandel: [["Belegstapel am Sonntagabend", "Foto machen, bestätigen, erledigt"], ["Posteingang von Hand sortieren", "Vorsortiert, mit Antwort-Entwurf"], ["In der Sitzung mitschreiben", "Protokoll mit Aufgabenliste liegt bereit"]],
-  passt: ["Sie Ihr Büro selbst machen", "Papierkram Ihre Freizeit frisst", "Ihr Treuhänder Unterlagen zu spät oder unvollständig bekommt"],
-  wasIstDas: "Der unsichtbare Teil Ihres Betriebs: Belege werden fotografiert und wandern ausgelesen in die Buchhaltung. Eingehende Mails werden vorsortiert und beantwortet, wo es geht. Aus Besprechungen entstehen automatisch Protokolle mit Aufgabenliste. Nichts davon bringt Umsatz — es spart Abende.",
-  schritte: [
-    ["Zeitfresser finden", "Wo geht Zeit hin, die niemand verrechnet?"],
-    ["Belege & Buchhaltung", "Fotografieren, auslesen, verbuchen — mit Kontrollschritt für Sie."],
-    ["Mail & Protokoll", "Vorsortierung, Entwürfe, automatische Besprechungsnotizen."],
-    ["Einführen", "Zwei Wochen begleiten wir, bis es zur Gewohnheit wird."]
-  ],
-  demo: "workflow",
-  nutzen: [
-    "Belege sind erledigt, bevor der Stapel entsteht",
     "Weniger Abende und Wochenenden mit Papierkram",
-    "Protokolle mit Aufgabenliste ohne Mitschreiben",
-    "Ihr Treuhänder bekommt sauber vorbereitete Unterlagen"
+    "Alles nachvollziehbar dokumentiert"
   ],
   danach: ["offerten-assistent", "Wenn die Ablage läuft, ist die nächste Frage: warum dauert eine Offerte drei Tage?"]
 },
+
 {
-  id: "offerten-assistent", stufe: 3, icon: "offerte", objekt: "knoten",
+  id: "offerten-assistent", nische: "individuell", icon: "offerte", objekt: "knoten",
   name: "Offerten- & Ausschreibungs-Assistent",
   kurz: "Antwortet auf Ausschreibungen in Stunden statt Tagen.",
   einzeiler: "Mehr Aufträge beim gleichen Team, weil Sie schneller antworten als die Konkurrenz.",
@@ -388,7 +370,7 @@ const PRODUKTE = [
   danach: ["wissensassistent", "Der Assistent kennt Ihre Offerten. Der nächste Schritt ist: er kennt alles."]
 },
 {
-  id: "wissensassistent", stufe: 3, icon: "buch", objekt: "buch",
+  id: "wissensassistent", nische: "individuell", icon: "buch", objekt: "buch",
   name: "KI-Wissensassistent",
   kurz: "Beantwortet Fragen aus Ihren eigenen Dokumenten — mit Quellenangabe.",
   einzeiler: "Ihr gesamtes Firmenwissen wird durchsuchbar — mit Angabe, wo es steht.",
@@ -411,10 +393,10 @@ const PRODUKTE = [
     "Jede Antwort ist mit Quelle belegt",
     "Nebenbei entsteht eine aufgeräumte Ablage"
   ],
-  danach: ["eigenes-modell", "Wenn der Assistent Ihre Dokumente kennt, ist der nächste Schritt ein Modell, das Ihre Sprache spricht."]
+  danach: ["daten-ki", "Wenn der Assistent Ihre Dokumente kennt, ist der nächste Schritt ein Modell, das Ihre Sprache spricht."]
 },
 {
-  id: "eigene-app", stufe: 3, icon: "handy", objekt: "handy",
+  id: "eigene-app", nische: "individuell", icon: "handy", objekt: "handy",
   name: "Eigene App",
   kurz: "iOS und Android, ein Backend, Push-Nachrichten, Veröffentlichung inklusive.",
   einzeiler: "Wenn eine Website nicht mehr reicht — Treueprogramm, Bestellung, interne Abläufe.",
@@ -441,16 +423,20 @@ const PRODUKTE = [
   danach: ["kundenportal", "Eine App für Kunden ist der halbe Weg. Der ganze ist die Software dahinter."]
 },
 {
-  id: "datenaufbereitung", stufe: 3, icon: "daten", objekt: "knoten",
-  name: "Datenaufbereitung für KI",
-  kurz: "Chaotische Excel-Listen und Altsysteme werden brauchbar.",
+  id: "daten-ki", nische: "individuell", icon: "daten", objekt: "knoten",
+  name: "Ihre Daten für KI",
+  kurz: "Erst Ordnung in Listen und Altsysteme, dann auf Wunsch ein Modell, das Ihre Sprache spricht.",
   einzeiler: "Die unsichtbare Vorstufe, ohne die alle anderen KI-Projekte scheitern.",
   preis: "{{preis:daten-ab|ab CHF 3’500}}",
+  varianten: [
+    { name: "Daten aufbereiten", text: "Chaotische Excel-Listen und Altsysteme werden brauchbar.", preis: "{{preis:daten-ab|ab CHF 3’500}}" },
+    { name: "Eigenes KI-Modell anpassen", text: "Ein Modell lernt die Sprache und das Wissen Ihres Betriebs.", preis: "Auf Anfrage" }
+  ],
   problem: "Ihre Kundendaten liegen in vielen Listen – derselbe Kunde in vier Schreibweisen.",
-  ergebnis: "Ein sauberer Bestand, auf dem alles Weitere aufbauen kann.",
-  wandel: [["Viele Excel-Listen, niemand hat den Überblick", "Ein Bestand, eine Struktur"], ["Derselbe Kunde bekommt drei Briefe", "Doppelte erkannt und zusammengelegt"], ["Lücken werden geraten", "Lücken sind markiert"]],
-  passt: ["Sie mehrere Listen oder ein altes System haben", "Sie ein Digitalprojekt planen", "Ihre Daten über Jahre gewachsen sind"],
-  wasIstDas: "Bevor irgendetwas mit KI funktioniert, müssen die Daten stimmen. In der Praxis heisst das: dreissig Excel-Dateien mit Dubletten, ein Altsystem ohne Export, Kundennamen in vier Schreibweisen. Wir räumen das auf, führen zusammen, entfernen Doppelte und machen daraus einen sauberen Bestand. Unspektakulär, aber die Voraussetzung für alles Weitere.",
+  ergebnis: "Ein sauberer Bestand, auf dem alles Weitere aufbauen kann – und auf Wunsch eine KI, die Ihre Fachsprache kennt.",
+  wandel: [["Viele Excel-Listen, niemand hat den Überblick", "Ein Bestand, eine Struktur"], ["Derselbe Kunde bekommt drei Briefe", "Doppelte erkannt und zusammengelegt"], ["Fachbegriffe werden falsch verstanden", "Fachsprache sitzt"]],
+  passt: ["Sie mehrere Listen oder ein altes System haben", "Sie ein Digitalprojekt planen", "Ihre Branche eine sehr eigene Sprache hat"],
+  wasIstDas: "Bevor irgendetwas mit KI funktioniert, müssen die Daten stimmen. In der Praxis heisst das: dreissig Excel-Dateien mit Dubletten, ein Altsystem ohne Export, Kundennamen in vier Schreibweisen. Wir räumen das auf und machen daraus einen sauberen Bestand. Hat Ihre Branche eine sehr eigene Fachsprache, passen wir im zweiten Schritt ein Sprachmodell an Ihre Begriffe und Ihren Tonfall an. Ehrlich gesagt: Meistens reicht dafür schon der Wissensassistent, und das sagen wir Ihnen auch.",
   schritte: [
     ["Bestand sichten", "Was gibt es wo, in welchem Zustand, wer pflegt es?"],
     ["Zusammenführen", "Alles in eine Struktur, Dubletten erkennen und zusammenlegen."],
@@ -462,14 +448,13 @@ const PRODUKTE = [
     "Ein sauberer Datenbestand statt dreissig Listen",
     "Keine doppelten Anschreiben mehr an denselben Kunden",
     "Grundlage für jedes weitere Digitalprojekt",
-    "Bericht, wie es sauber bleibt"
+    "Versteht Ihre Fachsprache verlässlich"
   ],
   danach: ["wissensassistent", "Saubere Daten sind da. Jetzt lohnt es sich, sie durchsuchbar zu machen."]
 },
 
-/* ═══════════ 4 · SOFTWARE & SYSTEME ═══════════ */
 {
-  id: "kundenportal", stufe: 4, icon: "raster", objekt: "ebenen",
+  id: "kundenportal", nische: "individuell", icon: "raster", objekt: "ebenen",
   name: "Branchen-Software / Kundenportal",
   kurz: "Nach Mass gebaut für genau Ihren Ablauf. Nichts von der Stange.",
   einzeiler: "Software, die genau Ihren Ablauf abbildet — nicht umgekehrt.",
@@ -496,7 +481,7 @@ const PRODUKTE = [
   danach: ["digitalisierungs-programm", "Wenn die Software läuft, gehören Auftritt, Abläufe und Betreuung in einen Vertrag."]
 },
 {
-  id: "digitalisierungs-programm", stufe: 4, icon: "stern", objekt: "ebenen",
+  id: "digitalisierungs-programm", nische: "individuell", icon: "stern", objekt: "ebenen",
   name: "Digitalisierungs-Programm",
   kurz: "Auftritt, Automatisierung, Software und Betreuung als ein Vertrag.",
   einzeiler: "Ein Vertrag über ein Jahr statt fünf Einzelaufträge — planbar für Sie.",
@@ -521,36 +506,9 @@ const PRODUKTE = [
   ],
   danach: ["kundenportal", "Innerhalb des Programms ist die eigene Software meist der grösste Einzelbaustein."]
 },
-{
-  id: "eigenes-modell", stufe: 4, icon: "hirn", objekt: "ebenen",
-  name: "Eigenes KI-Modell anpassen",
-  kurz: "Ein Modell lernt die Sprache und das Wissen Ihres Betriebs.",
-  einzeiler: "Eine KI, die klingt wie Ihr Betrieb und weiss, was er weiss.",
-  preis: "Auf Anfrage", anfrage: true,
-  problem: "Allgemeine KI versteht Ihre Fachsprache nicht verlässlich.",
-  ergebnis: "Ein Modell, das Ihre Begriffe kennt und im Ton Ihres Betriebs schreibt.",
-  wandel: [["Fachbegriffe werden falsch verstanden", "Fachsprache sitzt"], ["Jeder Text muss nachbearbeitet werden", "Tonfall passt von Anfang an"], ["Daten gehen zu einem fremden Anbieter", "Kann vollständig in Ihrem Haus laufen"]],
-  passt: ["Ihre Branche eine sehr eigene Sprache hat", "viele gleichartige Texte entstehen"],
-  hinweis: "In den meisten Fällen reicht der Wissensassistent – das klären wir, bevor Sie etwas kaufen.",
-  wasIstDas: "Ein vorhandenes Sprachmodell wird auf die Daten Ihres Betriebs angepasst — Fachbegriffe, Tonfall, typische Fälle. Sinnvoll bei sehr eigener Fachsprache oder wenn viele gleichartige Texte entstehen. Ehrlich gesagt: In den meisten Fällen reicht der Wissensassistent — und dann sagen wir das auch.",
-  schritte: [
-    ["Machbarkeit prüfen", "Reicht der Wissensassistent? Meistens ja. Das klären wir ehrlich, bevor Sie etwas kaufen."],
-    ["Trainingsdaten bauen", "Beispielfälle aufbereiten — der weitaus grösste Teil der Arbeit."],
-    ["Anpassen und messen", "Mehrere Durchläufe, jedes Mal gegen echte Fälle geprüft."],
-    ["Betreiben", "Wo es läuft, wer zugreift, wie es nachtrainiert wird."]
-  ],
-  demo: "wissen",
-  nutzen: [
-    "Versteht Ihre Fachsprache verlässlich",
-    "Antwortet im Tonfall Ihres Betriebs",
-    "Kann vollständig in Ihrem Haus betrieben werden",
-    "Die Trainingsdaten bleiben Ihr Eigentum"
-  ],
-  danach: ["ki-pruefung", "Wer ein eigenes Modell betreibt, braucht die Datenschutzfrage sauber beantwortet."]
-},
 
 {
-  id: "ki-agent", stufe: 4, icon: "agent", objekt: "ebenen", badge: "Neu",
+  id: "ki-agent", nische: "individuell", icon: "agent", objekt: "ebenen", badge: "Neu",
   name: "KI-Agent nach Mass",
   kurz: "Ein digitaler Mitarbeiter erledigt eine ganze Aufgabe – Sie geben nur noch frei.",
   einzeiler: "Lesen, prüfen, vergleichen, Entwurf vorlegen: ein KI-Agent für genau eine Aufgabe in Ihrem Betrieb.",
@@ -577,9 +535,8 @@ const PRODUKTE = [
   danach: ["ki-pruefung", "Wer einen Agenten mit Kundendaten arbeiten lässt, braucht die Datenschutzfrage sauber beantwortet."]
 },
 
-/* ═══════════ 5 · BERATUNG & SCHULUNG ═══════════ */
 {
-  id: "ki-pruefung", stufe: 5, icon: "paragraf", objekt: "karte",
+  id: "ki-pruefung", nische: "beratung", icon: "paragraf", objekt: "karte",
   name: "KI-Prüfung & Datenschutz-Beratung",
   kurz: "Was darf Ihr Betrieb mit KI, was nicht — nach Schweizer DSG und DSGVO.",
   einzeiler: "Schriftlich festhalten, was erlaubt ist — bevor jemand im Betrieb Kundendaten irgendwo hineinkopiert.",
@@ -606,7 +563,7 @@ const PRODUKTE = [
   danach: ["schulung", "Eine Richtlinie, die niemand erklärt hat, wird nicht befolgt."]
 },
 {
-  id: "schulung", stufe: 5, icon: "kappe", objekt: "karte",
+  id: "schulung", nische: "beratung", icon: "kappe", objekt: "karte",
   name: "Schulung & Workshop",
   kurz: "Halber Tag „KI im Alltag“ für Ihr Team, an Ihren eigenen Aufgaben.",
   einzeiler: "Ihr Team lernt in einem halben Tag, was wirklich hilft — und was nur Zeit frisst.",
@@ -629,7 +586,7 @@ const PRODUKTE = [
     "Klarheit, was mit Kundendaten nicht geht",
     "Jeder geht mit drei anwendbaren Dingen raus"
   ],
-  danach: ["buero-automatisierung", "Nach der Schulung wissen alle, was möglich wäre. Jetzt kommt die Frage, wer es einrichtet."]
+  danach: ["ablaeufe", "Nach der Schulung wissen alle, was möglich wäre. Jetzt kommt die Frage, wer es einrichtet."]
 }
 
 ];

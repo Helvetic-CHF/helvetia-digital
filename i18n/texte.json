@@ -614,11 +614,6 @@
   "fr": "Produits – Helvetia Digital",
   "es": "Productos – Helvetia Digital"
  },
- "21 Produkte von CHF 243 bis zur eigenen Software: Website, KI-Telefonassistent, Automatisierung, Kundenportal. Klein anfangen, sinnvoll ausbauen.": {
-  "en": "21 products, from small starter packages to your own software: website, AI phone assistant, automation, customer portal. Start small, grow sensibly.",
-  "fr": "21 produits, des petites offres d’entrée jusqu’au logiciel sur mesure : site web, assistant téléphonique IA, automatisation, portail client. Commencer petit, grandir intelligemment.",
-  "es": "21 productos, desde pequeños paquetes de inicio hasta software propio: web, asistente telefónico con IA, automatización, portal de clientes. Empezar en pequeño, crecer con sentido."
- },
  "Klein anfangen,": {
   "en": "Start small,",
   "fr": "Commencer petit,",
@@ -628,16 +623,6 @@
   "en": "grow sensibly",
   "fr": "grandir intelligemment",
   "es": "crecer con sentido"
- },
- "Jedes Produkt ist für sich abgeschlossen. Sie beginnen dort, wo es am meisten bringt — und entscheiden nach jedem Schritt selbst, ob und wie es weitergeht. Tippen Sie ein Produkt an, um zu sehen, wie es funktioniert und was es kostet.": {
-  "en": "Every product is complete in itself. You start where it brings the most – and decide after each step whether and how to continue. Tap a product to see how it works and what it costs.",
-  "fr": "Chaque produit est complet en soi. Vous commencez là où cela rapporte le plus – et décidez après chaque étape si et comment continuer. Touchez un produit pour voir comment il fonctionne et ce qu’il coûte.",
-  "es": "Cada producto es completo por sí mismo. Usted empieza donde más aporta y decide tras cada paso si sigue y cómo. Toque un producto para ver cómo funciona y cuánto cuesta."
- },
- "21 Produkte in fünf Bereichen": {
-  "en": "21 products in five areas",
-  "fr": "21 produits dans cinq domaines",
-  "es": "21 productos en cinco áreas"
  },
  "Der Kompass – jedes Produkt ein eigenes Teil": {
   "en": "The compass – every product a part of its own",
@@ -699,20 +684,10 @@
   "fr": "réservez un premier entretien",
   "es": "reserve una primera conversación"
  },
- "Bereich 1 · CHF 243 – 590": {
-  "en": "Area 1 · CHF 243 – 590",
-  "fr": "Domaine 1 · CHF 243 – 590",
-  "es": "Área 1 · CHF 243 – 590"
- },
  "Einstieg": {
   "en": "Getting started",
   "fr": "Démarrage",
   "es": "Inicio"
- },
- "Schnell umgesetzt, klein im Preis. Sie sehen innert Tagen, wie wir arbeiten — ohne grosse Entscheidung.": {
-  "en": "Quick to implement, small in price. Within days you see how we work — without a big decision.",
-  "fr": "Rapide à mettre en place, petit prix. En quelques jours, vous voyez comment nous travaillons — sans grande décision.",
-  "es": "Rápido de implementar y de precio reducido. En pocos días verá cómo trabajamos, sin grandes decisiones."
  },
  "Google-Profil &amp; Sichtbarkeits-Check": {
   "en": "Google profile &amp; visibility check",
@@ -763,21 +738,6 @@
   "en": "A video in five languages — the voice stays the same.",
   "fr": "Une vidéo en cinq langues — la voix reste la même.",
   "es": "Un vídeo en cinco idiomas: la voz sigue siendo la misma."
- },
- "Bereich 2 · CHF 190/Mt. – 2’400": {
-  "en": "Area 2 · CHF 190/mo. – 2’400",
-  "fr": "Domaine 2 · CHF 190/mois – 2’400",
-  "es": "Área 2 · CHF 190/mes – 2’400"
- },
- "Aufbau": {
-  "en": "Building up",
-  "fr": "Développement",
-  "es": "Crecimiento"
- },
- "Ihr Auftritt läuft — und wird laufend gepflegt. Hier entsteht Verlässlichkeit: Anrufe werden angenommen, Inhalte bleiben aktuell.": {
-  "en": "Your presence is running — and is continuously maintained. This is where reliability grows: calls get answered, content stays current.",
-  "fr": "Votre présence fonctionne — et elle est entretenue en continu. C’est là que naît la fiabilité : les appels sont pris, les contenus restent à jour.",
-  "es": "Su presencia funciona y se mantiene de forma continua. Aquí nace la fiabilidad: las llamadas se atienden y los contenidos se mantienen al día."
  },
  "Website Premium": {
   "en": "Website Premium",
@@ -859,41 +819,6 @@
   "fr": "Entretien, contenus, profil Google — vous n’avez rien à faire.",
   "es": "Mantenimiento, contenidos, perfil de Google: usted no tiene que hacer nada."
  },
- "Bereich 3 · CHF 3’500 – 12’000": {
-  "en": "Area 3 · CHF 3’500 – 12’000",
-  "fr": "Domaine 3 · CHF 3’500 – 12’000",
-  "es": "Área 3 · CHF 3’500 – 12’000"
- },
- "Abläufe": {
-  "en": "Processes",
-  "fr": "Processus",
-  "es": "Procesos"
- },
- "Wir übernehmen, was heute Zeit frisst: Anfragen, Offerten, Belege. Ab hier geht es um gesparte Stunden, nicht um Design.": {
-  "en": "We take over what eats up time today: enquiries, quotes, receipts. From here on it is about hours saved, not design.",
-  "fr": "Nous prenons en charge ce qui vous fait perdre du temps aujourd’hui : demandes, offres, justificatifs. À partir d’ici, il s’agit d’heures gagnées, pas de design.",
-  "es": "Nos encargamos de lo que hoy le roba tiempo: consultas, presupuestos, justificantes. A partir de aquí se trata de horas ahorradas, no de diseño."
- },
- "Automatisierungs-Paket": {
-  "en": "Automation package",
-  "fr": "Pack automatisation",
-  "es": "Paquete de automatización"
- },
- "Anfragen, Mails und CRM laufen ohne Handarbeit durch.": {
-  "en": "Enquiries, emails and CRM run through without manual work.",
-  "fr": "Demandes, e-mails et CRM sans travail manuel.",
-  "es": "Consultas, correos y CRM fluyen sin trabajo manual."
- },
- "Büro-Automatisierung": {
-  "en": "Office automation",
-  "fr": "Automatisation administrative",
-  "es": "Automatización de oficina"
- },
- "Buchhaltung, Belege, Protokolle und Mails erledigen sich selbst.": {
-  "en": "Bookkeeping, receipts, minutes and emails take care of themselves.",
-  "fr": "Comptabilité, justificatifs, procès-verbaux et e-mails se gèrent tout seuls.",
-  "es": "Contabilidad, justificantes, actas y correos se gestionan solos."
- },
  "Offerten- &amp; Ausschreibungs-Assistent": {
   "en": "Quote &amp; tender assistant",
   "fr": "Assistant offres &amp; appels d’offres",
@@ -929,11 +854,6 @@
   "fr": "iOS et Android, un backend, notifications push, publication incluse.",
   "es": "iOS y Android, un backend, notificaciones push, publicación incluida."
  },
- "Datenaufbereitung für KI": {
-  "en": "Data preparation for AI",
-  "fr": "Préparation des données pour l’IA",
-  "es": "Preparación de datos para IA"
- },
  "ab CHF 3’500": {
   "en": "from CHF 3’500",
   "fr": "dès CHF 3’500",
@@ -943,16 +863,6 @@
   "en": "Chaotic Excel lists and legacy systems become usable.",
   "fr": "Les listes Excel chaotiques et les anciens systèmes deviennent exploitables.",
   "es": "Listas de Excel caóticas y sistemas antiguos se vuelven útiles."
- },
- "Software &amp; Systeme": {
-  "en": "Software &amp; systems",
-  "fr": "Logiciels &amp; systèmes",
-  "es": "Software y sistemas"
- },
- "Wenn Standardsoftware nicht mehr passt: gebaut für genau Ihren Betrieb, mit Quellcode und Daten in Ihrer Hand.": {
-  "en": "When standard software no longer fits: built for exactly your business, with the source code and data in your hands.",
-  "fr": "Quand les logiciels standard ne suffisent plus : conçu exactement pour votre entreprise, avec le code source et les données entre vos mains.",
-  "es": "Cuando el software estándar ya no encaja: hecho exactamente para su negocio, con el código fuente y los datos en sus manos."
  },
  "Branchen-Software / Kundenportal": {
   "en": "Industry software / customer portal",
@@ -2449,11 +2359,6 @@
   "fr": "Demandes avant",
   "es": "Consultas antes"
  },
- "Anfragen gehen nicht mehr unter": {
-  "en": "Enquiries no longer get lost",
-  "fr": "Les demandes ne se perdent plus",
-  "es": "Las consultas ya no se pierden"
- },
  "Anfragen kommen strukturiert per Formular statt als Zuruf": {
   "en": "Enquiries arrive in a structured way via a form instead of by word of mouth",
   "fr": "Les demandes arrivent de façon structurée via un formulaire au lieu d’être lancées à la volée",
@@ -2478,11 +2383,6 @@
   "en": "Adapt",
   "fr": "Adapter",
   "es": "Adaptar"
- },
- "Anpassen und messen": {
-  "en": "Adjust and measure",
-  "fr": "Ajuster et mesurer",
-  "es": "Ajustar y medir"
  },
  "Anruf annehmen": {
   "en": "Answer call",
@@ -2533,11 +2433,6 @@
   "en": "Store the answers",
   "fr": "Enregistrer les réponses",
   "es": "Guardar las respuestas"
- },
- "Antwortet im Tonfall Ihres Betriebs": {
-  "en": "Answers in the tone of your business",
-  "fr": "Répond dans le ton de votre entreprise",
-  "es": "Responde con el tono de su empresa"
  },
  "Anzeigen, je 1’000 Aufrufe": {
   "en": "Ads, per 1,000 views",
@@ -2699,30 +2594,10 @@
   "fr": "Des exemples tirés de votre quotidien plutôt que du manuel.",
   "es": "Ejemplos de su día a día en lugar de los del manual."
  },
- "Beispielfälle aufbereiten — der weitaus grösste Teil der Arbeit.": {
-  "en": "Preparing example cases — by far the largest part of the work.",
-  "fr": "Préparer des cas d’exemple — de loin la plus grande partie du travail.",
-  "es": "Preparar casos de ejemplo: con diferencia, la mayor parte del trabajo."
- },
  "Beiträge zur Freigabe": {
   "en": "Posts for approval",
   "fr": "Publications à valider",
   "es": "Publicaciones para aprobar"
- },
- "Belege & Buchhaltung": {
-  "en": "Receipts & bookkeeping",
-  "fr": "Justificatifs & comptabilité",
-  "es": "Justificantes y contabilidad"
- },
- "Belege sind erledigt, bevor der Stapel entsteht": {
-  "en": "Receipts are done before the pile builds up",
-  "fr": "Les justificatifs sont traités avant que la pile ne s’accumule",
-  "es": "Los justificantes se procesan antes de que se acumulen"
- },
- "Belege, Protokolle und Mailsortierung laufen im Hintergrund — gesparte Stunden sind verdientes Geld.": {
-  "en": "Receipts, minutes and email sorting run in the background — hours saved are money earned.",
-  "fr": "Justificatifs, procès-verbaux et tri des e-mails tournent en arrière-plan — les heures gagnées sont de l’argent gagné.",
-  "es": "Justificantes, actas y clasificación de correos funcionan en segundo plano: las horas ahorradas son dinero ganado."
  },
  "Beliebt": {
   "en": "Popular",
@@ -2753,11 +2628,6 @@
   "en": "Hand over the report",
   "fr": "Remettre le rapport",
   "es": "Entregar el informe"
- },
- "Bericht, wie es sauber bleibt": {
-  "en": "Report on how to keep it clean",
-  "fr": "Rapport sur la façon de garder les données propres",
-  "es": "Informe sobre cómo mantenerlo limpio"
  },
  "Bestand aufnehmen": {
   "en": "Take stock",
@@ -2794,20 +2664,10 @@
   "fr": "Les visiteurs obtiennent une réponse immédiate, même la nuit",
   "es": "Los visitantes reciben respuesta al instante, incluso de noche"
  },
- "Betreiben": {
-  "en": "Operate",
-  "fr": "Exploiter",
-  "es": "Operar"
- },
  "Betrieb mit 12 Mitarbeitern": {
   "en": "Business with 12 employees",
   "fr": "Entreprise de 12 collaborateurs",
   "es": "Empresa con 12 empleados"
- },
- "Bevor irgendetwas mit KI funktioniert, müssen die Daten stimmen. In der Praxis heisst das: dreissig Excel-Dateien mit Dubletten, ein Altsystem ohne Export, Kundennamen in vier Schreibweisen. Wir räumen das auf, führen zusammen, entfernen Doppelte und machen daraus einen sauberen Bestand. Unspektakulär, aber die Voraussetzung für alles Weitere.": {
-  "en": "Before anything works with AI, the data has to be right. In practice that means thirty Excel files with duplicates, a legacy system without export, customer names in four spellings. We clean it up, merge, remove duplicates and turn it into a clean data set. Unspectacular, but the prerequisite for everything else.",
-  "fr": "Avant que quoi que ce soit fonctionne avec l’IA, les données doivent être justes. En pratique : trente fichiers Excel avec des doublons, un ancien système sans export, des noms de clients écrits de quatre façons. Nous faisons le ménage, fusionnons, supprimons les doublons et en faisons un ensemble de données propre. Peu spectaculaire, mais la condition préalable à tout le reste.",
-  "es": "Antes de que algo funcione con IA, los datos tienen que estar bien. En la práctica: treinta archivos de Excel con duplicados, un sistema antiguo sin exportación, nombres de clientes escritos de cuatro maneras. Lo ordenamos, unificamos, eliminamos duplicados y lo convertimos en un conjunto de datos limpio. Poco espectacular, pero la base de todo lo demás."
  },
  "Bewerten": {
   "en": "Assess",
@@ -2944,11 +2804,6 @@
   "fr": "Le petit service coûte {{preis:demo-klein|CHF 180}}, le grand {{preis:demo-gross|CHF 340}}. Voulez-vous que je vous réserve un rendez-vous ?",
   "es": "El servicio pequeño cuesta {{preis:demo-klein|CHF 180}}, el grande {{preis:demo-gross|CHF 340}}. ¿Le reservo una cita?"
  },
- "Der unsichtbare Teil Ihres Betriebs: Belege werden fotografiert und wandern ausgelesen in die Buchhaltung. Eingehende Mails werden vorsortiert und beantwortet, wo es geht. Aus Besprechungen entstehen automatisch Protokolle mit Aufgabenliste. Nichts davon bringt Umsatz — es spart Abende.": {
-  "en": "The invisible part of your business: receipts are photographed and travel, already read out, into the bookkeeping. Incoming emails are pre-sorted and answered where possible. Meetings automatically turn into minutes with a task list. None of it brings revenue — it saves evenings.",
-  "fr": "La partie invisible de votre entreprise : les justificatifs sont photographiés et rejoignent la comptabilité déjà lus. Les e-mails entrants sont pré-triés et traités lorsque c’est possible. Les réunions produisent automatiquement des procès-verbaux avec liste de tâches. Rien de tout cela ne fait de chiffre d’affaires — cela vous fait gagner des soirées.",
-  "es": "La parte invisible de su empresa: los justificantes se fotografían y pasan ya leídos a la contabilidad. Los correos entrantes se preclasifican y se responden cuando es posible. De las reuniones salen actas automáticas con lista de tareas. Nada de esto genera ventas: le ahorra tardes enteras."
- },
  "Die Clips bringen Leute aufs Profil. Was sie dort vorfinden, muss dann auch gepflegt sein.": {
   "en": "The clips bring people to your profile. What they find there then has to be maintained, too.",
   "fr": "Les clips amènent des gens sur votre profil. Ce qu’ils y trouvent doit alors aussi être entretenu.",
@@ -2974,11 +2829,6 @@
   "fr": "La prise de rendez-vous est en cours de mise en place. En attendant, écrivez-nous directement – nous vous répondons sous 24 heures.",
   "es": "La reserva de citas se está configurando. Mientras tanto, escríbanos directamente; le responderemos en 24 horas."
  },
- "Die Trainingsdaten bleiben Ihr Eigentum": {
-  "en": "The training data remains your property",
-  "fr": "Les données d’entraînement restent votre propriété",
-  "es": "Los datos de entrenamiento siguen siendo suyos"
- },
  "Die drei teuersten Stellen wählen": {
   "en": "Choose the three most expensive spots",
   "fr": "Choisir les trois postes les plus coûteux",
@@ -2988,11 +2838,6 @@
   "en": "It answers the five questions everyone asks on its own — even at night and on Sundays.",
   "fr": "Il répond seul aux cinq questions que tout le monde pose — même la nuit et le dimanche.",
   "es": "Responde solo a las cinco preguntas que hace todo el mundo, también de noche y en domingo."
- },
- "Die immer gleichen Handgriffe in Ihrem Betrieb werden verkettet: Eine Anfrage kommt per Mail oder Formular, die Daten landen automatisch im CRM, eine Offerte wird erstellt und Ihnen zur Freigabe vorgelegt, nach dem Versand kommt die Erinnerung von selbst. Sie entscheiden weiterhin — Sie tippen nur nichts mehr ab.": {
-  "en": "The same recurring tasks in your business are chained together: an enquiry arrives by email or form, the data lands automatically in the CRM, a quote is created and presented to you for approval, and after sending, the reminder comes by itself. You still decide — you just don’t type anything up anymore.",
-  "fr": "Les gestes répétitifs de votre entreprise sont enchaînés : une demande arrive par e-mail ou formulaire, les données atterrissent automatiquement dans le CRM, une offre est créée et vous est soumise pour validation, après l’envoi la relance part toute seule. Vous continuez à décider — vous ne retapez simplement plus rien.",
-  "es": "Las tareas repetitivas de su empresa se encadenan: llega una consulta por correo o formulario, los datos pasan automáticamente al CRM, se crea un presupuesto que se le presenta para aprobar y, tras el envío, el recordatorio sale solo. Usted sigue decidiendo; simplemente ya no tiene que teclear nada."
  },
  "Die meisten Betriebe haben ein Google-Profil, das irgendwann halb ausgefüllt wurde — falsche Öffnungszeiten, kein Bild, keine Leistungen. Wer Sie sucht, findet Sie nicht oder findet falsche Angaben. Wir räumen das auf: Profil vollständig, Bilder drin, Öffnungszeiten korrekt, Leistungen hinterlegt. Dazu ein kurzer Bericht, wo Ihr Betrieb online sonst noch falsch oder gar nicht auftaucht.": {
   "en": "Most businesses have a Google profile that was half filled in at some point — wrong opening hours, no image, no services. People searching for you don’t find you or find wrong information. We clean it up: profile complete, images in, opening hours correct, services listed. Plus a short report on where else your business appears online incorrectly or not at all.",
@@ -3164,11 +3009,6 @@
   "fr": "Un ensemble de données propre au lieu de trente listes",
   "es": "Un conjunto de datos limpio en lugar de treinta listas"
  },
- "Ein vorhandenes Sprachmodell wird auf die Daten Ihres Betriebs angepasst — Fachbegriffe, Tonfall, typische Fälle. Sinnvoll bei sehr eigener Fachsprache oder wenn viele gleichartige Texte entstehen. Ehrlich gesagt: In den meisten Fällen reicht der Wissensassistent — und dann sagen wir das auch.": {
-  "en": "An existing language model is adapted to your business’s data — technical terms, tone, typical cases. Worthwhile for very specific jargon or when many similar texts are produced. To be honest: in most cases the knowledge assistant is enough — and then we tell you so.",
-  "fr": "Un modèle de langage existant est adapté aux données de votre entreprise — termes techniques, ton, cas typiques. Utile en cas de jargon très spécifique ou lorsque de nombreux textes similaires sont produits. Honnêtement : dans la plupart des cas, l’assistant de connaissances suffit — et nous vous le disons alors.",
-  "es": "Un modelo de lenguaje existente se adapta a los datos de su empresa: términos técnicos, tono, casos típicos. Tiene sentido con un lenguaje técnico muy propio o cuando se generan muchos textos similares. Para ser sinceros: en la mayoría de los casos basta con el asistente de conocimiento, y entonces se lo decimos."
- },
  "Eine App für Kunden ist der halbe Weg. Der ganze ist die Software dahinter.": {
   "en": "An app for customers is half the way. The whole way is the software behind it.",
   "fr": "Une app pour les clients, c’est la moitié du chemin. Le chemin complet, c’est le logiciel qui se trouve derrière.",
@@ -3183,11 +3023,6 @@
   "en": "An inventory: which AI tools are already being used in your business — often without management knowing? Which data flows where in the process? What is permitted under the Swiss FADP and the GDPR? The result is a report with a traffic-light rating, a usage policy for your employees and a list of concrete measures. We review technically — legal advice is expressly not part of it.",
   "fr": "Un état des lieux : quels outils d’IA sont déjà utilisés dans votre entreprise — souvent à l’insu de la direction ? Quelles données circulent et vers où ? Qu’est-ce qui est autorisé selon la LPD suisse et le RGPD ? Le résultat est un rapport avec évaluation par feu tricolore, une directive d’utilisation pour vos collaborateurs et une liste de mesures concrètes. Nous auditons sur le plan technique — le conseil juridique n’en fait expressément pas partie.",
   "es": "Un inventario: ¿qué herramientas de IA se usan ya en su empresa, a menudo sin que la dirección lo sepa? ¿Qué datos van a dónde? ¿Qué está permitido según la LPD suiza y el RGPD? El resultado es un informe con evaluación por semáforo, una política de uso para sus empleados y una lista de medidas concretas. Revisamos a nivel técnico; el asesoramiento jurídico queda expresamente excluido."
- },
- "Eine KI, die klingt wie Ihr Betrieb und weiss, was er weiss.": {
-  "en": "An AI that sounds like your business and knows what it knows.",
-  "fr": "Une IA qui parle comme votre entreprise et sait ce qu’elle sait.",
-  "es": "Una IA que suena como su empresa y sabe lo que ella sabe."
  },
  "Eine Richtlinie, die niemand erklärt hat, wird nicht befolgt.": {
   "en": "A policy that nobody has explained will not be followed.",
@@ -3359,11 +3194,6 @@
   "fr": "Formulaire sur le site",
   "es": "Formulario en la web"
  },
- "Fotografieren, auslesen, verbuchen — mit Kontrollschritt für Sie.": {
-  "en": "Photograph, read out, book — with a check step for you.",
-  "fr": "Photographier, lire, comptabiliser — avec une étape de contrôle pour vous.",
-  "es": "Fotografiar, leer, contabilizar, con un paso de control para usted."
- },
  "Frage eines Mitarbeiters": {
   "en": "Question from an employee",
   "fr": "Question d’un collaborateur",
@@ -3504,11 +3334,6 @@
   "fr": "Votre équipe n’est plus interrompue dans son travail",
   "es": "Su equipo ya no se ve interrumpido en su trabajo"
  },
- "Ihr Treuhänder bekommt sauber vorbereitete Unterlagen": {
-  "en": "Your accountant receives neatly prepared documents",
-  "fr": "Votre fiduciaire reçoit des documents bien préparés",
-  "es": "Su asesor fiscal recibe la documentación bien preparada"
- },
  "Ihr gesamtes Firmenwissen wird durchsuchbar — mit Angabe, wo es steht.": {
   "en": "All your company knowledge becomes searchable — with details of where it is.",
   "fr": "Tout le savoir de votre entreprise devient consultable — avec l’indication de l’endroit où il se trouve.",
@@ -3639,11 +3464,6 @@
   "fr": "Connecter le calendrier",
   "es": "Conectar calendario"
  },
- "Kann vollständig in Ihrem Haus betrieben werden": {
-  "en": "Can be run entirely on your own premises",
-  "fr": "Peut être exploité entièrement chez vous",
-  "es": "Puede funcionar íntegramente en sus instalaciones"
- },
  "Kein Drehteam, kein Termin, keine Wartezeit": {
   "en": "No film crew, no appointment, no waiting",
   "fr": "Pas d’équipe de tournage, pas de rendez-vous, pas d’attente",
@@ -3759,16 +3579,6 @@
   "fr": "Se charge vite — les visiteurs ne partent pas",
   "es": "Carga rápido: los visitantes no se van"
  },
- "Machbarkeit prüfen": {
-  "en": "Check feasibility",
-  "fr": "Vérifier la faisabilité",
-  "es": "Comprobar la viabilidad"
- },
- "Mail & Protokoll": {
-  "en": "Email & minutes",
-  "fr": "E-mails & procès-verbaux",
-  "es": "Correo y actas"
- },
  "Material & Ziel": {
   "en": "Material & goal",
   "fr": "Contenus & objectif",
@@ -3783,11 +3593,6 @@
   "en": "More orders with the same team, because you answer faster than the competition.",
   "fr": "Plus de mandats avec la même équipe, parce que vous répondez plus vite que la concurrence.",
   "es": "Más encargos con el mismo equipo, porque responde más rápido que la competencia."
- },
- "Mehrere Durchläufe, jedes Mal gegen echte Fälle geprüft.": {
-  "en": "Several rounds, each time tested against real cases.",
-  "fr": "Plusieurs passages, chaque fois testés sur des cas réels.",
-  "es": "Varias rondas, cada vez probadas con casos reales."
  },
  "Mehrere Fassungen, dann die beste weiterbearbeiten.": {
   "en": "Several versions, then refine the best one.",
@@ -4014,11 +3819,6 @@
   "fr": "Reprendre le profil",
   "es": "Asumir el perfil"
  },
- "Protokolle mit Aufgabenliste ohne Mitschreiben": {
-  "en": "Minutes with task list without taking notes",
-  "fr": "Procès-verbaux avec liste de tâches sans prise de notes",
-  "es": "Actas con lista de tareas sin tomar notas"
- },
  "Prüfen": {
   "en": "Review",
   "fr": "Vérifier",
@@ -4053,11 +3853,6 @@
   "en": "Regular visibility without any effort on your part",
   "fr": "Une visibilité régulière sans effort de votre part",
   "es": "Visibilidad regular sin esfuerzo por su parte"
- },
- "Reicht der Wissensassistent? Meistens ja. Das klären wir ehrlich, bevor Sie etwas kaufen.": {
-  "en": "Is the knowledge assistant enough? Usually yes. We clarify that honestly before you buy anything.",
-  "fr": "L’assistant de connaissances suffit-il ? Le plus souvent oui. Nous le clarifions honnêtement avant que vous n’achetiez quoi que ce soit.",
-  "es": "¿Basta con el asistente de conocimiento? Casi siempre sí. Lo aclaramos con honestidad antes de que compre nada."
  },
  "Reihenfolge, Text, Musik — auf einer halben Seite abgestimmt.": {
   "en": "Order, text, music — agreed on half a page.",
@@ -4164,11 +3959,6 @@
   "fr": "Comment ça se passe",
   "es": "Cómo funciona"
  },
- "Software & Systeme": {
-  "en": "Software & systems",
-  "fr": "Logiciels & systèmes",
-  "es": "Software y sistemas"
- },
  "Software passt zum Betrieb, nicht der Betrieb zur Software": {
   "en": "Software fits the business, not the business the software",
   "fr": "Le logiciel s’adapte à l’entreprise, et non l’inverse",
@@ -4253,11 +4043,6 @@
   "en": "February topic plan",
   "fr": "Plan éditorial de février",
   "es": "Plan de temas de febrero"
- },
- "Trainingsdaten bauen": {
-  "en": "Build training data",
-  "fr": "Constituer les données d’entraînement",
-  "es": "Crear los datos de entrenamiento"
  },
  "Treueprogramm, iOS und Android": {
   "en": "Loyalty programme, iOS and Android",
@@ -4409,11 +4194,6 @@
   "fr": "Avant-projet",
   "es": "Proyecto previo"
  },
- "Vorsortierung, Entwürfe, automatische Besprechungsnotizen.": {
-  "en": "Pre-sorting, drafts, automatic meeting notes.",
-  "fr": "Pré-tri, brouillons, notes de réunion automatiques.",
-  "es": "Preclasificación, borradores, notas de reunión automáticas."
- },
  "Was Aufrufe bringt, wird vervielfacht; was liegen bleibt, wird gestrichen. Monatsbericht mit Zahlen.": {
   "en": "What brings views is multiplied; what doesn’t is dropped. Monthly report with figures.",
   "fr": "Ce qui apporte des vues est démultiplié ; ce qui stagne est abandonné. Rapport mensuel chiffré.",
@@ -4443,11 +4223,6 @@
   "en": "What exists, where is it, what is still valid?",
   "fr": "Qu’est-ce qui existe, où cela se trouve-t-il, qu’est-ce qui est encore valable ?",
   "es": "¿Qué hay, dónde está y qué sigue siendo válido?"
- },
- "Was heute jemand von Hand abtippt, läuft ab morgen von allein durch.": {
-  "en": "What someone types up by hand today runs through by itself from tomorrow.",
-  "fr": "Ce que quelqu’un tape à la main aujourd’hui se fera tout seul dès demain.",
-  "es": "Lo que hoy alguien teclea a mano, a partir de mañana funciona solo."
  },
  "Was ist vorhanden — Handyfotos, alte Bilder, gar nichts?": {
   "en": "What is available — phone photos, old images, nothing at all?",
@@ -4544,11 +4319,6 @@
   "fr": "Une fois le classement en place, la question suivante est : pourquoi une offre prend-elle trois jours ?",
   "es": "Cuando el archivo funciona, la siguiente pregunta es: ¿por qué un presupuesto tarda tres días?"
  },
- "Wenn die Abläufe laufen, wird sichtbar, dass die Software drumherum nicht passt.": {
-  "en": "Once the processes are running, it becomes visible that the software around them doesn’t fit.",
-  "fr": "Une fois les processus en place, on voit que le logiciel autour ne convient pas.",
-  "es": "Cuando los procesos funcionan, se ve que el software de alrededor no encaja."
- },
  "Wenn die Bilder gut ankommen, ist die nächste Frage fast immer: geht das auch als Video?": {
   "en": "If the images go down well, the next question is almost always: can this be done as a video too?",
   "fr": "Si les images plaisent, la question suivante est presque toujours : est-ce possible aussi en vidéo ?",
@@ -4573,11 +4343,6 @@
   "en": "When a website is no longer enough — loyalty programme, orders, internal processes.",
   "fr": "Quand un site web ne suffit plus — programme de fidélité, commandes, processus internes.",
   "es": "Cuando una web ya no basta: programa de fidelización, pedidos, procesos internos."
- },
- "Wer ein eigenes Modell betreibt, braucht die Datenschutzfrage sauber beantwortet.": {
-  "en": "Anyone running their own model needs the data protection question answered properly.",
-  "fr": "Qui exploite son propre modèle doit avoir clairement réglé la question de la protection des données.",
-  "es": "Quien gestiona su propio modelo necesita tener bien resuelta la cuestión de la protección de datos."
  },
  "Werbe- & Immobilienvideos": {
   "en": "Promo & real estate videos",
@@ -4624,16 +4389,6 @@
   "fr": "Le savoir ne se perd pas en cas de départ",
   "es": "El conocimiento no se pierde cuando alguien se va"
  },
- "Wo es läuft, wer zugreift, wie es nachtrainiert wird.": {
-  "en": "Where it runs, who has access, how it is retrained.",
-  "fr": "Où il tourne, qui y accède, comment il est réentraîné.",
-  "es": "Dónde funciona, quién accede y cómo se vuelve a entrenar."
- },
- "Wo geht Zeit hin, die niemand verrechnet?": {
-  "en": "Where does time go that nobody bills?",
-  "fr": "Où passe le temps que personne ne facture ?",
-  "es": "¿Adónde va el tiempo que nadie factura?"
- },
  "Wo taucht Ihr Betrieb heute auf — und mit welchen Angaben?": {
   "en": "Where does your business appear today — and with what information?",
   "fr": "Où votre entreprise apparaît-elle aujourd’hui — et avec quelles informations ?",
@@ -4668,11 +4423,6 @@
   "en": "Hours, services, images, description, categories.",
   "fr": "Horaires, prestations, images, description, catégories.",
   "es": "Horarios, servicios, imágenes, descripción, categorías."
- },
- "Zeitfresser finden": {
-  "en": "Find the time wasters",
-  "fr": "Trouver ce qui fait perdre du temps",
-  "es": "Encontrar lo que roba tiempo"
  },
  "Zugänge, Sicherungen, Überwachung einrichten.": {
   "en": "Set up access, backups, monitoring.",
@@ -4724,11 +4474,6 @@
   "fr": "Deux semaines d’analyse : processus, rôles, périmètre. Ensuite seulement le prix fixe.",
   "es": "Dos semanas de análisis: procesos, roles, alcance. Solo después, el precio fijo."
  },
- "Zwei Wochen begleiten wir, bis es zur Gewohnheit wird.": {
-  "en": "For two weeks we support you until it becomes a habit.",
-  "fr": "Pendant deux semaines, nous vous accompagnons jusqu’à ce que cela devienne une habitude.",
-  "es": "Durante dos semanas le acompañamos hasta que se convierta en costumbre."
- },
  "Änderungen ohne Einzelrechnung und ohne Nachfragen": {
   "en": "Changes without separate invoices and without chasing",
   "fr": "Modifications sans facture séparée et sans relances",
@@ -4763,16 +4508,6 @@
   "en": "Translation & subtitles",
   "fr": "Traduction & sous-titres",
   "es": "Traducción y subtítulos"
- },
- "Bereich 4 · Auf Anfrage": {
-  "en": "Area 4 · On request",
-  "fr": "Domaine 4 · Sur demande",
-  "es": "Área 4 · Bajo consulta"
- },
- "Bereich 5 · Auf Anfrage": {
-  "en": "Area 5 · On request",
-  "fr": "Domaine 5 · Sur demande",
-  "es": "Área 5 · Bajo consulta"
  },
  "Auf Anfrage": {
   "en": "On request",
@@ -4813,11 +4548,6 @@
   "en": "Something usable every three weeks",
   "fr": "Quelque chose d'utilisable toutes les trois semaines",
   "es": "Algo utilizable cada tres semanas"
- },
- "Allgemeine KI versteht Ihre Fachsprache nicht verlässlich.": {
-  "en": "General-purpose AI does not reliably understand your specialist language.",
-  "fr": "L'IA généraliste ne comprend pas votre jargon de façon fiable.",
-  "es": "La IA generalista no entiende su lenguaje técnico de forma fiable."
  },
  "Allgemeine Warnungen": {
   "en": "General warnings",
@@ -4909,16 +4639,6 @@
   "fr": "Des exemples de manuel",
   "es": "Ejemplos de manual"
  },
- "Beleg fotografieren statt abtippen, Mails vorsortiert, Protokoll entsteht von selbst.": {
-  "en": "Photograph receipts instead of typing them in, emails pre-sorted, minutes written automatically.",
-  "fr": "Photographier les justificatifs au lieu de les saisir, e-mails pré-triés, procès-verbal rédigé automatiquement.",
-  "es": "Fotografiar los justificantes en lugar de teclearlos, correos preclasificados y actas que se redactan solas."
- },
- "Belege, Mails und Protokolle erledigen Sie abends oder am Wochenende.": {
-  "en": "You deal with receipts, emails and minutes in the evening or at the weekend.",
-  "fr": "Vous traitez justificatifs, e-mails et procès-verbaux le soir ou le week-end.",
-  "es": "Se ocupa de justificantes, correos y actas por la noche o el fin de semana."
- },
  "Belegstapel am Sonntagabend": {
   "en": "A pile of receipts on Sunday evening",
   "fr": "Une pile de justificatifs le dimanche soir",
@@ -4998,11 +4718,6 @@
   "en": "The same video in more languages, with subtitles or a voice-over.",
   "fr": "La même vidéo dans d'autres langues, sous-titrée ou doublée.",
   "es": "El mismo vídeo en más idiomas, con subtítulos o doblado."
- },
- "Daten gehen zu einem fremden Anbieter": {
-  "en": "Data goes to an outside provider",
-  "fr": "Les données partent chez un prestataire externe",
-  "es": "Los datos van a un proveedor externo"
  },
  "Daten landen automatisch am richtigen Ort": {
   "en": "Data lands in the right place automatically",
@@ -5089,11 +4804,6 @@
   "fr": "Un seul format",
   "es": "Un solo formato"
  },
- "Ein Modell, das Ihre Begriffe kennt und im Ton Ihres Betriebs schreibt.": {
-  "en": "A model that knows your terms and writes in your company's tone.",
-  "fr": "Un modèle qui connaît vos termes et écrit dans le ton de votre entreprise.",
-  "es": "Un modelo que conoce sus términos y escribe con el tono de su empresa."
- },
  "Ein Videodreh lohnt sich nur fürs Vorzeigeobjekt – alle anderen bleiben bei Fotos.": {
   "en": "A video shoot only pays off for the showpiece property – all the others stay with photos.",
   "fr": "Un tournage ne vaut la peine que pour le bien phare – tous les autres en restent aux photos.",
@@ -5113,11 +4823,6 @@
   "en": "One long video, few views",
   "fr": "Une longue vidéo, peu de vues",
   "es": "Un vídeo largo, pocas visualizaciones"
- },
- "Ein sauberer Bestand, auf dem alles Weitere aufbauen kann.": {
-  "en": "A clean dataset that everything else can build on.",
-  "fr": "Une base propre sur laquelle tout le reste peut s'appuyer.",
-  "es": "Una base limpia sobre la que construir todo lo demás."
  },
  "Eine Anwendung, die genau Ihren Betrieb abbildet. Quellcode und Daten gehören Ihnen.": {
   "en": "An application that mirrors your business exactly. Source code and data belong to you.",
@@ -5264,11 +4969,6 @@
   "fr": "Votre fiche est correcte, montre photos et prestations, et mène directement à l'appel et à l'itinéraire.",
   "es": "Su ficha es correcta, muestra fotos y servicios, y lleva directamente a la llamada y a la ruta."
  },
- "Ihr Team Daten von einem Programm ins andere überträgt": {
-  "en": "your team copies data from one program to another",
-  "fr": "votre équipe recopie des données d'un programme à l'autre",
-  "es": "su equipo pasa datos de un programa a otro"
- },
  "Ihr Team KI ausprobiert": {
   "en": "your team is trying out AI",
   "fr": "votre équipe teste l'IA",
@@ -5288,11 +4988,6 @@
   "en": "your phone rings while you work",
   "fr": "votre téléphone sonne pendant le travail",
   "es": "su teléfono suena mientras trabaja"
- },
- "Ihr Treuhänder Unterlagen zu spät oder unvollständig bekommt": {
-  "en": "your accountant gets documents late or incomplete",
-  "fr": "votre fiduciaire reçoit les documents en retard ou incomplets",
-  "es": "su gestor recibe los documentos tarde o incompletos"
  },
  "Ihr Video ist gut – aber ein Teil Ihrer Kunden versteht die Sprache nicht.": {
   "en": "Your video is good – but some of your customers don't understand the language.",
@@ -5323,11 +5018,6 @@
   "en": "Your data is in good hands with us.",
   "fr": "Vos données sont entre de bonnes mains chez nous.",
   "es": "Sus datos están en buenas manos con nosotros."
- },
- "Ihre Daten über Jahre gewachsen sind": {
-  "en": "your data has grown over the years",
-  "fr": "vos données se sont accumulées au fil des ans",
-  "es": "sus datos han ido creciendo con los años"
  },
  "Ihre Inserate in der Masse untergehen": {
   "en": "your listings get lost in the crowd",
@@ -5424,25 +5114,10 @@
   "fr": "Votre longue vidéo contient vingt bons moments – presque personne ne les a vus.",
   "es": "Su vídeo largo tiene veinte buenos momentos, y casi nadie los ha visto."
  },
- "In den meisten Fällen reicht der Wissensassistent – das klären wir, bevor Sie etwas kaufen.": {
-  "en": "In most cases the knowledge assistant is enough – we clarify that before you buy anything.",
-  "fr": "Dans la plupart des cas, l'assistant de connaissances suffit – nous le clarifions avant tout achat.",
-  "es": "En la mayoría de los casos basta con el asistente de conocimiento; lo aclaramos antes de que compre nada."
- },
- "In der Sitzung mitschreiben": {
-  "en": "Taking notes during the meeting",
-  "fr": "Prendre des notes pendant la séance",
-  "es": "Tomar notas durante la reunión"
- },
  "In vier Schritten sind Sie online.": {
   "en": "You are online in four steps.",
   "fr": "En quatre étapes, vous êtes en ligne.",
   "es": "En cuatro pasos está en línea."
- },
- "Jede Anfrage wird von Hand abgetippt, kopiert und nachgefasst – immer gleich, jeden Tag.": {
-  "en": "Every enquiry is retyped, copied and followed up by hand – the same way, every day.",
-  "fr": "Chaque demande est recopiée, dupliquée et relancée à la main – toujours pareil, chaque jour.",
-  "es": "Cada solicitud se teclea, se copia y se sigue a mano: siempre igual, cada día."
  },
  "Jede Offerte bei null anfangen": {
   "en": "Starting every quote from scratch",
@@ -5474,16 +5149,6 @@
   "fr": "Chaque appel est pris, le rendez-vous est dans l'agenda et vous recevez un résumé.",
   "es": "Todas las llamadas se atienden, la cita queda en el calendario y usted recibe un resumen."
  },
- "Jeder Schritt ist nachvollziehbar": {
-  "en": "Every step can be traced",
-  "fr": "Chaque étape est traçable",
-  "es": "Cada paso queda registrado"
- },
- "Jeder Text muss nachbearbeitet werden": {
-  "en": "Every text has to be reworked",
-  "fr": "Chaque texte doit être retravaillé",
-  "es": "Cada texto hay que retocarlo"
- },
  "Jeder probiert für sich": {
   "en": "Everyone experiments on their own",
   "fr": "Chacun essaie dans son coin",
@@ -5493,11 +5158,6 @@
   "en": "Every image with different light and background",
   "fr": "Chaque image avec une lumière et un fond différents",
   "es": "Cada imagen con una luz y un fondo distintos"
- },
- "Kann vollständig in Ihrem Haus laufen": {
-  "en": "Can run entirely on your own premises",
-  "fr": "Peut fonctionner entièrement chez vous",
-  "es": "Puede funcionar por completo en sus instalaciones"
  },
  "Kein Bild, keine Leistungen": {
   "en": "No photo, no services",
@@ -5614,16 +5274,6 @@
   "fr": "Licence par collaborateur",
   "es": "Licencia por empleado"
  },
- "Lücken sind markiert": {
-  "en": "Gaps are flagged",
-  "fr": "Les lacunes sont signalées",
-  "es": "Los huecos quedan marcados"
- },
- "Lücken werden geraten": {
-  "en": "Gaps are guessed",
-  "fr": "Les lacunes sont devinées",
-  "es": "Los huecos se rellenan a ojo"
- },
  "Man fragt in normaler Sprache und bekommt die Antwort – mit Angabe, in welchem Dokument sie steht.": {
   "en": "You ask in plain language and get the answer – with the document it comes from.",
   "fr": "On pose la question en langage courant et on obtient la réponse – avec le document d'où elle vient.",
@@ -5679,11 +5329,6 @@
   "fr": "Personne ne sait ce qui est utilisé",
   "es": "Nadie sabe qué se está usando"
  },
- "Niemand weiss, wo eine Anfrage steht": {
-  "en": "Nobody knows where an enquiry stands",
-  "fr": "Personne ne sait où en est une demande",
-  "es": "Nadie sabe en qué punto está una solicitud"
- },
  "Noch Fragen? Hier stehen die häufigsten.": {
   "en": "Any questions? The most common ones are here.",
   "fr": "Des questions ? Voici les plus fréquentes.",
@@ -5724,11 +5369,6 @@
   "fr": "Un budget mensuel prévisible",
   "es": "Un presupuesto mensual previsible"
  },
- "Posteingang von Hand sortieren": {
-  "en": "Sorting the inbox by hand",
-  "fr": "Trier la boîte de réception à la main",
-  "es": "Ordenar la bandeja de entrada a mano"
- },
  "Posten, „wenn mal Zeit ist“": {
   "en": "Posting “when there's time”",
   "fr": "Publier « quand on a le temps »",
@@ -5748,11 +5388,6 @@
   "en": "Project stalled because material is missing",
   "fr": "Projet à l'arrêt faute de contenu",
   "es": "Proyecto parado porque falta material"
- },
- "Protokoll mit Aufgabenliste liegt bereit": {
-  "en": "Minutes with a task list are ready",
-  "fr": "Le procès-verbal avec liste de tâches est prêt",
-  "es": "El acta con lista de tareas está lista"
  },
  "Push-Nachricht an Ihre Stammkunden": {
   "en": "Push notification to your regulars",
@@ -5798,11 +5433,6 @@
   "en": "you have to leave enquiries unanswered",
   "fr": "vous devez laisser des demandes sans réponse",
   "es": "tiene que dejar solicitudes sin responder"
- },
- "Sie Ihr Büro selbst machen": {
-  "en": "you do your own office work",
-  "fr": "vous gérez vous-même votre administration",
-  "es": "lleva usted mismo la administración"
  },
  "Sie Ihren Eintrag seit Jahren nicht angeschaut haben": {
   "en": "you haven't looked at your listing for years",
@@ -5989,11 +5619,6 @@
   "fr": "Conseil : l'analyse de site est gratuite.",
   "es": "Consejo: la revisión de la web es gratuita."
  },
- "Tonfall passt von Anfang an": {
-  "en": "The tone is right from the start",
-  "fr": "Le ton est juste dès le départ",
-  "es": "El tono es el adecuado desde el principio"
- },
  "Treuepunkte und Termin in zwei Tippern": {
   "en": "Loyalty points and an appointment in two taps",
   "fr": "Points de fidélité et rendez-vous en deux gestes",
@@ -6058,11 +5683,6 @@
   "en": "Four examples – feel free to browse.",
   "fr": "Quatre exemples – parcourez-les tranquillement.",
   "es": "Cuatro ejemplos: ojéelos con calma."
- },
- "Vorsortiert, mit Antwort-Entwurf": {
-  "en": "Pre-sorted, with a draft reply",
-  "fr": "Pré-triée, avec un projet de réponse",
-  "es": "Preclasificada, con borrador de respuesta"
  },
  "Warten auf das grosse Ganze": {
   "en": "Waiting for the big picture",
@@ -6163,11 +5783,6 @@
   "en": "new employees take a long time to become independent",
   "fr": "les nouveaux collaborateurs mettent longtemps à devenir autonomes",
   "es": "los nuevos empleados tardan en ser autónomos"
- },
- "viele gleichartige Texte entstehen": {
-  "en": "many similar texts are produced",
-  "fr": "beaucoup de textes similaires sont produits",
-  "es": "se producen muchos textos parecidos"
  },
  "Öffnungszeiten von früher": {
   "en": "Opening hours from years ago",
@@ -6728,5 +6343,180 @@
   "en": "Non-compete",
   "fr": "Concurrence",
   "es": "Competencia"
+ },
+ "1 Produkt": {
+  "en": "1 product",
+  "fr": "1 produit",
+  "es": "1 producto"
+ },
+ "{anzahl} Produkte": {
+  "en": "{anzahl} products",
+  "fr": "{anzahl} produits",
+  "es": "{anzahl} productos"
+ },
+ "21 Produkte in sechs Bereichen": {
+  "en": "21 products in six areas",
+  "fr": "21 produits dans six domaines",
+  "es": "21 productos en seis áreas"
+ },
+ "21 Produkte in sechs Bereichen: gefunden werden, Website und Chat, Bilder und Videos, Betreuung, individuelle Lösungen, Beratung. Klein anfangen, sinnvoll ausbauen.": {
+  "en": "21 products in six areas: getting found, website and chat, images and videos, ongoing care, custom solutions, consulting. Start small, grow sensibly.",
+  "fr": "21 produits dans six domaines : être trouvé, site web et chat, images et vidéos, suivi, solutions sur mesure, conseil. Commencer petit, développer judicieusement.",
+  "es": "21 productos en seis áreas: que le encuentren, web y chat, imágenes y vídeos, mantenimiento, soluciones a medida, consultoría. Empezar en pequeño, crecer con sentido."
+ },
+ "Ablauf-Paket": {
+  "en": "Workflow package",
+  "fr": "Pack processus",
+  "es": "Paquete de procesos"
+ },
+ "Abläufe automatisieren": {
+  "en": "Automating workflows",
+  "fr": "Automatiser les processus",
+  "es": "Automatizar procesos"
+ },
+ "Anfragen landen automatisch im CRM, die Offerte liegt zur Freigabe bereit, nachgefasst wird von selbst.": {
+  "en": "Enquiries land in the CRM automatically, the quote is ready for your approval, and follow-ups go out on their own.",
+  "fr": "Les demandes arrivent automatiquement dans le CRM, le devis attend votre validation et les relances partent toutes seules.",
+  "es": "Las consultas llegan solas al CRM, el presupuesto queda listo para su aprobación y los recordatorios salen automáticamente."
+ },
+ "Anfragen, Belege und Mails werden von Hand abgetippt, sortiert und nachgefasst – immer gleich, jeden Tag.": {
+  "en": "Enquiries, receipts and emails are typed up, sorted and chased by hand – the same way, every day.",
+  "fr": "Demandes, justificatifs et e-mails sont saisis, triés et relancés à la main – toujours pareil, chaque jour.",
+  "es": "Consultas, recibos y correos se teclean, ordenan y persiguen a mano: siempre igual, cada día."
+ },
+ "Anfragen, Belege, Mails und Protokolle laufen ohne Handarbeit durch.": {
+  "en": "Enquiries, receipts, emails and minutes run through without manual work.",
+  "fr": "Demandes, justificatifs, e-mails et procès-verbaux passent sans travail manuel.",
+  "es": "Consultas, recibos, correos y actas se procesan sin trabajo manual."
+ },
+ "Belege fotografieren statt abtippen, Mails vorsortiert, Protokolle mit Aufgabenliste.": {
+  "en": "Photograph receipts instead of typing them, emails pre-sorted, minutes with a task list.",
+  "fr": "Photographier les justificatifs au lieu de les saisir, e-mails pré-triés, procès-verbaux avec liste de tâches.",
+  "es": "Fotografiar recibos en lugar de teclearlos, correos preordenados, actas con lista de tareas."
+ },
+ "Bereiche": {
+  "en": "Areas",
+  "fr": "Domaines",
+  "es": "Áreas"
+ },
+ "Bevor irgendetwas mit KI funktioniert, müssen die Daten stimmen. In der Praxis heisst das: dreissig Excel-Dateien mit Dubletten, ein Altsystem ohne Export, Kundennamen in vier Schreibweisen. Wir räumen das auf und machen daraus einen sauberen Bestand. Hat Ihre Branche eine sehr eigene Fachsprache, passen wir im zweiten Schritt ein Sprachmodell an Ihre Begriffe und Ihren Tonfall an. Ehrlich gesagt: Meistens reicht dafür schon der Wissensassistent, und das sagen wir Ihnen auch.": {
+  "en": "Before anything works with AI, the data has to be right. In practice that means thirty Excel files with duplicates, a legacy system with no export, customer names spelled four different ways. We tidy this up and turn it into one clean dataset. If your industry has a very specific vocabulary, in a second step we adapt a language model to your terms and your tone. To be honest: usually the knowledge assistant is enough for that, and we will tell you so.",
+  "fr": "Avant que quoi que ce soit fonctionne avec l’IA, les données doivent être justes. En pratique : trente fichiers Excel avec des doublons, un ancien système sans export, des noms de clients écrits de quatre façons. Nous mettons de l’ordre et en faisons une base propre. Si votre secteur a un vocabulaire très particulier, nous adaptons dans un second temps un modèle de langage à vos termes et à votre ton. Pour être honnêtes : la plupart du temps, l’assistant de connaissances suffit, et nous vous le disons.",
+  "es": "Antes de que algo funcione con IA, los datos tienen que estar bien. En la práctica significa treinta archivos de Excel con duplicados, un sistema antiguo sin exportación, nombres de clientes escritos de cuatro maneras. Lo ordenamos y lo convertimos en una base limpia. Si su sector tiene un vocabulario muy propio, en un segundo paso adaptamos un modelo de lenguaje a sus términos y a su tono. Sinceramente: casi siempre basta con el asistente de conocimiento, y se lo decimos."
+ },
+ "Bilder & Videos": {
+  "en": "Images & videos",
+  "fr": "Images & vidéos",
+  "es": "Imágenes y vídeos"
+ },
+ "Bilder &amp; Videos": {
+  "en": "Images &amp; videos",
+  "fr": "Images &amp; vidéos",
+  "es": "Imágenes y vídeos"
+ },
+ "Bilder und Videos ohne Fotoshooting und ohne Drehteam, für Website, Inserat und Social Media.": {
+  "en": "Images and videos without a photo shoot or film crew, for your website, listings and social media.",
+  "fr": "Des images et vidéos sans séance photo ni équipe de tournage, pour le site web, les annonces et les réseaux sociaux.",
+  "es": "Imágenes y vídeos sin sesión de fotos ni equipo de rodaje, para la web, anuncios y redes sociales."
+ },
+ "Bilder und Videos, ganz ohne Fotoshooting.": {
+  "en": "Images and videos, no photo shoot needed.",
+  "fr": "Images et vidéos, sans aucune séance photo.",
+  "es": "Imágenes y vídeos, sin sesión de fotos."
+ },
+ "Büro-Paket": {
+  "en": "Office package",
+  "fr": "Pack bureau",
+  "es": "Paquete de oficina"
+ },
+ "Daten aufbereiten": {
+  "en": "Preparing data",
+  "fr": "Préparer les données",
+  "es": "Preparar los datos"
+ },
+ "Die immer gleichen Handgriffe in Ihrem Betrieb werden verkettet. Im Büro heisst das: Belege werden fotografiert und wandern ausgelesen in die Buchhaltung, Mails kommen vorsortiert an, aus Besprechungen entstehen Protokolle. Bei Anfragen heisst das: Die Daten landen automatisch im CRM, eine Offerte liegt zur Freigabe bereit, und nach dem Versand kommt die Erinnerung von selbst. Sie entscheiden weiterhin, Sie tippen nur nichts mehr ab.": {
+  "en": "The same repetitive steps in your business are chained together. In the office that means: receipts are photographed and go straight into the accounts, emails arrive pre-sorted, meetings produce minutes. For enquiries it means: the data lands in the CRM automatically, a quote is ready for your approval, and after sending, the reminder goes out by itself. You still decide – you just stop typing things up.",
+  "fr": "Les gestes toujours identiques de votre entreprise sont enchaînés. Au bureau : les justificatifs sont photographiés et passent directement en comptabilité, les e-mails arrivent pré-triés, les réunions donnent des procès-verbaux. Pour les demandes : les données arrivent automatiquement dans le CRM, un devis attend votre validation et, après l’envoi, la relance part toute seule. Vous décidez toujours, vous ne saisissez simplement plus rien.",
+  "es": "Los pasos siempre iguales de su empresa se encadenan. En la oficina: los recibos se fotografían y pasan leídos a la contabilidad, los correos llegan preordenados y las reuniones generan actas. En las consultas: los datos llegan solos al CRM, un presupuesto espera su aprobación y, tras el envío, el recordatorio sale automáticamente. Usted sigue decidiendo, solo deja de teclear."
+ },
+ "Ein sauberer Bestand, auf dem alles Weitere aufbauen kann – und auf Wunsch eine KI, die Ihre Fachsprache kennt.": {
+  "en": "A clean dataset that everything else can build on – and, if you wish, an AI that knows your specialist vocabulary.",
+  "fr": "Une base propre sur laquelle tout le reste peut s’appuyer – et, si vous le souhaitez, une IA qui connaît votre jargon.",
+  "es": "Una base limpia sobre la que construir todo lo demás y, si lo desea, una IA que conoce su lenguaje técnico."
+ },
+ "Erst Ordnung in Listen und Altsysteme, dann auf Wunsch ein Modell, das Ihre Sprache spricht.": {
+  "en": "First order in lists and legacy systems, then, if you wish, a model that speaks your language.",
+  "fr": "D’abord de l’ordre dans les listes et les anciens systèmes, puis, si vous le souhaitez, un modèle qui parle votre langue.",
+  "es": "Primero orden en listas y sistemas antiguos; después, si lo desea, un modelo que habla su idioma."
+ },
+ "Für das, was in Ihrem Betrieb Zeit frisst: Anrufe, Abläufe, Offerten, eine eigene App oder Software, gebaut für genau Ihren Fall.": {
+  "en": "For whatever eats up time in your business: calls, workflows, quotes, your own app or software, built for exactly your case.",
+  "fr": "Pour ce qui vous fait perdre du temps : appels, processus, devis, votre propre app ou logiciel, conçu pour votre cas précis.",
+  "es": "Para lo que le roba tiempo en su empresa: llamadas, procesos, presupuestos, su propia app o software, hecho para su caso concreto."
+ },
+ "Ihre Daten für KI": {
+  "en": "Your data for AI",
+  "fr": "Vos données pour l’IA",
+  "es": "Sus datos para la IA"
+ },
+ "Ihre Seite im Netz: schnell gebaut, auf jedem Handy gut lesbar und auf Wunsch mit einem Chat, der rund um die Uhr antwortet.": {
+  "en": "Your site on the web: built quickly, easy to read on any phone and, if you wish, with a chat that answers around the clock.",
+  "fr": "Votre site sur le web : réalisé rapidement, lisible sur tout téléphone et, si vous le souhaitez, avec un chat qui répond jour et nuit.",
+  "es": "Su web en internet: hecha rápido, legible en cualquier móvil y, si lo desea, con un chat que responde a cualquier hora."
+ },
+ "Individuelle Lösungen": {
+  "en": "Custom solutions",
+  "fr": "Solutions sur mesure",
+  "es": "Soluciones a medida"
+ },
+ "Passt auch hierher": {
+  "en": "Also fits here",
+  "fr": "Convient aussi ici",
+  "es": "También encaja aquí"
+ },
+ "Rundum betreut": {
+  "en": "Fully looked after",
+  "fr": "Suivi complet",
+  "es": "Todo atendido"
+ },
+ "Sie müssen sich um nichts kümmern: Wir halten Seite, Inhalte und Google-Profil aktuell.": {
+  "en": "You don’t have to worry about a thing: we keep your site, content and Google profile up to date.",
+  "fr": "Vous n’avez à vous occuper de rien : nous tenons à jour le site, les contenus et le profil Google.",
+  "es": "No tiene que ocuparse de nada: mantenemos al día la web, los contenidos y el perfil de Google."
+ },
+ "Was heute jemand von Hand abtippt, sortiert oder nachfasst, läuft ab morgen von allein durch.": {
+  "en": "Whatever someone types up, sorts or chases by hand today runs by itself from tomorrow.",
+  "fr": "Ce que quelqu’un saisit, trie ou relance à la main aujourd’hui se fait tout seul dès demain.",
+  "es": "Lo que hoy alguien teclea, ordena o persigue a mano, mañana funciona solo."
+ },
+ "Website & Chat": {
+  "en": "Website & chat",
+  "fr": "Site web & chat",
+  "es": "Web y chat"
+ },
+ "Website &amp; Chat": {
+  "en": "Website &amp; chat",
+  "fr": "Site web &amp; chat",
+  "es": "Web y chat"
+ },
+ "Wer Sie sucht, soll Sie finden: bei Google, auf Social Media und überall, wo Ihre Kunden schauen.": {
+  "en": "Anyone looking for you should find you: on Google, on social media and wherever your customers look.",
+  "fr": "Qui vous cherche doit vous trouver : sur Google, sur les réseaux sociaux et partout où regardent vos clients.",
+  "es": "Quien le busque debe encontrarle: en Google, en redes sociales y dondequiera que miren sus clientes."
+ },
+ "Wählen Sie, was Sie suchen. Jedes Produkt ist für sich abgeschlossen, egal in welcher Branche Sie arbeiten. Tippen Sie ein Produkt an, um zu sehen, wie es funktioniert und was es kostet.": {
+  "en": "Choose what you are looking for. Every product is complete in itself, whatever industry you work in. Tap a product to see how it works and what it costs.",
+  "fr": "Choisissez ce que vous cherchez. Chaque produit est complet en soi, quel que soit votre secteur. Touchez un produit pour voir comment il fonctionne et ce qu’il coûte.",
+  "es": "Elija lo que busca. Cada producto es completo por sí mismo, sea cual sea su sector. Toque un producto para ver cómo funciona y cuánto cuesta."
+ },
+ "Zwei Wege, ein Produkt": {
+  "en": "Two routes, one product",
+  "fr": "Deux formules, un produit",
+  "es": "Dos opciones, un producto"
+ },
+ "ab CHF 4’900": {
+  "en": "from CHF 4’900",
+  "fr": "dès CHF 4’900",
+  "es": "desde CHF 4’900"
  }
 }

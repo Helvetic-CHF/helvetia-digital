@@ -60,11 +60,12 @@
     });
   }
 
-  function stufeVon(nr){
-    for (var i = 0; i < STUFEN.length; i++) if (STUFEN[i].id === nr) return STUFEN[i];
-    return STUFEN[0];
+  function nischeVon(id){
+    for (var i = 0; i < NISCHEN.length; i++) if (NISCHEN[i].id === id) return NISCHEN[i];
+    return NISCHEN[0];
   }
   function produktVon(id){
+    if (typeof ALIAS !== "undefined" && ALIAS[id]) id = ALIAS[id];   /* zusammengelegte Produkte */
     for (var i = 0; i < PRODUKTE.length; i++) if (PRODUKTE[i].id === id) return PRODUKTE[i];
     return null;
   }
@@ -74,7 +75,7 @@
   var KATEGORIE = {
     "google-profil":SICHTBAR, "website-basis":WEB, "website-premium":WEB,
     "betreuungs-abo":WEB, "chatbot-basis":CHAT, "telefonassistent":CHAT,
-    "ki-bilder":SICHTBAR, "uebersetzung":SICHTBAR, "content-betreuung":SICHTBAR, "werbevideos":SICHTBAR,
+    "ki-bilder":SICHTBAR, "uebersetzung":SICHTBAR, "content-betreuung":SICHTBAR, "werbevideos":SICHTBAR, "clipping":SICHTBAR,
     "ki-pruefung":BERATUNG, "schulung":BERATUNG
   };
   function anfrageLink(p){
@@ -85,12 +86,15 @@
   /* ============================================================
      Übersicht
      ============================================================ */
-  function karteHtml(p){
-    var ton = stufeVon(p.stufe).ton;
-    return '<a class="kp-karte" href="produkt.html?p=' + encodeURIComponent(p.id) + '">' +
+  /* verweis = true: kleine Karte in einer zweiten Kategorie („Passt auch hierher“) */
+  function karteHtml(p, verweis){
+    var ton = nischeVon(p.nische).ton;
+    var badge = p.badge ? tx(p.badge) : (p.einstieg ? T("Einstieg") : "");
+    return '<a class="kp-karte' + (verweis ? ' kp-verweis' : '') + '" href="produkt.html?p=' + encodeURIComponent(p.id) + '">' +
       '<span class="kp-karte-kopf">' +
         '<span class="kp-icon" data-ton="' + ton + '">' + icon(p.icon) + '</span>' +
-        (p.badge ? '<span class="kp-badge">' + esc(tx(p.badge)) + '</span>' : '') +
+        (verweis ? '<span class="kp-verweis-label">' + T("Passt auch hierher") + '</span>'
+                 : badge ? '<span class="kp-badge"' + (p.badge ? '' : ' data-art="einstieg"') + '>' + esc(badge) + '</span>' : '') +
       '</span>' +
       '<span class="kp-name">' + esc(tx(p.name)) + '</span>' +
       '<span class="kp-kurz">' + esc(tx(p.kurz)) + '</span>' +
@@ -101,31 +105,51 @@
     '</a>';
   }
 
+  /* Spaltenzahl der Kartenreihe nach Anzahl Karten */
+  function spaltenFuer(n){
+    if (n >= 6) return "3";
+    if (n === 5) return "5";
+    if (n === 4) return "4";
+    if (n <= 2) return "2";
+    return "3";
+  }
+
   function baueUebersicht(ziel){
     var html = "";
-    STUFEN.forEach(function(st){
-      var liste = PRODUKTE.filter(function(p){ return p.stufe === st.id; });
+    var leiste = [];
+    NISCHEN.forEach(function(ni){
+      var liste = PRODUKTE.filter(function(p){ return p.nische === ni.id; });
+      var verweise = PRODUKTE.filter(function(p){ return p.auch && p.auch.indexOf(ni.id) >= 0; });
       if (!liste.length) return;
-      var spalten = liste.length === 5 ? "5" : "3";   /* 6 Produkte → zwei Dreierreihen */
-      var farbe = st.ton === "gold" ? "var(--gold)" : "var(--blue-bright)";
+      leiste.push('<a class="kp-chip" href="#bereich-' + ni.id + '" data-ton="' + ni.ton + '">' +
+        '<span class="kp-chip-icon">' + icon(ni.icon) + '</span>' + esc(tx(ni.name)) + '</a>');
       html +=
-        '<section class="kp-band reveal" data-stufe="' + st.id + '" data-ton="' + st.ton + '">' +
+        '<section class="kp-band reveal" id="bereich-' + ni.id + '" data-nische="' + ni.id + '" data-ton="' + ni.ton + '">' +
           '<div class="kp-marker">' +
             '<div class="kp-marker-kopf">' +
-              '<div class="kp-nr" data-ton="' + st.ton + '">' + (st.id <= 4 ? st.id : icon("uhr")) + '</div>' +
+              '<div class="kp-nr" data-ton="' + ni.ton + '">' + icon(ni.icon) + '</div>' +
               '<div>' +
-                '<div class="kp-stufe-name">' + esc(tx(st.name)) + '</div>' +
-                '<div class="kp-spanne" style="color:' + farbe + '">' + esc(tx(st.spanne)) + '</div>' +
+                '<h2 class="kp-stufe-name">' + esc(tx(ni.name)) + '</h2>' +
+                '<div class="kp-spanne" style="color:' + (ni.ton === "gold" ? "var(--gold)" : "var(--blue-bright)") + '">' +
+                  esc((liste.length === 1 ? T("1 Produkt") : T("{anzahl} Produkte").replace("{anzahl}", liste.length))) + '</div>' +
               '</div>' +
             '</div>' +
-            '<p class="kp-stufe-ziel">' + esc(tx(st.ziel)) + '</p>' +
+            '<p class="kp-stufe-ziel">' + esc(tx(ni.ziel)) + '</p>' +
           '</div>' +
-          '<div class="kp-karten" data-spalten="' + spalten + '">' + liste.map(karteHtml).join("") + '</div>' +
+          '<div class="kp-karten" data-spalten="' + spaltenFuer(liste.length + verweise.length) + '">' +
+            liste.map(function(p){ return karteHtml(p, false); }).join("") +
+            verweise.map(function(p){ return karteHtml(p, true); }).join("") +
+          '</div>' +
         '</section>';
     });
     var mwst = mwstHinweis();
     if (mwst) html += '<p class="kp-mwst-hinweis">' + esc(mwst) + '</p>';
     ziel.innerHTML = html;
+    var leisteZiel = document.getElementById("produkteLeiste");
+    if (leisteZiel){
+      leisteZiel.innerHTML = leiste.join("");
+      leisteZiel.hidden = false;
+    }
     einblenden();
   }
 
@@ -137,7 +161,7 @@
   }
 
   function baueDetail(p){
-    var st = stufeVon(p.stufe);
+    var st = nischeVon(p.nische);
     document.title = tx(p.name) + " – Helvetia Digital";
     var meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute("content", tx(p.einzeiler));
@@ -148,7 +172,7 @@
         '<div class="kp-produkt-kopf-inner">' +
           '<div class="kp-produkt-kopf-text">' +
             '<div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap">' +
-              '<span class="kp-stufe-pille" data-ton="' + st.ton + '">' + esc(tx(st.name)) + '</span>' +
+              '<a class="kp-stufe-pille" data-ton="' + st.ton + '" href="produkte.html#bereich-' + st.id + '">' + esc(tx(st.name)) + '</a>' +
               (p.badge ? '<span class="kp-badge">' + esc(tx(p.badge)) + '</span>' : '') +
             '</div>' +
             '<h1 style="font-size:clamp(1.9rem,4vw,2.5rem);line-height:1.12;margin-bottom:16px">' + esc(tx(p.name)) + '</h1>' +
@@ -230,10 +254,22 @@
         '</div>' +
       '</details></section>';
 
+    if (p.varianten && p.varianten.length){
+      h += abschnitt(T("Zwei Wege, ein Produkt"),
+        '<div class="kp-varianten">' + p.varianten.map(function(v){
+          return '<div class="kp-variante">' +
+            '<h3>' + esc(tx(v.name)) + '</h3>' +
+            '<p>' + esc(tx(v.text)) + '</p>' +
+            '<div class="kp-variante-preis" data-ton="' + st.ton + '">' + esc(tx(v.preis)) +
+              (v.zusatz ? ' <span>' + esc(tx(v.zusatz)) + '</span>' : '') + '</div>' +
+          '</div>';
+        }).join("") + '</div>');
+    }
+
     h += abschnitt(T("Preis"),
       '<div class="kp-preisfelder">' +
         '<div class="kp-preisfeld" data-art="ziel">' +
-          '<div class="kp-preisfeld-label">' + (p.anfrage ? T("Preis") : T("Festpreis")) + '</div>' +
+          '<div class="kp-preisfeld-label">' + (p.anfrage || p.varianten ? T("Preis") : T("Festpreis")) + '</div>' +
           '<div class="kp-preisfeld-zahl">' + esc(tx(p.preis)) + '</div>' +
           '<div class="kp-preisfeld-note">' + esc(p.anfrage ? T("Wir erstellen Ihnen ein persönliches Angebot — kostenlos und unverbindlich.") : p.preisZusatz ? tx(p.preisZusatz) : T("Inklusive Einführung und Support. Ratenzahlung möglich.")) + '</div>' +
           (!p.anfrage && mwstHinweis() ? '<div class="kp-preisfeld-note">' + esc(mwstHinweis()) + '</div>' : '') +
@@ -292,7 +328,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function(){
-    if (typeof PRODUKTE === "undefined" || typeof STUFEN === "undefined") return;
+    if (typeof PRODUKTE === "undefined" || typeof NISCHEN === "undefined") return;
 
     var uebersicht = document.getElementById("produkteBaender");
     if (uebersicht){ baueUebersicht(uebersicht); return; }

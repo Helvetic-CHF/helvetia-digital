@@ -1,6 +1,6 @@
 /* Sammelt alle Texte, die das JavaScript übersetzt anzeigt, und gibt sie als JSON-Liste aus.
    Wird von tools/sprachen-bauen.py aufgerufen. Quellen:
-   - STUFEN / PRODUKTE aus js/produkte-daten.js
+   - NISCHEN / PRODUKTE aus js/produkte-daten.js
    - SZENARIEN aus js/produkte-demos.js
    - jedes T("…") in js/*.js und in Inline-Skripten der Seiten
    Was hier als Kennung gilt, muss dazu passen, was js/produkte.js und
@@ -18,7 +18,7 @@ const PREIS_TOKEN = /\{\{preis:[^}]*\}\}/g;
 const hatWorte = (s) => /[A-Za-zÀ-ÖØ-öø-ÿ]/.test(s.replace(PREIS_TOKEN, "").replace(/CHF/g, ""));
 
 // Felder ohne sichtbaren Text (Kennungen, Farben, Rollen)
-const OHNE_TEXT = new Set(["id", "icon", "objekt", "ton", "demo", "art", "symbol", "beschriftung", "seite"]);
+const OHNE_TEXT = new Set(["id", "nische", "auch", "icon", "objekt", "ton", "demo", "art", "symbol", "beschriftung", "seite"]);
 
 function sammle(wert, schluessel) {
   if (OHNE_TEXT.has(schluessel)) return;
@@ -28,8 +28,8 @@ function sammle(wert, schluessel) {
 }
 
 // Produktdaten
-const daten = vm.runInNewContext(lies("js/produkte-daten.js") + "\n;({ STUFEN, PRODUKTE })");
-daten.STUFEN.forEach((s) => sammle(s, null));
+const daten = vm.runInNewContext(lies("js/produkte-daten.js") + "\n;({ NISCHEN, PRODUKTE })");
+daten.NISCHEN.forEach((s) => sammle(s, null));
 daten.PRODUKTE.forEach((p) => {
   const kopie = { ...p, danach: p.danach ? p.danach[1] : null };  // danach[0] ist eine Produkt-ID
   sammle(kopie, null);

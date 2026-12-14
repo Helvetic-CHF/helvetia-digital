@@ -41,9 +41,10 @@
     ],
     "produkte.html": [
       [".page-hero", T("Alle Produkte auf einen Blick.")],
-      ['.kp-band[data-stufe="1"]', T("Klein anfangen: Hier steigen die meisten ein.")],
-      ['.kp-band[data-stufe="3"]', T("Ab hier sparen Sie Zeit, nicht nur Klicks.")],
-      ['.kp-band[data-stufe="5"]', T("Unsicher? Fragen kostet nichts.")]
+      ['.kp-band[data-nische="gefunden"]', T("Klein anfangen: Hier steigen die meisten ein.")],
+      ['.kp-band[data-nische="bilder"]', T("Bilder und Videos, ganz ohne Fotoshooting.")],
+      ['.kp-band[data-nische="individuell"]', T("Ab hier sparen Sie Zeit, nicht nur Klicks.")],
+      ['.kp-band[data-nische="beratung"]', T("Unsicher? Fragen kostet nichts.")]
     ],
     "produkt.html": [
       [".kp-fokus", T("Kurz gesagt: links das Problem, rechts das Ergebnis.")],

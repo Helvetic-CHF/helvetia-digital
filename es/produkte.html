@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../js/geraet.js?v=20260916b"></script>
 <!--I18N-->
-<script src="../js/i18n/es.js?v=20261126a"></script>
-<script src="../js/sprache.js?v=20261126a"></script>
-<script src="../js/waehrung.js?v=20261126a"></script>
+<script src="../js/i18n/es.js?v=20261214a"></script>
+<script src="../js/sprache.js?v=20261214a"></script>
+<script src="../js/waehrung.js?v=20261214a"></script>
 <!--/I18N-->
 <title>Productos – Helvetia Digital</title>
-<meta name="description" content="21 productos, desde pequeños paquetes de inicio hasta software propio: web, asistente telefónico con IA, automatización, portal de clientes. Empezar en pequeño, crecer con sentido.">
+<meta name="description" content="21 productos en seis áreas: que le encuentren, web y chat, imágenes y vídeos, mantenimiento, soluciones a medida, consultoría. Empezar en pequeño, crecer con sentido.">
 <!--HREFLANG-->
 <link rel="alternate" hreflang="de" href="https://helvetic-chf.github.io/helvetia-digital/produkte.html">
 <link rel="alternate" hreflang="en" href="https://helvetic-chf.github.io/helvetia-digital/en/produkte.html">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=20261113e">
-<link rel="stylesheet" href="../css/produkte.css?v=20261126a">
+<link rel="stylesheet" href="../css/produkte.css?v=20261214a">
 </head>
 <body class="kp-seite">
 
@@ -61,12 +61,13 @@
       Empezar en pequeño,<br><span style="color:var(--gold)">crecer con sentido</span>
     </h1>
     <p class="reveal in d2" style="font-size:1.05rem;line-height:1.65;color:var(--muted);font-weight:350;max-width:720px">
-      Cada producto es completo por sí mismo. Usted empieza donde más aporta y decide tras cada paso si sigue y cómo. Toque un producto para ver cómo funciona y cuánto cuesta.
+      Elija lo que busca. Cada producto es completo por sí mismo, sea cual sea su sector. Toque un producto para ver cómo funciona y cuánto cuesta.
     </p>
     <div class="kp-weiter reveal in d3">
       <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-      21 productos en cinco áreas
+      21 productos en seis áreas
     </div>
+    <nav class="kp-leiste reveal in d3" id="produkteLeiste" aria-label="Áreas" hidden></nav>
   </div>
 </header>
 
@@ -100,57 +101,57 @@
       <div class="ohne-js" style="max-width:none;margin-bottom:40px">
         <b>Nota:</b> JavaScript está desactivado en su navegador. Por eso las demos interactivas y la vista 360° no están disponibles; aquí tiene el resumen de todos los productos. Para más detalles, escríbanos directamente o <a href="termin.html">reserve una primera conversación</a>.
       </div>
+      <!-- NOSCRIPT-LISTE:START -->
       <section class="ohne-js-bereich">
-        <div class="eyebrow">Área 1 · CHF 243 – 590</div>
-        <h2 style="margin:8px 0 6px">Inicio</h2>
-        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Rápido de implementar y de precio reducido. En pocos días verá cómo trabajamos, sin grandes decisiones.</p>
+        <h2 style="margin:8px 0 6px">Que le encuentren</h2>
+        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Quien le busque debe encontrarle: en Google, en redes sociales y dondequiera que miren sus clientes.</p>
         <ul class="ohne-js-liste">
           <li><b>Perfil de Google y revisión de visibilidad</b> <span class="preis">CHF 290</span><br><span>Perfil configurado, fichas corregidas, informe de lo que falta.</span> <a href="kontakt.html?produkt=Google-Profil%20%26%20Sichtbarkeits-Check">Solicitar presupuesto</a></li>
+          <li><b>Gestión de contenidos y redes sociales</b> <span class="preis">CHF 690/mes</span><br><span>Publicaciones, newsletters e imágenes, cada mes y con fiabilidad.</span> <a href="kontakt.html?produkt=Content-%20%26%20Social-Betreuung">Solicitar presupuesto</a></li>
+          <li><b>Clipping y alcance</b> <span class="preis">desde CHF 990/mes</span><br><span>Un vídeo se convierte en 30 clips al mes, en TikTok, Reels y Shorts.</span> <a href="kontakt.html?produkt=Clipping%20%26%20Reichweite">Solicitar presupuesto</a></li>
+        </ul>
+      </section>
+      <section class="ohne-js-bereich">
+        <h2 style="margin:8px 0 6px">Web y chat</h2>
+        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Su web en internet: hecha rápido, legible en cualquier móvil y, si lo desea, con un chat que responde a cualquier hora.</p>
+        <ul class="ohne-js-liste">
           <li><b>Web Básica</b> <span class="preis">CHF 499</span><br><span>Hasta 10 páginas, móvil, formulario, fundamentos de SEO.</span> <a href="kontakt.html?produkt=Website%20Basis">Solicitar presupuesto</a></li>
+          <li><b>Web Premium</b> <span class="preis">CHF 1’010</span><br><span>Con textos, selección de imágenes y estructura, sin constructor.</span> <a href="kontakt.html?produkt=Website%20Premium">Solicitar presupuesto</a></li>
           <li><b>Chatbot con IA</b> <span class="preis">CHF 243</span><br><span>Responde siempre las mismas preguntas, las 24 horas.</span> <a href="kontakt.html?produkt=KI-Chatbot">Solicitar presupuesto</a></li>
-          <li><b>Imágenes con IA y fotos de producto</b> <span class="preis">CHF 590</span><br><span>Imágenes de producto sin sesión de fotos. Diez motivos, listos para imprimir.</span> <a href="kontakt.html?produkt=KI-Bilder%20%26%20Produktfotos">Solicitar presupuesto</a></li>
           <li><b>Traducción y subtítulos</b> <span class="preis">CHF 450</span><br><span>Un vídeo en cinco idiomas: la voz sigue siendo la misma.</span> <a href="kontakt.html?produkt=%C3%9Cbersetzung%20%26%20Untertitel">Solicitar presupuesto</a></li>
         </ul>
       </section>
       <section class="ohne-js-bereich">
-        <div class="eyebrow">Área 2 · CHF 190/mes – 2’400</div>
-        <h2 style="margin:8px 0 6px">Crecimiento</h2>
-        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Su presencia funciona y se mantiene de forma continua. Aquí nace la fiabilidad: las llamadas se atienden y los contenidos se mantienen al día.</p>
+        <h2 style="margin:8px 0 6px">Imágenes y vídeos</h2>
+        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Imágenes y vídeos sin sesión de fotos ni equipo de rodaje, para la web, anuncios y redes sociales.</p>
         <ul class="ohne-js-liste">
-          <li><b>Web Premium</b> <span class="preis">CHF 1’010</span><br><span>Con textos, selección de imágenes y estructura, sin constructor.</span> <a href="kontakt.html?produkt=Website%20Premium">Solicitar presupuesto</a></li>
-          <li><b>Asistente telefónico con IA</b> <span class="preis">CHF 2’400</span><br><span>Atiende llamadas, reserva citas, no se le escapa nada.</span> <a href="kontakt.html?produkt=KI-Telefonassistent">Solicitar presupuesto</a></li>
-          <li><b>Gestión de contenidos y redes sociales</b> <span class="preis">CHF 690/mes</span><br><span>Publicaciones, newsletters e imágenes, cada mes y con fiabilidad.</span> <a href="kontakt.html?produkt=Content-%20%26%20Social-Betreuung">Solicitar presupuesto</a></li>
+          <li><b>Imágenes con IA y fotos de producto</b> <span class="preis">CHF 590</span><br><span>Imágenes de producto sin sesión de fotos. Diez motivos, listos para imprimir.</span> <a href="kontakt.html?produkt=KI-Bilder%20%26%20Produktfotos">Solicitar presupuesto</a></li>
           <li><b>Vídeos promocionales e inmobiliarios</b> <span class="preis">desde CHF 1’200</span><br><span>Las fotos se convierten en un clip. Un rodaje cuesta 1’500; esto, desde 1’200.</span> <a href="kontakt.html?produkt=Werbe-%20%26%20Immobilienvideos">Solicitar presupuesto</a></li>
-          <li><b>Clipping y alcance</b> <span class="preis">desde CHF 990/mes</span><br><span>Un vídeo se convierte en 30 clips al mes, en TikTok, Reels y Shorts.</span> <a href="kontakt.html?produkt=Clipping%20%26%20Reichweite">Solicitar presupuesto</a></li>
+        </ul>
+      </section>
+      <section class="ohne-js-bereich">
+        <h2 style="margin:8px 0 6px">Todo atendido</h2>
+        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">No tiene que ocuparse de nada: mantenemos al día la web, los contenidos y el perfil de Google.</p>
+        <ul class="ohne-js-liste">
           <li><b>Suscripción de mantenimiento</b> <span class="preis">CHF 190/mes</span><br><span>Mantenimiento, contenidos, perfil de Google: usted no tiene que hacer nada.</span> <a href="kontakt.html?produkt=Betreuungs-Abo">Solicitar presupuesto</a></li>
         </ul>
       </section>
       <section class="ohne-js-bereich">
-        <div class="eyebrow">Área 3 · CHF 3’500 – 12’000</div>
-        <h2 style="margin:8px 0 6px">Procesos</h2>
-        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Nos encargamos de lo que hoy le roba tiempo: consultas, presupuestos, justificantes. A partir de aquí se trata de horas ahorradas, no de diseño.</p>
+        <h2 style="margin:8px 0 6px">Soluciones a medida</h2>
+        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Para lo que le roba tiempo en su empresa: llamadas, procesos, presupuestos, su propia app o software, hecho para su caso concreto.</p>
         <ul class="ohne-js-liste">
-          <li><b>Paquete de automatización</b> <span class="preis">CHF 6’500</span><br><span>Consultas, correos y CRM fluyen sin trabajo manual.</span> <a href="kontakt.html?produkt=Automatisierungs-Paket">Solicitar presupuesto</a></li>
-          <li><b>Automatización de oficina</b> <span class="preis">CHF 4’900</span><br><span>Contabilidad, justificantes, actas y correos se gestionan solos.</span> <a href="kontakt.html?produkt=B%C3%BCro-Automatisierung">Solicitar presupuesto</a></li>
+          <li><b>Asistente telefónico con IA</b> <span class="preis">CHF 2’400</span><br><span>Atiende llamadas, reserva citas, no se le escapa nada.</span> <a href="kontakt.html?produkt=KI-Telefonassistent">Solicitar presupuesto</a></li>
+          <li><b>Automatizar procesos</b> <span class="preis">desde CHF 4’900</span><br><span>Consultas, recibos, correos y actas se procesan sin trabajo manual.</span> <a href="kontakt.html?produkt=Abl%C3%A4ufe%20automatisieren">Solicitar presupuesto</a></li>
           <li><b>Asistente de presupuestos y licitaciones</b> <span class="preis">CHF 5’500</span><br><span>Responde a licitaciones en horas en lugar de días.</span> <a href="kontakt.html?produkt=Offerten-%20%26%20Ausschreibungs-Assistent">Solicitar presupuesto</a></li>
           <li><b>Asistente de conocimiento con IA</b> <span class="preis">CHF 8’500</span><br><span>Responde preguntas a partir de sus propios documentos, con fuentes.</span> <a href="kontakt.html?produkt=KI-Wissensassistent">Solicitar presupuesto</a></li>
           <li><b>App propia</b> <span class="preis">desde CHF 599</span><br><span>iOS y Android, un backend, notificaciones push, publicación incluida.</span> <a href="kontakt.html?produkt=Eigene%20App">Solicitar presupuesto</a></li>
-          <li><b>Preparación de datos para IA</b> <span class="preis">desde CHF 3’500</span><br><span>Listas de Excel caóticas y sistemas antiguos se vuelven útiles.</span> <a href="kontakt.html?produkt=Datenaufbereitung%20f%C3%BCr%20KI">Solicitar presupuesto</a></li>
-        </ul>
-      </section>
-      <section class="ohne-js-bereich">
-        <div class="eyebrow">Área 4 · Bajo consulta</div>
-        <h2 style="margin:8px 0 6px">Software y sistemas</h2>
-        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Cuando el software estándar ya no encaja: hecho exactamente para su negocio, con el código fuente y los datos en sus manos.</p>
-        <ul class="ohne-js-liste">
+          <li><b>Sus datos para la IA</b> <span class="preis">desde CHF 3’500</span><br><span>Primero orden en listas y sistemas antiguos; después, si lo desea, un modelo que habla su idioma.</span> <a href="kontakt.html?produkt=Ihre%20Daten%20f%C3%BCr%20KI">Solicitar presupuesto</a></li>
           <li><b>Software sectorial / portal de clientes</b> <span class="preis">Bajo consulta</span><br><span>Hecho a medida para su proceso exacto. Nada estándar.</span> <a href="kontakt.html?produkt=Branchen-Software%20%2F%20Kundenportal">Solicitar presupuesto</a></li>
           <li><b>Programa de digitalización</b> <span class="preis">Bajo consulta</span><br><span>Presencia, automatización, software y soporte en un solo contrato.</span> <a href="kontakt.html?produkt=Digitalisierungs-Programm">Solicitar presupuesto</a></li>
-          <li><b>Adaptar su propio modelo de IA</b> <span class="preis">Bajo consulta</span><br><span>Un modelo aprende el lenguaje y el conocimiento de su empresa.</span> <a href="kontakt.html?produkt=Eigenes%20KI-Modell%20anpassen">Solicitar presupuesto</a></li>
           <li><b>Agente de IA a medida</b> <span class="preis">Bajo consulta</span><br><span>Un empleado digital se encarga de una tarea completa: usted solo da el visto bueno.</span> <a href="kontakt.html?produkt=KI-Agent%20nach%20Mass">Solicitar presupuesto</a></li>
         </ul>
       </section>
       <section class="ohne-js-bereich">
-        <div class="eyebrow">Área 5 · Bajo consulta</div>
         <h2 style="margin:8px 0 6px">Consultoría y formación</h2>
         <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Para las preguntas que deben aclararse antes de implementar: ¿qué puede hacer su empresa con la IA y qué puede hacer su equipo con ella?</p>
         <ul class="ohne-js-liste">
@@ -158,6 +159,7 @@
           <li><b>Formación y taller</b> <span class="preis">Bajo consulta</span><br><span>Media jornada de «IA en el día a día» para su equipo, con sus propias tareas.</span> <a href="kontakt.html?produkt=Schulung%20%26%20Workshop">Solicitar presupuesto</a></li>
         </ul>
       </section>
+      <!-- NOSCRIPT-LISTE:ENDE -->
     </noscript>
     <div class="kp-baender" id="produkteBaender"></div>
   </div>
@@ -221,11 +223,11 @@
   </div>
 </footer>
 <script src="../js/main.js?v=20261030a"></script>
-<script src="../js/figur.js?v=20261113b"></script>
-<script src="../js/produkte-daten.js?v=20261126a"></script>
+<script src="../js/figur.js?v=20261214a"></script>
+<script src="../js/produkte-daten.js?v=20261214a"></script>
 <script src="../js/produkte-3d.js?v=20260916b"></script>
 <script src="../js/produkte-demos.js?v=20261126b"></script>
-<script src="../js/produkte.js?v=20261126a"></script>
+<script src="../js/produkte.js?v=20261214a"></script>
 <script type="module">
   const abschnitt = document.getElementById('kompass');
   const canvas = document.getElementById('kompassCanvas');
