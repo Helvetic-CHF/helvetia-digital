@@ -488,7 +488,6 @@ window.HD_I18N = {
 "Keine doppelten Anschreiben mehr an denselben Kunden": "No more duplicate letters to the same customer",
 "Keine vergessenen Nachfassungen mehr": "No more forgotten follow-ups",
 "Klar, was geht und was nicht": "Clear on what is allowed and what is not",
-"Klare Preise, kein Kleingedrucktes.": "Clear prices, no small print.",
 "Klare Regel auf einer Seite": "A clear rule on one page",
 "Klare Regel für Mitarbeiter statt Grauzone": "A clear rule for employees instead of a grey area",
 "Klares Formular, Anfragen kommen geordnet an": "A clear form, enquiries arrive in order",

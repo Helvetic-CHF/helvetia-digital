@@ -29,11 +29,6 @@
   "fr": "Produits",
   "es": "Productos"
  },
- "Preise": {
-  "en": "Pricing",
-  "fr": "Tarifs",
-  "es": "Precios"
- },
  "Website-Check": {
   "en": "Website check",
   "fr": "Audit de site",
@@ -163,11 +158,6 @@
   "en": "AI chatbot",
   "fr": "Chatbot IA",
   "es": "Chatbot con IA"
- },
- "Call-Automatisierung": {
-  "en": "Call automation",
-  "fr": "Automatisation des appels",
-  "es": "Automatización de llamadas"
  },
  "Ihre Website in Aktion": {
   "en": "Your website in action",
@@ -924,16 +914,6 @@
   "fr": "Une demi-journée « l’IA au quotidien » pour votre équipe, sur vos propres tâches.",
   "es": "Media jornada de «IA en el día a día» para su equipo, con sus propias tareas."
  },
- "Unsicher, wo Sie anfangen sollen?": {
-  "en": "Unsure where to start?",
-  "fr": "Vous ne savez pas par où commencer ?",
-  "es": "¿No sabe por dónde empezar?"
- },
- "Im kostenlosen Erstgespräch schauen wir gemeinsam, welches Produkt bei Ihnen am meisten bewirkt — ehrlich und ohne Verkaufsdruck.": {
-  "en": "In a free initial consultation, we look together at which product will make the biggest difference for you — honestly and without sales pressure.",
-  "fr": "Lors d’un premier entretien gratuit, nous regardons ensemble quel produit aura le plus d’effet chez vous — honnêtement et sans pression commerciale.",
-  "es": "En una primera conversación gratuita vemos juntos qué producto le aporta más, con honestidad y sin presión comercial."
- },
  "Erstgespräch buchen": {
   "en": "Book an initial consultation",
   "fr": "Réserver un premier entretien",
@@ -969,26 +949,6 @@
   "fr": ", ou écrivez-nous directement.",
   "es": ", o escríbanos directamente."
  },
- "Preise – Helvetia Digital": {
-  "en": "Pricing – Helvetia Digital",
-  "fr": "Tarifs – Helvetia Digital",
-  "es": "Precios – Helvetia Digital"
- },
- "Transparente Festpreise für Webseiten-Entwicklung, Automatisierung und individuelle Lösungen – wahlweise mit Ratenzahlung über 6 Monate. Helvetia Digital, Zürich.": {
-  "en": "Transparent fixed prices for website development, automation and custom solutions – optionally payable in instalments over 6 months. Helvetia Digital, Zurich.",
-  "fr": "Des prix fixes transparents pour le développement web, l’automatisation et les solutions sur mesure – avec paiement échelonné sur 6 mois en option. Helvetia Digital, Zurich.",
-  "es": "Precios fijos transparentes para desarrollo web, automatización y soluciones a medida, con pago a plazos en 6 meses opcional. Helvetia Digital, Zúrich."
- },
- "Transparente Preise, keine Überraschungen": {
-  "en": "Transparent prices, no surprises",
-  "fr": "Des prix transparents, sans surprises",
-  "es": "Precios transparentes, sin sorpresas"
- },
- "Festpreise statt offener Stundenabrechnung: Sie wissen von Anfang an, was Ihr Projekt kostet – wahlweise als Vollzahlung zum Bestpreis oder in sechs Monatsraten.": {
-  "en": "Fixed prices instead of open-ended hourly billing: you know from the start what your project costs – either as a full payment at the best price or in six monthly instalments.",
-  "fr": "Des prix fixes plutôt qu’une facturation horaire ouverte : vous savez dès le départ ce que coûte votre projet – en paiement unique au meilleur prix ou en six mensualités.",
-  "es": "Precios fijos en lugar de facturación por horas abierta: sabe desde el principio cuánto cuesta su proyecto, en un pago único al mejor precio o en seis cuotas mensuales."
- },
  "Vollzahlung": {
   "en": "Full payment",
   "fr": "Paiement unique",
@@ -999,120 +959,10 @@
   "fr": "Paiement échelonné",
   "es": "Pago a plazos"
  },
- "Einmalige Investition, keine versteckten Kosten. Ratenzahlung bequem über 6 Monate.": {
-  "en": "One-off investment, no hidden costs. Convenient instalments over 6 months.",
-  "fr": "Investissement unique, pas de frais cachés. Paiement échelonné confortable sur 6 mois.",
-  "es": "Inversión única, sin costes ocultos. Cómodo pago a plazos en 6 meses."
- },
- "Entlastung bei wiederkehrenden Anfragen": {
-  "en": "Relief from recurring enquiries",
-  "fr": "Allègement face aux demandes récurrentes",
-  "es": "Alivio ante consultas repetidas"
- },
- "inkl. 8,1% MwSt: CHF 262.68": {
-  "en": "incl. 8.1% VAT: CHF 262.68",
-  "fr": "TVA 8,1 % incl. : CHF 262.68",
-  "es": "IVA 8,1 % incl.: CHF 262.68"
- },
- "/Mt.": {
-  "en": "/mo.",
-  "fr": "/mois",
-  "es": "/mes"
- },
- "Gesamt CHF 272.16 · inkl. MwSt: CHF 294.20": {
-  "en": "Total CHF 272.16 · incl. VAT: CHF 294.20",
-  "fr": "Total CHF 272.16 · TVA incl. : CHF 294.20",
-  "es": "Total CHF 272.16 · IVA incl.: CHF 294.20"
- },
  "Bestpreis": {
   "en": "Best price",
   "fr": "Meilleur prix",
   "es": "Mejor precio"
- },
- "Einrichtung KI-Chatbot": {
-  "en": "AI chatbot setup",
-  "fr": "Mise en place du chatbot IA",
-  "es": "Configuración del chatbot con IA"
- },
- "CRM-Anbindung möglich": {
-  "en": "CRM integration possible",
-  "fr": "Connexion CRM possible",
-  "es": "Integración CRM posible"
- },
- "1 Monat Support inklusive": {
-  "en": "1 month of support included",
-  "fr": "1 mois de support inclus",
-  "es": "1 mes de soporte incluido"
- },
- "Beliebteste Wahl": {
-  "en": "Most popular choice",
-  "fr": "Le choix le plus populaire",
-  "es": "La opción más elegida"
- },
- "Ihr professioneller Auftritt – komplett": {
-  "en": "Your professional presence – complete",
-  "fr": "Votre présence professionnelle – complète",
-  "es": "Su presencia profesional, completa"
- },
- "inkl. 8,1% MwSt: CHF 539.42": {
-  "en": "incl. 8.1% VAT: CHF 539.42",
-  "fr": "TVA 8,1 % incl. : CHF 539.42",
-  "es": "IVA 8,1 % incl.: CHF 539.42"
- },
- "Gesamt CHF 558.88 · inkl. MwSt: CHF 604.15": {
-  "en": "Total CHF 558.88 · incl. VAT: CHF 604.15",
-  "fr": "Total CHF 558.88 · TVA incl. : CHF 604.15",
-  "es": "Total CHF 558.88 · IVA incl.: CHF 604.15"
- },
- "Kontakt- &amp; Buchungsformular": {
-  "en": "Contact &amp; booking form",
-  "fr": "Formulaire de contact &amp; de réservation",
-  "es": "Formulario de contacto y reserva"
- },
- "Mobil-optimiert &amp; SEO-Grundlagen": {
-  "en": "Mobile-optimised &amp; SEO basics",
-  "fr": "Optimisé mobile &amp; bases du SEO",
-  "es": "Optimizado para móvil y fundamentos de SEO"
- },
- "Ergänzend, wenn eine Website nicht reicht": {
-  "en": "An add-on when a website is not enough",
-  "fr": "En complément, quand un site web ne suffit pas",
-  "es": "Complemento cuando una web no basta"
- },
- "inkl. 8,1% MwSt: ab CHF 647.52": {
-  "en": "incl. 8.1% VAT: from CHF 647.52",
-  "fr": "TVA 8,1 % incl. : dès CHF 647.52",
-  "es": "IVA 8,1 % incl.: desde CHF 647.52"
- },
- "Gesamt CHF 670.88 · inkl. MwSt: CHF 725.22": {
-  "en": "Total CHF 670.88 · incl. VAT: CHF 725.22",
-  "fr": "Total CHF 670.88 · TVA incl. : CHF 725.22",
-  "es": "Total CHF 670.88 · IVA incl.: CHF 725.22"
- },
- "ab CHF 599.–": {
-  "en": "from CHF 599.–",
-  "fr": "dès CHF 599.–",
-  "es": "desde CHF 599.–"
- },
- "Gemeinsames Backend": {
-  "en": "Shared backend",
-  "fr": "Backend commun",
-  "es": "Backend compartido"
- },
- "Push-Benachrichtigungen": {
-  "en": "Push notifications",
-  "fr": "Notifications push",
-  "es": "Notificaciones push"
- },
- "App-Store-Veröffentlichung": {
-  "en": "App Store publication",
-  "fr": "Publication sur l’App Store",
-  "es": "Publicación en App Store"
- },
- "3 Monate Support inklusive": {
-  "en": "3 months of support included",
-  "fr": "3 mois de support inclus",
-  "es": "3 meses de soporte incluidos"
  },
  "Häufige Fragen": {
   "en": "Frequently asked questions",
@@ -5184,11 +5034,6 @@
   "fr": "On sait ce qui est permis et ce qui ne l'est pas",
   "es": "Claro qué se puede y qué no"
  },
- "Klare Preise, kein Kleingedrucktes.": {
-  "en": "Clear prices, no small print.",
-  "fr": "Des prix clairs, sans petits caractères.",
-  "es": "Precios claros, sin letra pequeña."
- },
  "Klare Regel auf einer Seite": {
   "en": "A clear rule on one page",
   "fr": "Une règle claire sur une page",
@@ -6518,5 +6363,35 @@
   "en": "from CHF 4’900",
   "fr": "dès CHF 4’900",
   "es": "desde CHF 4’900"
+ },
+ "6 Monatsraten": {
+  "en": "6 monthly instalments",
+  "fr": "6 mensualités",
+  "es": "6 cuotas mensuales"
+ },
+ "Bezahlung": {
+  "en": "Payment",
+  "fr": "Paiement",
+  "es": "Pago"
+ },
+ "Gilt für alle Produkte mit Festpreis. Monatliche Angebote bezahlen Sie ohnehin Monat für Monat.": {
+  "en": "Applies to all fixed-price products. Monthly services are paid month by month anyway.",
+  "fr": "Valable pour tous les produits à prix fixe. Les offres mensuelles se paient de toute façon mois par mois.",
+  "es": "Válido para todos los productos de precio fijo. Las ofertas mensuales se pagan igualmente mes a mes."
+ },
+ "Ohne Bank und ohne Bonitätsprüfung, direkt bei uns. Die erste Rate wird bei Projektstart fällig.": {
+  "en": "No bank and no credit check – directly with us. The first instalment is due when the project starts.",
+  "fr": "Sans banque ni contrôle de solvabilité, directement chez nous. La première mensualité est due au lancement du projet.",
+  "es": "Sin banco y sin estudio de solvencia, directamente con nosotros. La primera cuota se paga al iniciar el proyecto."
+ },
+ "Sie zahlen den Festpreis einmal und erhalten den Bestpreis. Keine versteckten Kosten.": {
+  "en": "You pay the fixed price once and get the best price. No hidden costs.",
+  "fr": "Vous payez le prix fixe en une fois et bénéficiez du meilleur prix. Aucun coût caché.",
+  "es": "Paga el precio fijo de una vez y obtiene el mejor precio. Sin costes ocultos."
+ },
+ "Vollzahlung oder in Raten": {
+  "en": "Pay in full or in instalments",
+  "fr": "Paiement intégral ou échelonné",
+  "es": "Pago completo o a plazos"
  }
 }

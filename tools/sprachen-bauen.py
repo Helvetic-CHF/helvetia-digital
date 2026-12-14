@@ -23,7 +23,7 @@ import subprocess
 import sys
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SEITEN = ["index.html", "leistungen.html", "produkte.html", "produkt.html", "preise.html",
+SEITEN = ["index.html", "leistungen.html", "produkte.html", "produkt.html",
           "website-check.html", "ueber-uns.html", "kontakt.html", "termin.html", "datenschutz.html"]
 SPRACHEN = ["en", "fr", "es"]
 ALLE = ["de"] + SPRACHEN

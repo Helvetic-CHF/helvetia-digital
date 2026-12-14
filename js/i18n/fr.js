@@ -488,7 +488,6 @@ window.HD_I18N = {
 "Keine doppelten Anschreiben mehr an denselben Kunden": "Plus de courriers en double au même client",
 "Keine vergessenen Nachfassungen mehr": "Plus aucune relance oubliée",
 "Klar, was geht und was nicht": "On sait ce qui est permis et ce qui ne l'est pas",
-"Klare Preise, kein Kleingedrucktes.": "Des prix clairs, sans petits caractères.",
 "Klare Regel auf einer Seite": "Une règle claire sur une page",
 "Klare Regel für Mitarbeiter statt Grauzone": "Une règle claire pour les collaborateurs au lieu d’une zone grise",
 "Klares Formular, Anfragen kommen geordnet an": "Un formulaire clair, les demandes arrivent en ordre",

@@ -37,7 +37,6 @@
       <a href="index.html">Accueil</a>
       <a href="leistungen.html">Prestations</a>
       <a href="produkte.html" aria-current="page">Produits</a>
-      <a href="preise.html">Tarifs</a>
       <a href="website-check.html">Audit de site</a>
       <a href="ueber-uns.html">À propos</a>
       <a href="termin.html">Rendez-vous</a>
@@ -165,17 +164,76 @@
   </div>
 </main>
 
-<section class="section-tight">
-  <div class="container-narrow" style="text-align:center">
-    <h2 style="font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.2;margin-bottom:14px">Vous ne savez pas par où commencer ?</h2>
-    <p style="font-size:1rem;line-height:1.65;color:var(--muted);font-weight:350;margin-bottom:26px">
-      Lors d’un premier entretien gratuit, nous regardons ensemble quel produit aura le plus d’effet chez vous — honnêtement et sans pression commerciale.
-    </p>
-    <a class="btn-primary" href="termin.html">Réserver un premier entretien
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+<!-- ————————— BEZAHLUNG (übernommen von der früheren Seite «Preise», 14.12.2026) ————————— -->
+<section class="section section-flush-top" id="zahlung">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow centered">Paiement</span>
+      <h2>Paiement intégral ou échelonné</h2>
+    </div>
+    <div class="kp-preisfelder kp-zahlung reveal">
+      <div class="kp-preisfeld" data-art="ziel">
+        <div class="kp-preisfeld-label">Paiement unique</div>
+        <div class="kp-preisfeld-zahl">Meilleur prix</div>
+        <div class="kp-preisfeld-note">Vous payez le prix fixe en une fois et bénéficiez du meilleur prix. Aucun coût caché.</div>
+      </div>
+      <div class="kp-preisfeld">
+        <div class="kp-preisfeld-label">Paiement échelonné</div>
+        <div class="kp-preisfeld-zahl">6 mensualités</div>
+        <div class="kp-preisfeld-note">Sans banque ni contrôle de solvabilité, directement chez nous. La première mensualité est due au lancement du projet.</div>
+      </div>
+    </div>
+    <p class="kp-zahlung-hinweis reveal">Valable pour tous les produits à prix fixe. Les offres mensuelles se paient de toute façon mois par mois.</p>
   </div>
 </section>
+
+<!-- ————————— FAQ ————————— -->
+<section class="section section-flush-top" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow centered">Questions fréquentes</span>
+      <h2>Bon à savoir</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Comment fonctionne le paiement échelonné ?</summary>
+        <div class="faq-body">Vous payez le prix du projet en six mensualités égales – sans banque, sans contrôle de solvabilité, directement chez nous. La première mensualité est due au lancement du projet. En payant en une fois, vous profitez du meilleur prix.</div>
+      </details>
+      <details>
+        <summary>Combien de temps dure un projet web ?</summary>
+        <div class="faq-body">Selon l’envergure, généralement deux à quatre semaines après le premier entretien – en fonction de la rapidité avec laquelle les textes et les images sont disponibles. Nous fixons ensemble le calendrier précis au début.</div>
+      </details>
+      <details>
+        <summary>De quoi ai-je besoin pour commencer ?</summary>
+        <div class="faq-body">Simplement une idée de ce que votre présence doit accomplir. Logo, textes et images sont utiles mais pas indispensables – nous vous aidons pour la structure, la rédaction et le choix des images.</div>
+      </details>
+      <details>
+        <summary>Que se passe-t-il après la mise en ligne ?</summary>
+        <div class="faq-body">Les ajustements et le support sont inclus le premier mois. Ensuite, nous continuons à suivre votre site sur demande – de modifications ponctuelles à l’entretien régulier des contenus et du profil Google.</div>
+      </details>
+      <details>
+        <summary>Y a-t-il des frais courants ?</summary>
+        <div class="faq-body">L’exploitation implique les frais habituels de domaine et d’hébergement (selon le fournisseur, généralement moins de <span data-preis="hosting">CHF 15.–</span> par mois). Nous vous conseillons en toute transparence et ne vous lions à aucun contrat propre.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ————————— CTA ————————— -->
+<section class="section section-flush-top">
+  <div class="container">
+    <div class="cta-band reveal">
+      <h2>Vous préférez d’abord en parler, sans engagement ?</h2>
+      <p>Lors d’un premier entretien gratuit, vous recevez une évaluation honnête – et une offre adaptée à votre projet.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="kontakt.html">Demander un premier entretien
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <footer>
   <div class="container">
@@ -190,7 +248,7 @@
         <ul>
           <li><a href="index.html">Accueil</a></li>
           <li><a href="leistungen.html">Prestations</a></li>
-          <li><a href="preise.html">Tarifs</a></li>
+          <li><a href="produkte.html">Produits</a></li>
           <li><a href="website-check.html">Audit de site</a></li>
           <li><a href="ueber-uns.html">À propos</a></li>
           <li><a href="termin.html">Prendre rendez-vous</a></li>
@@ -212,7 +270,7 @@
           <li><a href="mailto:helvetiaadigi@gmail.com">helvetiaadigi@gmail.com</a></li>
           <li><a href="termin.html">Prendre rendez-vous</a></li>
           <li><a href="kontakt.html">Formulaire de contact</a></li>
-          <li><a href="preise.html">Aperçu des tarifs</a></li>
+          <li><a href="produkte.html#zahlung">Aperçu des tarifs</a></li>
         </ul>
       </div>
     </div>

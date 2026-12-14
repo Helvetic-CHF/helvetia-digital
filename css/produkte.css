@@ -462,3 +462,7 @@ html[data-leistung="schwach"] .kp-kompass-buehne{ background:var(--bg-2); }
   .kp-genauer summary svg{ transition:none; }
 }
 html:not([data-geraet]) .kp-wandel-zeile{ opacity:1; transform:none; }
+
+/* ————— Bezahlung auf der Produktseite (seit 14.12.2026, vorher Seite «Preise») ————— */
+.kp-zahlung{ margin:0 auto; }
+.kp-zahlung-hinweis{ max-width:820px; margin:14px auto 0; font-size:13px; line-height:1.6; color:var(--muted); text-align:center; }

@@ -44,17 +44,14 @@
       ['.kp-band[data-nische="gefunden"]', T("Klein anfangen: Hier steigen die meisten ein.")],
       ['.kp-band[data-nische="bilder"]', T("Bilder und Videos, ganz ohne Fotoshooting.")],
       ['.kp-band[data-nische="individuell"]', T("Ab hier sparen Sie Zeit, nicht nur Klicks.")],
-      ['.kp-band[data-nische="beratung"]', T("Unsicher? Fragen kostet nichts.")]
+      ['.kp-band[data-nische="beratung"]', T("Unsicher? Fragen kostet nichts.")],
+      ["#faq", T("Noch Fragen? Hier stehen die häufigsten.")]
     ],
     "produkt.html": [
       [".kp-fokus", T("Kurz gesagt: links das Problem, rechts das Ergebnis.")],
       [".kp-wandel", T("So ändert sich Ihr Alltag.")],
       ["#demoZiel", T("Probieren Sie es aus – drücken Sie Start.")],
       [".kp-preisfelder", T("Das Erstgespräch ist kostenlos.")]
-    ],
-    "preise.html": [
-      [".page-hero", T("Klare Preise, kein Kleingedrucktes.")],
-      ["#faq", T("Noch Fragen? Hier stehen die häufigsten.")]
     ],
     "website-check.html": [
       [".page-hero", T("Kostenlos: Wir prüfen Ihre Website.")],
