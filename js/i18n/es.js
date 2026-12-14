@@ -603,6 +603,8 @@ window.HD_I18N = {
 "Produkt nicht gefunden": "Producto no encontrado",
 "Produktbilder ohne Fotoshooting. Zehn Motive, druckfertig.": "Imágenes de producto sin sesión de fotos. Diez motivos, listos para imprimir.",
 "Produkte ansehen": "Ver productos",
+"Produkte anzeigen": "Mostrar productos",
+"Produkte ausblenden": "Ocultar productos",
 "Profil eingerichtet, Einträge korrigiert, Bericht was fehlt.": "Perfil configurado, fichas corregidas, informe de lo que falta.",
 "Profil vollständig · dreimal so viele Aufrufe im Suchergebnis": "Perfil completo · el triple de visualizaciones en los resultados de búsqueda",
 "Profil übernehmen": "Asumir el perfil",

@@ -466,3 +466,24 @@ html:not([data-geraet]) .kp-wandel-zeile{ opacity:1; transform:none; }
 /* ————— Bezahlung auf der Produktseite (seit 14.12.2026, vorher Seite «Preise») ————— */
 .kp-zahlung{ margin:0 auto; }
 .kp-zahlung-hinweis{ max-width:820px; margin:14px auto 0; font-size:13px; line-height:1.6; color:var(--muted); text-align:center; }
+
+/* ————— Band zum Aufklappen (NISCHEN zugeklappt: true, seit 14.12.2026) ————— */
+.kp-band.kp-zu .kp-marker{ width:auto; flex:1; flex-direction:row; flex-wrap:wrap; align-items:center; gap:14px 28px; }
+.kp-band.kp-zu .kp-stufe-ziel{ flex:1 1 300px; max-width:620px; }
+.kp-klappbar .kp-marker-kopf{ cursor:pointer; }
+.kp-aufklapp{
+  display:inline-flex; align-items:center; gap:9px; width:fit-content; flex:none;
+  padding:10px 17px; border-radius:999px; border:1px solid var(--gold-line); background:transparent;
+  color:var(--gold); font:inherit; font-size:14px; font-weight:600; cursor:pointer;
+  transition:background .2s, transform .2s;
+}
+.kp-aufklapp svg{ width:15px; height:15px; transform:rotate(90deg); transition:transform .25s; }
+.kp-aufklapp[aria-expanded="true"] svg{ transform:rotate(-90deg); }
+@media(hover:hover){ .kp-aufklapp:hover{ background:var(--gold-soft); } }
+.kp-aufklapp:active{ transform:scale(.97); }
+.kp-aufklapp:focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
+.kp-band.kp-offen .kp-karten{ animation:kpAufklappen .35s ease both; }
+@keyframes kpAufklappen{ from{ opacity:0; transform:translateY(-6px); } to{ opacity:1; transform:none; } }
+@media (prefers-reduced-motion:reduce){ .kp-band.kp-offen .kp-karten{ animation:none; } .kp-aufklapp svg{ transition:none; } }
+@media (max-width:860px){ .kp-band.kp-zu .kp-marker{ flex-direction:column; align-items:flex-start; } .kp-band.kp-zu .kp-stufe-ziel{ flex:none; } }
+.kp-karten[hidden]{ display:none !important; }

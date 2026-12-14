@@ -123,8 +123,9 @@
       if (!liste.length) return;
       leiste.push('<a class="kp-chip" href="#bereich-' + ni.id + '" data-ton="' + ni.ton + '">' +
         '<span class="kp-chip-icon">' + icon(ni.icon) + '</span>' + esc(tx(ni.name)) + '</a>');
+      var zu = !!ni.zugeklappt;
       html +=
-        '<section class="kp-band reveal" id="bereich-' + ni.id + '" data-nische="' + ni.id + '" data-ton="' + ni.ton + '">' +
+        '<section class="kp-band reveal' + (zu ? ' kp-klappbar kp-zu' : '') + '" id="bereich-' + ni.id + '" data-nische="' + ni.id + '" data-ton="' + ni.ton + '">' +
           '<div class="kp-marker">' +
             '<div class="kp-marker-kopf">' +
               '<div class="kp-nr" data-ton="' + ni.ton + '">' + icon(ni.icon) + '</div>' +
@@ -135,8 +136,10 @@
               '</div>' +
             '</div>' +
             '<p class="kp-stufe-ziel">' + esc(tx(ni.ziel)) + '</p>' +
+            (zu ? '<button type="button" class="kp-aufklapp" aria-expanded="false" aria-controls="karten-' + ni.id + '">' +
+                    '<span>' + T("Produkte anzeigen") + '</span>' + icon("pfeil") + '</button>' : '') +
           '</div>' +
-          '<div class="kp-karten" data-spalten="' + spaltenFuer(liste.length + verweise.length) + '">' +
+          '<div class="kp-karten" id="karten-' + ni.id + '" data-spalten="' + spaltenFuer(liste.length + verweise.length) + '"' + (zu ? ' hidden' : '') + '>' +
             liste.map(function(p){ return karteHtml(p, false); }).join("") +
             verweise.map(function(p){ return karteHtml(p, true); }).join("") +
           '</div>' +
@@ -150,7 +153,42 @@
       leisteZiel.innerHTML = leiste.join("");
       leisteZiel.hidden = false;
     }
+    klappbarMachen(ziel);
     einblenden();
+  }
+
+  /* Bänder mit „zugeklappt“: Knopf oder Kopf antippen öffnet/schliesst die Karten.
+     Ein Sprung dorthin (Kategorie-Leiste, Link mit #bereich-…) öffnet das Band automatisch. */
+  function klappbarMachen(ziel){
+    function setze(band, offen){
+      var knopf = band.querySelector(".kp-aufklapp");
+      var karten = band.querySelector(".kp-karten");
+      if (!knopf || !karten) return;
+      karten.hidden = !offen;
+      band.classList.toggle("kp-zu", !offen);
+      band.classList.toggle("kp-offen", offen);
+      knopf.setAttribute("aria-expanded", offen ? "true" : "false");
+      knopf.querySelector("span").textContent = offen ? T("Produkte ausblenden") : T("Produkte anzeigen");
+    }
+    Array.prototype.forEach.call(ziel.querySelectorAll(".kp-klappbar"), function(band){
+      var knopf = band.querySelector(".kp-aufklapp");
+      knopf.addEventListener("click", function(){ setze(band, knopf.getAttribute("aria-expanded") !== "true"); });
+      var kopf = band.querySelector(".kp-marker-kopf");
+      if (kopf) kopf.addEventListener("click", function(){ setze(band, knopf.getAttribute("aria-expanded") !== "true"); });
+    });
+    function oeffneZiel(){
+      var id = decodeURIComponent((location.hash || "").slice(1));
+      var band = id && document.getElementById(id);
+      if (band && band.classList.contains("kp-klappbar")) setze(band, true);
+    }
+    window.addEventListener("hashchange", oeffneZiel);
+    document.addEventListener("click", function(e){
+      var a = e.target.closest && e.target.closest('a[href^="#bereich-"]');
+      if (!a) return;
+      var band = document.getElementById(a.getAttribute("href").slice(1));
+      if (band && band.classList.contains("kp-klappbar")) setze(band, true);
+    });
+    oeffneZiel();
   }
 
   /* ============================================================

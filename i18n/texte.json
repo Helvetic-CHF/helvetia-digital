@@ -6393,5 +6393,15 @@
   "en": "Pay in full or in instalments",
   "fr": "Paiement intégral ou échelonné",
   "es": "Pago completo o a plazos"
+ },
+ "Produkte anzeigen": {
+  "en": "Show products",
+  "fr": "Afficher les produits",
+  "es": "Mostrar productos"
+ },
+ "Produkte ausblenden": {
+  "en": "Hide products",
+  "fr": "Masquer les produits",
+  "es": "Ocultar productos"
  }
 }

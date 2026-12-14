@@ -12,12 +12,13 @@ const NISCHEN = [
     ziel: "Bilder und Videos ohne Fotoshooting und ohne Drehteam, für Website, Inserat und Social Media." },
   { id: "betreuung", name: "Rundum betreut", icon: "schild", ton: "blau",
     ziel: "Sie müssen sich um nichts kümmern: Wir halten Seite, Inhalte und Google-Profil aktuell." },
-  { id: "individuell", name: "Individuelle Lösungen", icon: "knoten", ton: "gold",
+  { id: "individuell", name: "Individuelle Lösungen", icon: "knoten", ton: "gold", zugeklappt: true,
     ziel: "Für das, was in Ihrem Betrieb Zeit frisst: Anrufe, Abläufe, Offerten, eine eigene App oder Software, gebaut für genau Ihren Fall." },
   { id: "beratung", name: "Beratung & Schulung", icon: "kappe", ton: "blau",
     ziel: "Für Fragen, die vor der Umsetzung geklärt sein müssen — was darf Ihr Betrieb mit KI, und was kann Ihr Team damit anfangen?" }
 ];
 
+/* zugeklappt: true = Band startet geschlossen, Knopf „Produkte anzeigen“ klappt die Karten auf (BSC 14.12.2026) */
 /* Alte Produkt-Kennungen (zusammengelegt am 14.12.2026) → neue Kennung; alte Links funktionieren weiter */
 const ALIAS = { "automatisierung": "ablaeufe", "buero-automatisierung": "ablaeufe",
                 "datenaufbereitung": "daten-ki", "eigenes-modell": "daten-ki" };
