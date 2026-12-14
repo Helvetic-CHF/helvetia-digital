@@ -261,7 +261,7 @@ const PRODUKTE = [
   danach: ["clipping", "Ein Video ist ein Video. In dreissig Clips zerlegt und laufend veröffentlicht wird daraus Reichweite."]
 },
 {
-  id: "clipping", nische: "gefunden", auch: ["bilder"], icon: "schere", objekt: "karte", badge: "Neu",
+  id: "clipping", nische: "gefunden", icon: "schere", objekt: "karte", badge: "Neu",
   name: "Clipping & Reichweite",
   kurz: "Aus einem Video werden 30 Clips im Monat — auf TikTok, Reels und Shorts.",
   einzeiler: "Viele kurze Clips statt ein Beitrag — so entstehen Aufrufe, die man sonst teuer kaufen müsste.",
