@@ -1,0 +1,148 @@
+/* ————————————————————————————————————————————————
+   Agenten-Bereich auf produkte.html (#agenten)
+   Bewusst HELL (warmes Papier) als eigene Ecke in der dunklen Seite.
+   Alle Klassen beginnen mit .ag, damit nichts mit style.css kollidiert.
+   Schriften: Überschriften Serif vom Gerät (keine zusätzlichen Downloads).
+   ———————————————————————————————————————————————— */
+.ag{
+  --ag-canvas:#f8f7f3; --ag-karte:#ffffff; --ag-stein:#efede7; --ag-kreide:#e6e2d8;
+  --ag-tinte:#141414; --ag-graphit:#3a3935; --ag-asche:#6f6d68; --ag-kiesel:#9c9a92;
+  --ag-gold:#b8913f; --ag-gold-tief:#8a6532; --ag-nacht:#0b1220;
+  --ag-serif:"Iowan Old Style","Charter","Source Serif 4",Georgia,"Times New Roman",serif;
+  background:var(--ag-canvas);color:var(--ag-tinte);
+  padding:96px 0 104px;position:relative;
+  font-size:15px;line-height:1.55;
+}
+.ag-wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.ag b,.ag strong{color:var(--ag-tinte)}
+.ag h2,.ag h3,.ag h4{font-family:var(--ag-serif);font-weight:400;letter-spacing:-.01em;color:var(--ag-tinte)}
+
+/* Kopf */
+.ag-kopf{text-align:center}
+.ag-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ag-gold-tief);margin-bottom:18px}
+.ag-eyebrow::before,.ag-eyebrow::after{content:"";width:26px;height:1px;background:var(--ag-gold)}
+.ag-kopf h2{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.12}
+.ag-kopf h2 em{font-style:italic;color:var(--ag-gold-tief)}
+.ag-unter{max-width:640px;margin:16px auto 0;color:var(--ag-graphit);font-size:1.05rem}
+.ag-haken{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:22px 0 0;padding:0;font-size:.9rem;color:var(--ag-graphit)}
+.ag-haken li{display:flex;align-items:center;gap:7px}
+.ag-haken svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--ag-graphit);stroke-width:1.3}
+
+/* Knöpfe */
+.ag-knopf{display:inline-flex;align-items:center;gap:8px;background:var(--ag-tinte);color:#f8f7f3;border:0;border-radius:999px;padding:11px 22px;font-weight:500;font-size:.95rem;text-decoration:none;cursor:pointer;transition:background .2s,box-shadow .2s}
+.ag-knopf.hell{background:transparent;color:var(--ag-tinte);box-shadow:inset 0 0 0 1px var(--ag-kiesel)}
+.ag-knopf.klein{padding:8px 14px;font-size:.82rem;white-space:nowrap}
+@media(hover:hover){
+  .ag-knopf:hover{background:#2c2c2a}
+  .ag-knopf.hell:hover{background:var(--ag-stein);box-shadow:inset 0 0 0 1px var(--ag-tinte)}
+  .ag-agent:hover{box-shadow:0 4px 24px rgba(20,20,20,.06)}
+}
+.ag-knopf:active{transform:scale(.98)}
+.ag-knopf:focus-visible,.ag-profil:focus-visible{outline:2px solid var(--ag-gold);outline-offset:3px}
+
+/* Zwei grosse Karten */
+.ag-duo{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;margin-top:40px}
+.ag-gross{background:var(--ag-stein);border-radius:24px;padding:34px 28px 0;text-align:center;overflow:hidden;min-height:440px;display:flex;flex-direction:column}
+.ag-gross.zwei{background:#f3efe6}
+.ag-gross h3{font-size:clamp(1.45rem,2.6vw,1.95rem);line-height:1.2;max-width:430px;margin:0 auto}
+.ag-gross p{color:var(--ag-asche);font-size:.9rem;margin:10px auto 18px;max-width:380px}
+.ag-buehne{position:relative;flex:1;margin-top:26px;min-height:250px}
+.ag-handy{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);width:210px;height:270px;background:var(--ag-nacht);border-radius:30px 30px 0 0;padding:10px 10px 0}
+.ag-schirm{background:#fbf8f1;border-radius:22px 22px 0 0;height:100%;padding:16px 14px;text-align:left;overflow:hidden}
+.ag-schirm small{display:block;font-size:10px;color:var(--ag-asche);text-transform:uppercase;letter-spacing:.08em}
+.ag-schirm h4{font-size:17px;margin:2px 0 10px;line-height:1.25}
+.ag-var{background:#fff;border:1px solid var(--ag-kreide);border-radius:12px;padding:8px 10px;margin-bottom:7px;font-size:11.5px;color:var(--ag-graphit)}
+.ag-var b{display:block;font-size:12px;color:var(--ag-tinte)}
+.ag-var span{color:#2f6b3b}
+.ag-chip{position:absolute;background:#fff;border-radius:14px;box-shadow:0 6px 22px rgba(20,20,20,.08);padding:10px 12px;font-size:12px;text-align:left;display:flex;gap:9px;align-items:center;color:var(--ag-graphit);line-height:1.35}
+.ag-chip b{color:var(--ag-tinte)}
+.ag-chip i{width:8px;height:8px;border-radius:50%;background:var(--ag-gold);flex:none}
+.ag-chip.a{left:3%;top:0}
+.ag-chip.b{right:4%;top:120px}
+.ag-chip.c{left:7%;top:150px}
+.ag-massbild{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:230px;height:auto}
+
+/* Abschnitte */
+.ag-abschnitt{padding-top:84px}
+.ag-abschnitt > h3{font-size:clamp(1.65rem,3.4vw,2.25rem);text-align:center;line-height:1.2}
+.ag-lead{text-align:center;color:var(--ag-asche);max-width:560px;margin:10px auto 0}
+
+/* Agenten-Profile */
+.ag-agents{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.ag-agent{background:var(--ag-karte);border-radius:24px;padding:28px 26px 26px;border:1px solid var(--ag-kreide);display:flex;flex-direction:column;transition:box-shadow .2s}
+.ag-agent.werkstatt{background:transparent;border-style:dashed;border-color:var(--ag-kiesel)}
+.ag-profil{display:block;width:132px;height:132px;border-radius:50%;margin:0 auto;padding:0;border:0;overflow:hidden;background:var(--ag-stein)}
+button.ag-profil{cursor:pointer}
+.ag-profil svg{width:100%;height:100%;display:block}
+.ag-status{display:block;width:max-content;margin:16px auto 0;font-size:.72rem;font-weight:600;letter-spacing:.02em;padding:4px 10px;border-radius:8px;background:var(--ag-stein);color:var(--ag-graphit)}
+.ag-status.bald{background:#fbf1dc;color:#7a5a1c}
+.ag-agent h4{font-size:1.5rem;text-align:center;margin-top:10px}
+.ag-rolle{text-align:center;color:var(--ag-asche);font-size:.88rem;margin-top:2px}
+.ag-was{margin-top:14px;color:var(--ag-graphit);font-size:.92rem}
+.ag-spez{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0}
+.ag-spez li{font-size:.75rem;background:var(--ag-stein);border-radius:8px;padding:4px 9px;color:var(--ag-graphit)}
+.ag-wege{margin-top:auto;border-top:1px solid var(--ag-kreide);padding-top:16px;display:grid;gap:12px}
+.ag-spez + .ag-wege,.ag-was + .ag-wege{margin-top:20px}
+.ag-weg{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.85rem}
+.ag-weg b{display:block;font-size:.9rem}
+.ag-weg small{color:var(--ag-asche);font-size:.78rem}
+.ag-tipp{font-size:.75rem;color:var(--ag-kiesel);text-align:center;margin-top:10px}
+
+/* Ablauf */
+.ag-schritte{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:34px 0 0}
+.ag-schritte li{background:var(--ag-karte);border-radius:16px;padding:22px;border:1px solid var(--ag-kreide)}
+.ag-nr{font-family:var(--ag-serif);font-size:28px;color:var(--ag-gold);line-height:1}
+.ag-schritte b{display:block;margin-top:8px}
+.ag-schritte p{color:var(--ag-asche);font-size:.88rem;margin-top:4px}
+
+/* Vergleich */
+.ag-vergleich{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
+.ag-spalte{background:var(--ag-karte);border-radius:24px;padding:30px;border:1px solid var(--ag-kreide)}
+.ag-spalte.dunkel{background:var(--ag-nacht);color:#efe9dc;border-color:var(--ag-nacht)}
+.ag-spalte.dunkel h4{color:#fff}
+.ag-spalte h4{font-size:1.5rem}
+.ag-preis{margin-top:6px;font-size:.88rem;color:var(--ag-asche)}
+.ag-spalte.dunkel .ag-preis{color:#b6ad9a}
+.ag-spalte ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px;font-size:.92rem}
+.ag-spalte li{display:flex;gap:10px}
+.ag-spalte li::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;border-radius:50%;background:var(--ag-stein) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23141414' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.ag-spalte.dunkel li::before{background-color:#d9ae63}
+.ag-spalte .ag-knopf{margin-top:22px}
+.ag-spalte.dunkel .ag-knopf.hell{color:#f8f7f3;box-shadow:inset 0 0 0 1px #6d6a62}
+@media(hover:hover){.ag-spalte.dunkel .ag-knopf.hell:hover{background:#1b2435}}
+
+/* Fragen */
+.ag-faq{max-width:760px;margin:30px auto 0}
+.ag-faq details{border-bottom:1px solid var(--ag-kreide);padding:18px 4px}
+.ag-faq summary{cursor:pointer;font-weight:500;color:var(--ag-graphit);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.ag-faq summary::-webkit-details-marker{display:none}
+.ag-faq summary::after{content:"+";font-size:20px;line-height:1;color:var(--ag-tinte)}
+.ag-faq details[open] summary::after{content:"–"}
+.ag-faq p{margin-top:10px;color:var(--ag-graphit);font-size:.92rem}
+
+/* Geräte-Anpassungen */
+@media(max-width:980px){.ag-agents{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+  .ag-duo{grid-template-columns:1fr}
+  .ag-schritte{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){.ag-vergleich{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .ag{padding:72px 0 80px}
+  .ag-agents{grid-template-columns:1fr}
+  .ag-chip{display:none}
+  .ag-gross{min-height:400px}
+}
+@media(max-width:480px){.ag-schritte{grid-template-columns:1fr}}
+
+/* Drei Wege (Mieten · Kaufen · Nach Mass, seit 14.12.2026): unter 980 px zwei, unter 760 px eine Spalte */
+@media(max-width:980px) and (min-width:761px){.ag-vergleich{grid-template-columns:1fr 1fr}.ag-vergleich .ag-spalte.dunkel{grid-column:1 / -1}}
+
+/* Werkstatt-Titelbild (KI-Illustration, seit 14.12.2026) + Roboter als Profilbilder der Agents */
+.ag-titelbild{margin:38px auto 0;max-width:1100px}
+.ag-titelbild img{display:block;width:100%;height:auto;border-radius:28px;border:1px solid var(--ag-kreide);box-shadow:0 12px 40px rgba(60,40,20,.10)}
+.ag-titelbild figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:8px 18px;flex-wrap:wrap;margin-top:12px;padding:0 6px;font-size:.88rem}
+.ag-titelbild figcaption span{color:var(--ag-asche);font-size:.78rem}
+.ag-profil.ag-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.ag-agent.werkstatt .ag-profil.ag-foto img{filter:saturate(.55);opacity:.85}
+@media(max-width:640px){.ag-titelbild{margin-top:26px}.ag-titelbild img{border-radius:18px}}

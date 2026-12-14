@@ -6394,6 +6394,501 @@
   "fr": "Paiement intégral ou échelonné",
   "es": "Pago completo o a plazos"
  },
+ "Das sind meine Kollegen. Jeder kann eine Sache richtig gut.": {
+  "en": "These are my colleagues. Each one is really good at one thing.",
+  "fr": "Voici mes collègues. Chacun excelle dans une seule tâche.",
+  "es": "Estos son mis colegas. Cada uno hace una cosa muy bien."
+ },
+ "Idee für einen neuen KI-Agenten": {
+  "en": "Idea for a new AI agent",
+  "fr": "Idée pour un nouvel agent IA",
+  "es": "Idea para un nuevo agente de IA"
+ },
+ "KI-Agents mieten": {
+  "en": "Rent AI agents",
+  "fr": "Louer des agents IA",
+  "es": "Alquilar agentes de IA"
+ },
+ "Reise-Agent": {
+  "en": "Travel agent",
+  "fr": "Agent voyage",
+  "es": "Agente de viajes"
+ },
+ "Fertige KI-Agents.": {
+  "en": "Ready-made AI agents.",
+  "fr": "Des agents IA prêts à l'emploi.",
+  "es": "Agentes de IA listos para usar."
+ },
+ "Ohne Konto, im privaten Fenster": {
+  "en": "No account, in a private window",
+  "fr": "Sans compte, dans une fenêtre privée",
+  "es": "Sin cuenta, en una ventana privada"
+ },
+ "Ihre Angaben werden danach gelöscht": {
+  "en": "Your details are deleted afterwards",
+  "fr": "Vos informations sont ensuite effacées",
+  "es": "Sus datos se borran después"
+ },
+ "Festpreis, vorher bekannt": {
+  "en": "Fixed price, known in advance",
+  "fr": "Prix fixe, connu à l'avance",
+  "es": "Precio fijo, conocido de antemano"
+ },
+ "Ein Agent, eine Sitzung, ein fertiges Ergebnis": {
+  "en": "One agent, one session, one finished result",
+  "fr": "Un agent, une session, un résultat prêt",
+  "es": "Un agente, una sesión, un resultado terminado"
+ },
+ "Angaben eingeben, der Agent arbeitet, Sie nehmen das Ergebnis mit.": {
+  "en": "Enter your details, the agent gets to work, you take the result with you.",
+  "fr": "Vous saisissez vos informations, l'agent travaille, vous repartez avec le résultat.",
+  "es": "Introduce sus datos, el agente trabaja y usted se lleva el resultado."
+ },
+ "Interesse melden": {
+  "en": "Register interest",
+  "fr": "Signaler mon intérêt",
+  "es": "Mostrar interés"
+ },
+ "arbeitet … 12 von 15 Min.": {
+  "en": "working … 12 of 15 min",
+  "fr": "travaille … 12 min sur 15",
+  "es": "trabajando … 12 de 15 min"
+ },
+ "✅ 14 Beleg-Links geprüft": {
+  "en": "✅ 14 source links checked",
+  "fr": "✅ 14 liens sources vérifiés",
+  "es": "✅ 14 enlaces de fuentes comprobados"
+ },
+ "🔒 Sitzung privat": {
+  "en": "🔒 Private session",
+  "fr": "🔒 Session privée",
+  "es": "🔒 Sesión privada"
+ },
+ "Ihr Ergebnis": {
+  "en": "Your result",
+  "fr": "Votre résultat",
+  "es": "Su resultado"
+ },
+ "Ferien im Mai, zu zweit": {
+  "en": "Holiday in May for two",
+  "fr": "Vacances en mai, à deux",
+  "es": "Vacaciones en mayo, para dos"
+ },
+ "Variante Günstig": {
+  "en": "Budget option",
+  "fr": "Option économique",
+  "es": "Opción económica"
+ },
+ "Flug, Hotel, Transfer ·": {
+  "en": "Flight, hotel, transfer ·",
+  "fr": "Vol, hôtel, transfert ·",
+  "es": "Vuelo, hotel, traslado ·"
+ },
+ "✅ belegt": {
+  "en": "✅ sourced",
+  "fr": "✅ sourcé",
+  "es": "✅ con fuente"
+ },
+ "Bestes Preis-Leistung": {
+  "en": "Best value",
+  "fr": "Meilleur rapport qualité-prix",
+  "es": "Mejor relación calidad-precio"
+ },
+ "inklusive Kleinigkeiten ·": {
+  "en": "including the extras ·",
+  "fr": "petits frais compris ·",
+  "es": "incluidos los extras ·"
+ },
+ "Komfort": {
+  "en": "Comfort",
+  "fr": "Confort",
+  "es": "Confort"
+ },
+ "Direktflug, Meerblick ·": {
+  "en": "Direct flight, sea view ·",
+  "fr": "Vol direct, vue mer ·",
+  "es": "Vuelo directo, vista al mar ·"
+ },
+ "Ihr eigener Agent, für immer": {
+  "en": "Your own agent, for good",
+  "fr": "Votre propre agent, pour toujours",
+  "es": "Su propio agente, para siempre"
+ },
+ "Für Aufgaben, die jeden Tag anfallen: unser KI-Agent nach Mass, gebaut für Ihren Betrieb.": {
+  "en": "For tasks that come up every day: our custom AI agent, built for your business.",
+  "fr": "Pour les tâches de tous les jours : notre agent IA sur mesure, construit pour votre entreprise.",
+  "es": "Para tareas diarias: nuestro agente de IA a medida, creado para su negocio."
+ },
+ "Mehr erfahren": {
+  "en": "Learn more",
+  "fr": "En savoir plus",
+  "es": "Más información"
+ },
+ "Welchen Agenten brauchen Sie?": {
+  "en": "Which agent do you need?",
+  "fr": "De quel agent avez-vous besoin ?",
+  "es": "¿Qué agente necesita?"
+ },
+ "Bald verfügbar": {
+  "en": "Coming soon",
+  "fr": "Bientôt disponible",
+  "es": "Próximamente"
+ },
+ "Ihr Ferienplaner": {
+  "en": "Your holiday planner",
+  "fr": "Votre planificateur de vacances",
+  "es": "Su planificador de vacaciones"
+ },
+ "Plant aus wenigen Angaben in rund 15 Minuten ein komplettes Ferienangebot: drei Varianten mit Gesamtkosten inklusive Kleinigkeiten. Jede Angabe mit Beleg-Link.": {
+  "en": "Turns a few details into a complete holiday plan in about 15 minutes: three options with total costs including the extras. Every fact comes with a source link.",
+  "fr": "À partir de quelques informations, il prépare en 15 minutes environ une offre de vacances complète : trois options avec le coût total, petits frais compris. Chaque information avec un lien source.",
+  "es": "Con pocos datos prepara en unos 15 minutos una propuesta de vacaciones completa: tres opciones con el coste total, incluidos los extras. Cada dato con su enlace de fuente."
+ },
+ "Badeferien": {
+  "en": "Beach holidays",
+  "fr": "Vacances balnéaires",
+  "es": "Vacaciones de playa"
+ },
+ "Skiferien": {
+  "en": "Ski holidays",
+  "fr": "Vacances au ski",
+  "es": "Vacaciones de esquí"
+ },
+ "Städtereisen": {
+  "en": "City breaks",
+  "fr": "Escapades en ville",
+  "es": "Escapadas urbanas"
+ },
+ "Romantik": {
+  "en": "Romance",
+  "fr": "Romantique",
+  "es": "Romántico"
+ },
+ "Familie": {
+  "en": "Family",
+  "fr": "Famille",
+  "es": "Familia"
+ },
+ "Mieten": {
+  "en": "Rent",
+  "fr": "Louer",
+  "es": "Alquilar"
+ },
+ "Eine Sitzung, Festpreis folgt": {
+  "en": "One session, fixed price to follow",
+  "fr": "Une session, prix fixe à venir",
+  "es": "Una sesión, precio fijo próximamente"
+ },
+ "In der Werkstatt": {
+  "en": "In the workshop",
+  "fr": "À l'atelier",
+  "es": "En el taller"
+ },
+ "Nächster Agent": {
+  "en": "Next agent",
+  "fr": "Prochain agent",
+  "es": "Próximo agente"
+ },
+ "wird gerade gebaut": {
+  "en": "being built right now",
+  "fr": "en cours de construction",
+  "es": "en construcción"
+ },
+ "Hier erscheint der nächste fertige Agent, sobald er alle Tests bestanden hat.": {
+  "en": "The next finished agent will appear here as soon as it has passed every test.",
+  "fr": "Le prochain agent apparaîtra ici dès qu'il aura réussi tous les tests.",
+  "es": "El próximo agente aparecerá aquí en cuanto supere todas las pruebas."
+ },
+ "Sie haben eine Idee?": {
+  "en": "Got an idea?",
+  "fr": "Vous avez une idée ?",
+  "es": "¿Tiene una idea?"
+ },
+ "Sagen Sie uns, welchen Agenten Sie bräuchten.": {
+  "en": "Tell us which agent you would need.",
+  "fr": "Dites-nous de quel agent vous auriez besoin.",
+  "es": "Díganos qué agente necesitaría."
+ },
+ "Vorschlagen": {
+  "en": "Suggest",
+  "fr": "Proposer",
+  "es": "Proponer"
+ },
+ "Noch ein Agent": {
+  "en": "Another agent",
+  "fr": "Un autre agent",
+  "es": "Otro agente"
+ },
+ "folgt": {
+  "en": "coming later",
+  "fr": "à venir",
+  "es": "próximamente"
+ },
+ "Jeder neue Agent aus unserer Werkstatt kommt hierher, mit eigenem Profilbild und klarer Aufgabe.": {
+  "en": "Every new agent from our workshop comes here, with its own profile picture and a clear task.",
+  "fr": "Chaque nouvel agent de notre atelier arrive ici, avec sa propre photo de profil et une mission claire.",
+  "es": "Cada nuevo agente de nuestro taller llega aquí, con su propia foto de perfil y una tarea clara."
+ },
+ "Auf dem Laufenden bleiben": {
+  "en": "Stay in the loop",
+  "fr": "Rester informé",
+  "es": "Manténgase al día"
+ },
+ "Melden Sie Ihr Interesse, wir melden uns.": {
+  "en": "Register your interest and we will get in touch.",
+  "fr": "Signalez votre intérêt, nous vous recontacterons.",
+  "es": "Muestre su interés y le contactaremos."
+ },
+ "So funktioniert Mieten": {
+  "en": "How renting works",
+  "fr": "Comment fonctionne la location",
+  "es": "Así funciona el alquiler"
+ },
+ "Kein Konto, kein Abo, keine Überraschung auf der Rechnung.": {
+  "en": "No account, no subscription, no surprises on the bill.",
+  "fr": "Pas de compte, pas d'abonnement, pas de surprise sur la facture.",
+  "es": "Sin cuenta, sin suscripción, sin sorpresas en la factura."
+ },
+ "Agent wählen": {
+  "en": "Choose an agent",
+  "fr": "Choisir un agent",
+  "es": "Elegir un agente"
+ },
+ "Sie sehen vorher, was er kann und was ein Lauf kostet.": {
+  "en": "You see beforehand what it can do and what a run costs.",
+  "fr": "Vous voyez à l'avance ce qu'il sait faire et ce que coûte une utilisation.",
+  "es": "Ve de antemano lo que sabe hacer y lo que cuesta un uso."
+ },
+ "Im Voraus bezahlen": {
+  "en": "Pay in advance",
+  "fr": "Payer à l'avance",
+  "es": "Pagar por adelantado"
+ },
+ "Fester Preis pro Lauf, mit fester Obergrenze. Mehr kostet es nie.": {
+  "en": "A fixed price per run with a firm cap. It never costs more.",
+  "fr": "Un prix fixe par utilisation, avec un plafond ferme. Jamais plus cher.",
+  "es": "Un precio fijo por uso, con un tope firme. Nunca cuesta más."
+ },
+ "Angaben eingeben": {
+  "en": "Enter your details",
+  "fr": "Saisir vos informations",
+  "es": "Introducir sus datos"
+ },
+ "Im privaten Fenster, ohne Konto. Der Agent fragt kurz nach, was Ihnen wichtig ist.": {
+  "en": "In a private window, without an account. The agent briefly asks what matters to you.",
+  "fr": "Dans une fenêtre privée, sans compte. L'agent vous demande brièvement ce qui compte pour vous.",
+  "es": "En una ventana privada, sin cuenta. El agente le pregunta brevemente qué es importante para usted."
+ },
+ "Ergebnis mitnehmen": {
+  "en": "Take the result with you",
+  "fr": "Repartir avec le résultat",
+  "es": "Llevarse el resultado"
+ },
+ "Als Dokument zum Mitnehmen. Danach werden Ihre Angaben gelöscht.": {
+  "en": "As a document to keep. Your details are then deleted.",
+  "fr": "Sous forme de document à garder. Vos informations sont ensuite effacées.",
+  "es": "Como documento para llevar. Después se borran sus datos."
+ },
+ "Pro Sitzung, Festpreis folgt": {
+  "en": "Per session, fixed price to follow",
+  "fr": "Par session, prix fixe à venir",
+  "es": "Por sesión, precio fijo próximamente"
+ },
+ "Für einzelne Aufgaben, wann immer Sie wollen": {
+  "en": "For one-off tasks, whenever you like",
+  "fr": "Pour des tâches ponctuelles, quand vous voulez",
+  "es": "Para tareas puntuales, cuando quiera"
+ },
+ "Ohne Konto, Angaben werden nach der Sitzung gelöscht": {
+  "en": "No account, details deleted after the session",
+  "fr": "Sans compte, informations effacées après la session",
+  "es": "Sin cuenta, los datos se borran tras la sesión"
+ },
+ "Fertige Agents, sofort startklar": {
+  "en": "Ready-made agents, good to go",
+  "fr": "Des agents prêts, utilisables tout de suite",
+  "es": "Agentes listos, para usar al instante"
+ },
+ "Sie zahlen nur, wenn Sie ihn nutzen": {
+  "en": "You only pay when you use it",
+  "fr": "Vous ne payez que si vous l'utilisez",
+  "es": "Solo paga cuando lo usa"
+ },
+ "Preis auf Anfrage": {
+  "en": "Price on request",
+  "fr": "Prix sur demande",
+  "es": "Precio bajo consulta"
+ },
+ "Für Aufgaben, die jeden Tag anfallen": {
+  "en": "For tasks that come up every day",
+  "fr": "Pour les tâches de tous les jours",
+  "es": "Para tareas que surgen a diario"
+ },
+ "Angepasst an Ihren Betrieb und Ihre Programme": {
+  "en": "Tailored to your business and your software",
+  "fr": "Adapté à votre entreprise et à vos logiciels",
+  "es": "Adaptado a su negocio y a sus programas"
+ },
+ "Gebaut als KI-Agent nach Mass": {
+  "en": "Built as a custom AI agent",
+  "fr": "Construit comme agent IA sur mesure",
+  "es": "Creado como agente de IA a medida"
+ },
+ "Was passiert mit meinen Angaben?": {
+  "en": "What happens to my details?",
+  "fr": "Que deviennent mes informations ?",
+  "es": "¿Qué pasa con mis datos?"
+ },
+ "Sie werden nur für Ihre Sitzung verwendet und danach gelöscht. Sie brauchen kein Konto.": {
+  "en": "They are used only for your session and deleted afterwards. You don't need an account.",
+  "fr": "Elles servent uniquement à votre session, puis sont effacées. Aucun compte n'est nécessaire.",
+  "es": "Solo se usan para su sesión y después se borran. No necesita cuenta."
+ },
+ "Warum kostet das etwas, wenn es Gratis-KI gibt?": {
+  "en": "Why pay when free AI exists?",
+  "fr": "Pourquoi payer alors que l'IA gratuite existe ?",
+  "es": "¿Por qué pagar si existe IA gratuita?"
+ },
+ "Ein Agent sucht gezielt, prüft jede Angabe und belegt sie mit einem Link. Sie bekommen ein fertiges Ergebnis statt einer ungefähren Antwort.": {
+  "en": "An agent searches in a targeted way, checks every fact and backs it up with a link. You get a finished result instead of a rough answer.",
+  "fr": "Un agent cherche de façon ciblée, vérifie chaque information et la justifie par un lien. Vous obtenez un résultat prêt plutôt qu'une réponse approximative.",
+  "es": "Un agente busca de forma específica, comprueba cada dato y lo respalda con un enlace. Obtiene un resultado terminado en vez de una respuesta aproximada."
+ },
+ "Bucht der Reise-Agent auch für mich?": {
+  "en": "Does the travel agent book for me as well?",
+  "fr": "L'agent voyage réserve-t-il aussi pour moi ?",
+  "es": "¿El agente de viajes también reserva por mí?"
+ },
+ "Nein. Er stellt Ihnen das Angebot mit allen Links zusammen, buchen tun Sie selbst.": {
+  "en": "No. It puts the offer together with all the links; you do the booking yourself.",
+  "fr": "Non. Il prépare l'offre avec tous les liens ; c'est vous qui réservez.",
+  "es": "No. Prepara la propuesta con todos los enlaces; la reserva la hace usted."
+ },
+ "Wann geht es los?": {
+  "en": "When does it start?",
+  "fr": "Quand est-ce que ça commence ?",
+  "es": "¿Cuándo empieza?"
+ },
+ "Die ersten Agents sind in der Testphase. Melden Sie Ihr Interesse, dann geben wir Ihnen Bescheid.": {
+  "en": "The first agents are in testing. Register your interest and we will let you know.",
+  "fr": "Les premiers agents sont en phase de test. Signalez votre intérêt et nous vous préviendrons.",
+  "es": "Los primeros agentes están en fase de prueba. Muestre su interés y le avisaremos."
+ },
+ "Agenten-Werkstatt": {
+  "en": "Agent workshop",
+  "fr": "Atelier d’agents",
+  "es": "Taller de agentes"
+ },
+ "Agenten-Werkstatt: KI-Agents mieten, kaufen oder nach Mass": {
+  "en": "Agent workshop: rent, buy or customise AI agents",
+  "fr": "Atelier d’agents : louer, acheter ou faire sur mesure des agents IA",
+  "es": "Taller de agentes: alquilar, comprar o encargar agentes de IA a medida"
+ },
+ "Angepasst an Ihren Betrieb, Preis auf Anfrage": {
+  "en": "Tailored to your business, price on request",
+  "fr": "Adapté à votre entreprise, prix sur demande",
+  "es": "Adaptado a su empresa, precio bajo consulta"
+ },
+ "Einmal kaufen statt jedes Mal mieten": {
+  "en": "Buy once instead of renting every time",
+  "fr": "Acheter une fois au lieu de louer à chaque fois",
+  "es": "Comprar una vez en lugar de alquilar cada vez"
+ },
+ "Einmal kaufen, Preis folgt": {
+  "en": "Buy once, price to follow",
+  "fr": "Acheter une fois, prix à venir",
+  "es": "Comprar una vez, precio próximamente"
+ },
+ "Einmalpreis, folgt": {
+  "en": "One-off price, to follow",
+  "fr": "Prix unique, à venir",
+  "es": "Precio único, próximamente"
+ },
+ "Fertige KI-Agents mieten oder kaufen, oder Ihren eigenen nach Mass bauen lassen.": {
+  "en": "Rent or buy ready-made AI agents, or have your own built to measure.",
+  "fr": "Louer ou acheter des agents IA prêts à l’emploi, ou faire construire le vôtre sur mesure.",
+  "es": "Alquilar o comprar agentes de IA listos, o encargar el suyo a medida."
+ },
+ "Fertiger Agent aus unserer Werkstatt, unverändert": {
+  "en": "A ready-made agent from our workshop, unchanged",
+  "fr": "Un agent prêt à l’emploi de notre atelier, tel quel",
+  "es": "Un agente listo de nuestro taller, sin cambios"
+ },
+ "Für Aufgaben, die regelmässig anfallen": {
+  "en": "For tasks that come up regularly",
+  "fr": "Pour les tâches qui reviennent régulièrement",
+  "es": "Para tareas que se repiten con regularidad"
+ },
+ "Jeder Agent kann eine Sache richtig gut. Mieten Sie ihn für einen Lauf, kaufen Sie ihn fertig oder lassen Sie ihn nach Mass bauen.": {
+  "en": "Each agent does one thing really well. Rent it for one run, buy it ready-made or have it built to measure.",
+  "fr": "Chaque agent fait une chose vraiment bien. Louez-le pour une session, achetez-le tout prêt ou faites-le construire sur mesure.",
+  "es": "Cada agente hace una cosa muy bien. Alquílelo para una sesión, cómprelo listo o encárguelo a medida."
+ },
+ "KI-Agent kaufen": {
+  "en": "Buy an AI agent",
+  "fr": "Acheter un agent IA",
+  "es": "Comprar un agente de IA"
+ },
+ "Kaufen": {
+  "en": "Buy",
+  "fr": "Acheter",
+  "es": "Comprar"
+ },
+ "Mieten, kaufen oder nach Mass.": {
+  "en": "Rent, buy or made to measure.",
+  "fr": "Louer, acheter ou sur mesure.",
+  "es": "Alquilar, comprar o a medida."
+ },
+ "Mieten, kaufen oder nach Mass?": {
+  "en": "Rent, buy or made to measure?",
+  "fr": "Louer, acheter ou sur mesure ?",
+  "es": "¿Alquilar, comprar o a medida?"
+ },
+ "Nach Mass": {
+  "en": "Made to measure",
+  "fr": "Sur mesure",
+  "es": "A medida"
+ },
+ "Reise-Agent kaufen": {
+  "en": "Buy the travel agent",
+  "fr": "Acheter l’agent voyage",
+  "es": "Comprar el agente de viajes"
+ },
+ "Sie brauchen einen Agenten nur für eine Aufgabe? Dann mieten Sie ihn für eine Sitzung. Nutzen Sie ihn oft, kaufen Sie ihn einmal. Soll er genau zu Ihrem Betrieb passen, bauen wir Ihnen Ihren eigenen.": {
+  "en": "Need an agent for just one task? Then rent it for one session. Use it often? Buy it once. Should it fit your business exactly? We build your own.",
+  "fr": "Besoin d’un agent pour une seule tâche ? Louez-le pour une session. Vous l’utilisez souvent ? Achetez-le une fois. Il doit correspondre exactement à votre entreprise ? Nous construisons le vôtre.",
+  "es": "¿Necesita un agente solo para una tarea? Alquílelo para una sesión. ¿Lo usa a menudo? Cómprelo una vez. ¿Debe encajar exactamente con su empresa? Le construimos el suyo."
+ },
+ "Ein Auftrag. Die passende Rolle. Ein konkretes Ergebnis.": {
+  "en": "One task. The right role. A concrete result.",
+  "fr": "Une mission. Le bon rôle. Un résultat concret.",
+  "es": "Un encargo. El papel adecuado. Un resultado concreto."
+ },
+ "Illustration: Drei kleine Roboter arbeiten gemeinsam an einem Auftrag. Einer wirbt mit dem Megafon, einer gestaltet, einer programmiert am Laptop.": {
+  "en": "Illustration: three small robots work together on one task. One promotes with a megaphone, one designs, one codes on a laptop.",
+  "fr": "Illustration : trois petits robots travaillent ensemble sur une mission. L’un fait de la promotion au mégaphone, l’un conçoit, l’un programme sur un ordinateur portable.",
+  "es": "Ilustración: tres pequeños robots trabajan juntos en un encargo. Uno promociona con un megáfono, otro diseña y otro programa en un portátil."
+ },
+ "KI-Illustration: Jeder Agent übernimmt eine Rolle.": {
+  "en": "AI illustration: each agent takes on one role.",
+  "fr": "Illustration IA : chaque agent assume un rôle.",
+  "es": "Ilustración con IA: cada agente asume un papel."
+ },
+ "Noch ein Agent: kleiner Roboter mit Megafon": {
+  "en": "Another agent: small robot with a megaphone",
+  "fr": "Un autre agent : petit robot avec un mégaphone",
+  "es": "Otro agente: pequeño robot con megáfono"
+ },
+ "Nächster Agent: kleiner Roboter mit Kopfhörern am Laptop": {
+  "en": "Next agent: small robot with headphones at a laptop",
+  "fr": "Prochain agent : petit robot avec casque devant un ordinateur portable",
+  "es": "Próximo agente: pequeño robot con auriculares frente a un portátil"
+ },
+ "Reise-Agent: kleiner Roboter mit Farbfächer und einem Bild von Bergen und Sonne": {
+  "en": "Travel agent: small robot with a colour fan and a picture of mountains and sun",
+  "fr": "Agent voyage : petit robot avec un nuancier et une image de montagnes et de soleil",
+  "es": "Agente de viajes: pequeño robot con una carta de colores y una imagen de montañas y sol"
+ },
  "Produkte anzeigen": {
   "en": "Show products",
   "fr": "Afficher les produits",

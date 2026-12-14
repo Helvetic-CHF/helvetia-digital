@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="../js/geraet.js?v=20260916b"></script>
 <!--I18N-->
-<script src="../js/i18n/es.js?v=20261214c"></script>
-<script src="../js/sprache.js?v=20261214c"></script>
-<script src="../js/waehrung.js?v=20261214c"></script>
+<script src="../js/i18n/es.js?v=20261214z"></script>
+<script src="../js/sprache.js?v=20261214z"></script>
+<script src="../js/waehrung.js?v=20261214z"></script>
 <!--/I18N-->
 <title>Productos – Helvetia Digital</title>
 <meta name="description" content="21 productos en seis áreas: que le encuentren, web y chat, imágenes y vídeos, mantenimiento, soluciones a medida, consultoría. Empezar en pequeño, crecer con sentido.">
@@ -23,7 +23,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Inter+Tight:wght@500..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=20261113e">
-<link rel="stylesheet" href="../css/produkte.css?v=20261214d">
+<link rel="stylesheet" href="../css/produkte.css?v=20261214z">
+<link rel="stylesheet" href="../css/agenten.css?v=20261214z">
 </head>
 <body class="kp-seite">
 
@@ -147,6 +148,12 @@
           <li><b>Sus datos para la IA</b> <span class="preis">desde CHF 3’500</span><br><span>Primero orden en listas y sistemas antiguos; después, si lo desea, un modelo que habla su idioma.</span> <a href="kontakt.html?produkt=Ihre%20Daten%20f%C3%BCr%20KI">Solicitar presupuesto</a></li>
           <li><b>Software sectorial / portal de clientes</b> <span class="preis">Bajo consulta</span><br><span>Hecho a medida para su proceso exacto. Nada estándar.</span> <a href="kontakt.html?produkt=Branchen-Software%20%2F%20Kundenportal">Solicitar presupuesto</a></li>
           <li><b>Programa de digitalización</b> <span class="preis">Bajo consulta</span><br><span>Presencia, automatización, software y soporte en un solo contrato.</span> <a href="kontakt.html?produkt=Digitalisierungs-Programm">Solicitar presupuesto</a></li>
+        </ul>
+      </section>
+      <section class="ohne-js-bereich">
+        <h2 style="margin:8px 0 6px">Taller de agentes</h2>
+        <p style="color:var(--muted);max-width:640px;margin-bottom:18px">Alquilar o comprar agentes de IA listos, o encargar el suyo a medida.</p>
+        <ul class="ohne-js-liste">
           <li><b>Agente de IA a medida</b> <span class="preis">Bajo consulta</span><br><span>Un empleado digital se encarga de una tarea completa: usted solo da el visto bueno.</span> <a href="kontakt.html?produkt=KI-Agent%20nach%20Mass">Solicitar presupuesto</a></li>
         </ul>
       </section>
@@ -163,6 +170,191 @@
     <div class="kp-baender" id="produkteBaender"></div>
   </div>
 </main>
+
+<!-- ————————— KI-AGENTS MIETEN (heller Bereich, css/agenten.css + js/agenten.js) ————————— -->
+<section class="ag" id="agenten" aria-label="Taller de agentes: alquilar, comprar o encargar agentes de IA a medida">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Kompi-Grundform, Variante «Taschenuhr» (wie js/figur.js) -->
+      <g id="ag-kompi">
+        <line x1="366" y1="102" x2="380" y2="79" stroke="#9c733d" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="382" cy="75" r="5" fill="#d8232a"/>
+        <line x1="298" y1="200" x2="284" y2="224" stroke="#9c733d" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="283" cy="227" r="6" fill="#d9ae63"/>
+        <line x1="382" y1="200" x2="396" y2="224" stroke="#9c733d" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="397" cy="227" r="6" fill="#d9ae63"/>
+        <circle cx="306" cy="250" r="18" fill="#2b3547"/><circle cx="306" cy="250" r="6" fill="#d9ae63"/>
+        <circle cx="374" cy="250" r="18" fill="#2b3547"/><circle cx="374" cy="250" r="6" fill="#d9ae63"/>
+        <rect x="331" y="134" width="18" height="18" rx="3" fill="#9c733d"/>
+        <circle cx="340" cy="196" r="46" fill="#d9ae63"/>
+        <circle cx="340" cy="196" r="38" fill="#9c733d"/>
+        <circle cx="340" cy="196" r="33" fill="#f0e6cc"/>
+        <polygon points="340,169 346,196 334,196" fill="#d8232a"/>
+        <polygon points="340,223 346,196 334,196" fill="#1a2233"/>
+        <circle cx="340" cy="196" r="4" fill="#d9ae63"/>
+        <path d="M296,136 a44,44 0 0 1 88,0 z" fill="#d9ae63"/>
+        <rect x="306" y="106" width="68" height="24" rx="12" fill="#0b1220"/>
+        <rect x="322" y="111" width="8" height="14" rx="4" fill="#bfe0ff"/>
+        <rect x="350" y="111" width="8" height="14" rx="4" fill="#bfe0ff"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="ag-wrap">
+    <div class="ag-kopf">
+      <div class="ag-eyebrow">Taller de agentes</div>
+      <h2>Agentes de IA listos para usar.<br><em>Alquilar, comprar o a medida.</em></h2>
+      <p class="ag-unter">¿Necesita un agente solo para una tarea? Alquílelo para una sesión. ¿Lo usa a menudo? Cómprelo una vez. ¿Debe encajar exactamente con su empresa? Le construimos el suyo.</p>
+      <ul class="ag-haken">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7"/><path d="M5 8.3l2 2 4-4"/></svg>Sin cuenta, en una ventana privada</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7"/><path d="M5 8.3l2 2 4-4"/></svg>Sus datos se borran después</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7"/><path d="M5 8.3l2 2 4-4"/></svg>Precio fijo, conocido de antemano</li>
+      </ul>
+    </div>
+
+    <figure class="ag-titelbild">
+      <img src="../assets/bilder/werkstatt-1600.webp" srcset="../assets/bilder/werkstatt-960.webp 960w, assets/bilder/werkstatt-1600.webp 1600w" sizes="(max-width: 1180px) 100vw, 1100px" width="1600" height="1072" loading="lazy" decoding="async" alt="Ilustración: tres pequeños robots trabajan juntos en un encargo. Uno promociona con un megáfono, otro diseña y otro programa en un portátil.">
+      <figcaption><b>Un encargo. El papel adecuado. Un resultado concreto.</b><span>Ilustración con IA: cada agente asume un papel.</span></figcaption>
+    </figure>
+
+    <div class="ag-duo">
+      <div class="ag-gross">
+        <h3>Un agente, una sesión, un resultado terminado</h3>
+        <p>Introduce sus datos, el agente trabaja y usted se lleva el resultado.</p>
+        <div><a class="ag-knopf" href="kontakt.html" data-interesse="individuell:allgemein">Mostrar interés</a></div>
+        <div class="ag-buehne" aria-hidden="true">
+          <div class="ag-chip a"><i></i><span><b>Agente de viajes</b><br>trabajando … 12 de 15 min</span></div>
+          <div class="ag-chip b">✅ 14 enlaces de fuentes comprobados</div>
+          <div class="ag-chip c">🔒 Sesión privada</div>
+          <div class="ag-handy"><div class="ag-schirm">
+            <small>Su resultado</small>
+            <h4>Vacaciones en mayo, para dos</h4>
+            <div class="ag-var"><b>Opción económica</b>Vuelo, hotel, traslado · <span>✅ con fuente</span></div>
+            <div class="ag-var"><b>Mejor relación calidad-precio</b>incluidos los extras · <span>✅ con fuente</span></div>
+            <div class="ag-var"><b>Confort</b>Vuelo directo, vista al mar · <span>✅ con fuente</span></div>
+          </div></div>
+        </div>
+      </div>
+      <div class="ag-gross zwei">
+        <h3>Su propio agente, para siempre</h3>
+        <p>Para tareas diarias: nuestro agente de IA a medida, creado para su negocio.</p>
+        <div><a class="ag-knopf hell" href="produkt.html?p=ki-agent">Más información</a></div>
+        <div class="ag-buehne" aria-hidden="true">
+          <svg class="ag-massbild" viewBox="0 0 230 230" focusable="false">
+            <circle cx="115" cy="130" r="92" fill="#e9dfc8"/>
+            <g transform="translate(-225 -18)"><use href="#ag-kompi"/></g>
+            <rect x="30" y="70" width="58" height="40" rx="8" fill="#fff"/>
+            <rect x="38" y="80" width="40" height="5" rx="2.5" fill="#d9ae63"/><rect x="38" y="90" width="28" height="5" rx="2.5" fill="#e6e2d8"/>
+            <rect x="150" y="160" width="60" height="36" rx="8" fill="#fff"/>
+            <rect x="160" y="171" width="40" height="5" rx="2.5" fill="#0b1220"/><rect x="160" y="181" width="26" height="5" rx="2.5" fill="#e6e2d8"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="ag-abschnitt">
+      <h3>¿Qué agente necesita?</h3>
+      <p class="ag-lead">Cada agente hace una cosa muy bien. Alquílelo para una sesión, cómprelo listo o encárguelo a medida.</p>
+
+      <div class="ag-agents">
+        <article class="ag-agent">
+          <div class="ag-profil ag-foto"><img src="../assets/bilder/agent-gestalter.webp" width="400" height="400" loading="lazy" decoding="async" alt="Agente de viajes: pequeño robot con una carta de colores y una imagen de montañas y sol"></div>
+          <span class="ag-status bald">Próximamente</span>
+          <h4>Agente de viajes</h4>
+          <div class="ag-rolle">Su planificador de vacaciones</div>
+          <p class="ag-was">Con pocos datos prepara en unos 15 minutos una propuesta de vacaciones completa: tres opciones con el coste total, incluidos los extras. Cada dato con su enlace de fuente.</p>
+          <ul class="ag-spez"><li>Vacaciones de playa</li><li>Vacaciones de esquí</li><li>Escapadas urbanas</li><li>Romántico</li><li>Familia</li></ul>
+          <div class="ag-wege">
+            <div class="ag-weg"><div><b>Alquilar</b><small>Una sesión, precio fijo próximamente</small></div><a class="ag-knopf klein" href="kontakt.html" data-interesse="individuell:reise">Mostrar interés</a></div>
+            <div class="ag-weg"><div><b>Comprar</b><small>Comprar una vez, precio próximamente</small></div><a class="ag-knopf hell klein" href="kontakt.html" data-interesse="individuell:reise-kauf">Mostrar interés</a></div>
+            <div class="ag-weg"><div><b>A medida</b><small>Adaptado a su empresa, precio bajo consulta</small></div><a class="ag-knopf hell klein" href="produkt.html?p=ki-agent">Más información</a></div>
+          </div>
+        </article>
+
+        <article class="ag-agent werkstatt">
+          <div class="ag-profil ag-foto"><img src="../assets/bilder/agent-entwickler.webp" width="400" height="400" loading="lazy" decoding="async" alt="Próximo agente: pequeño robot con auriculares frente a un portátil"></div>
+          <span class="ag-status">En el taller</span>
+          <h4>Próximo agente</h4>
+          <div class="ag-rolle">en construcción</div>
+          <p class="ag-was">El próximo agente aparecerá aquí en cuanto supere todas las pruebas.</p>
+          <div class="ag-wege">
+            <div class="ag-weg"><div><b>¿Tiene una idea?</b><small>Díganos qué agente necesitaría.</small></div><a class="ag-knopf hell klein" href="kontakt.html" data-interesse="beratung:idee">Proponer</a></div>
+          </div>
+        </article>
+
+        <article class="ag-agent werkstatt">
+          <div class="ag-profil ag-foto"><img src="../assets/bilder/agent-sprecher.webp" width="400" height="400" loading="lazy" decoding="async" alt="Otro agente: pequeño robot con megáfono"></div>
+          <span class="ag-status">En el taller</span>
+          <h4>Otro agente</h4>
+          <div class="ag-rolle">próximamente</div>
+          <p class="ag-was">Cada nuevo agente de nuestro taller llega aquí, con su propia foto de perfil y una tarea clara.</p>
+          <div class="ag-wege">
+            <div class="ag-weg"><div><b>Manténgase al día</b><small>Muestre su interés y le contactaremos.</small></div><a class="ag-knopf hell klein" href="kontakt.html" data-interesse="individuell:allgemein">Mostrar interés</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="ag-abschnitt">
+      <h3>Así funciona el alquiler</h3>
+      <p class="ag-lead">Sin cuenta, sin suscripción, sin sorpresas en la factura.</p>
+      <ol class="ag-schritte">
+        <li><div class="ag-nr">1</div><b>Elegir un agente</b><p>Ve de antemano lo que sabe hacer y lo que cuesta un uso.</p></li>
+        <li><div class="ag-nr">2</div><b>Pagar por adelantado</b><p>Un precio fijo por uso, con un tope firme. Nunca cuesta más.</p></li>
+        <li><div class="ag-nr">3</div><b>Introducir sus datos</b><p>En una ventana privada, sin cuenta. El agente le pregunta brevemente qué es importante para usted.</p></li>
+        <li><div class="ag-nr">4</div><b>Llevarse el resultado</b><p>Como documento para llevar. Después se borran sus datos.</p></li>
+      </ol>
+    </div>
+
+    <div class="ag-abschnitt">
+      <h3>¿Alquilar, comprar o a medida?</h3>
+      <div class="ag-vergleich">
+        <div class="ag-spalte">
+          <h4>Alquilar</h4>
+          <div class="ag-preis">Por sesión, precio fijo próximamente</div>
+          <ul>
+            <li>Para tareas puntuales, cuando quiera</li>
+            <li>Sin cuenta, los datos se borran tras la sesión</li>
+            <li>Agentes listos, para usar al instante</li>
+            <li>Solo paga cuando lo usa</li>
+          </ul>
+          <a class="ag-knopf" href="kontakt.html" data-interesse="individuell:allgemein">Mostrar interés</a>
+        </div>
+        <div class="ag-spalte">
+          <h4>Comprar</h4>
+          <div class="ag-preis">Precio único, próximamente</div>
+          <ul>
+            <li>Para tareas que se repiten con regularidad</li>
+            <li>Un agente listo de nuestro taller, sin cambios</li>
+            <li>Comprar una vez en lugar de alquilar cada vez</li>
+          </ul>
+          <a class="ag-knopf hell" href="kontakt.html" data-interesse="individuell:kauf">Mostrar interés</a>
+        </div>
+        <div class="ag-spalte dunkel">
+          <h4>A medida</h4>
+          <div class="ag-preis">Precio bajo consulta</div>
+          <ul>
+            <li>Para tareas que surgen a diario</li>
+            <li>Adaptado a su negocio y a sus programas</li>
+            <li>Usted aprueba lo importante antes de que salga nada</li>
+            <li>Creado como agente de IA a medida</li>
+          </ul>
+          <a class="ag-knopf hell" href="produkt.html?p=ki-agent">Más información</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ag-abschnitt">
+      <h3>Preguntas frecuentes</h3>
+      <div class="ag-faq">
+        <details><summary>¿Qué pasa con mis datos?</summary><p>Solo se usan para su sesión y después se borran. No necesita cuenta.</p></details>
+        <details><summary>¿Por qué pagar si existe IA gratuita?</summary><p>Un agente busca de forma específica, comprueba cada dato y lo respalda con un enlace. Obtiene un resultado terminado en vez de una respuesta aproximada.</p></details>
+        <details><summary>¿El agente de viajes también reserva por mí?</summary><p>No. Prepara la propuesta con todos los enlaces; la reserva la hace usted.</p></details>
+        <details><summary>¿Cuándo empieza?</summary><p>Los primeros agentes están en fase de prueba. Muestre su interés y le avisaremos.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ————————— BEZAHLUNG (übernommen von der früheren Seite «Preise», 14.12.2026) ————————— -->
 <section class="section section-flush-top" id="zahlung">
@@ -281,11 +473,11 @@
   </div>
 </footer>
 <script src="../js/main.js?v=20261030a"></script>
-<script src="../js/figur.js?v=20261214a"></script>
-<script src="../js/produkte-daten.js?v=20261214y"></script>
+<script src="../js/figur.js?v=20261214z"></script>
+<script src="../js/produkte-daten.js?v=20261214z"></script>
 <script src="../js/produkte-3d.js?v=20260916b"></script>
 <script src="../js/produkte-demos.js?v=20261126b"></script>
-<script src="../js/produkte.js?v=20261214c"></script>
+<script src="../js/produkte.js?v=20261214z"></script>
 <script type="module">
   const abschnitt = document.getElementById('kompass');
   const canvas = document.getElementById('kompassCanvas');
@@ -317,5 +509,6 @@
     }
   }
 </script>
+<script src="../js/agenten.js?v=20261214z"></script>
 </body>
 </html>

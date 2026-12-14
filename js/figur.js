@@ -45,7 +45,8 @@
       ['.kp-band[data-nische="bilder"]', T("Bilder und Videos, ganz ohne Fotoshooting.")],
       ['.kp-band[data-nische="individuell"]', T("Ab hier sparen Sie Zeit, nicht nur Klicks.")],
       ['.kp-band[data-nische="beratung"]', T("Unsicher? Fragen kostet nichts.")],
-      ["#faq", T("Noch Fragen? Hier stehen die häufigsten.")]
+      ["#faq", T("Noch Fragen? Hier stehen die häufigsten.")],
+      ["#agenten", T("Das sind meine Kollegen. Jeder kann eine Sache richtig gut.")]
     ],
     "produkt.html": [
       [".kp-fokus", T("Kurz gesagt: links das Problem, rechts das Ergebnis.")],

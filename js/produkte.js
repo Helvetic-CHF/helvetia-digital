@@ -118,6 +118,13 @@
     var html = "";
     var leiste = [];
     NISCHEN.forEach(function(ni){
+      /* Kategorie mit eigenem Abschnitt (z. B. Agenten-Werkstatt #agenten): nur Sprung-Knopf, kein Band */
+      if (ni.anker){
+        if (document.getElementById(ni.anker))
+          leiste.push('<a class="kp-chip" href="#' + ni.anker + '" data-ton="' + ni.ton + '">' +
+            '<span class="kp-chip-icon">' + icon(ni.icon) + '</span>' + esc(tx(ni.name)) + '</a>');
+        return;
+      }
       var liste = PRODUKTE.filter(function(p){ return p.nische === ni.id; });
       var verweise = PRODUKTE.filter(function(p){ return p.auch && p.auch.indexOf(ni.id) >= 0; });
       if (!liste.length) return;
@@ -210,7 +217,7 @@
         '<div class="kp-produkt-kopf-inner">' +
           '<div class="kp-produkt-kopf-text">' +
             '<div style="display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap">' +
-              '<a class="kp-stufe-pille" data-ton="' + st.ton + '" href="produkte.html#bereich-' + st.id + '">' + esc(tx(st.name)) + '</a>' +
+              '<a class="kp-stufe-pille" data-ton="' + st.ton + '" href="produkte.html#' + (st.anker || "bereich-" + st.id) + '">' + esc(tx(st.name)) + '</a>' +
               (p.badge ? '<span class="kp-badge">' + esc(tx(p.badge)) + '</span>' : '') +
             '</div>' +
             '<h1 style="font-size:clamp(1.9rem,4vw,2.5rem);line-height:1.12;margin-bottom:16px">' + esc(tx(p.name)) + '</h1>' +

@@ -14,6 +14,9 @@ const NISCHEN = [
     ziel: "Sie müssen sich um nichts kümmern: Wir halten Seite, Inhalte und Google-Profil aktuell." },
   { id: "individuell", name: "Individuelle Lösungen", icon: "knoten", ton: "gold", zugeklappt: true,
     ziel: "Für das, was in Ihrem Betrieb Zeit frisst: Anrufe, Abläufe, Offerten, eine eigene App oder Software, gebaut für genau Ihren Fall." },
+  /* Agenten-Werkstatt: eigener Abschnitt #agenten statt Band (anker) */
+  { id: "werkstatt", name: "Agenten-Werkstatt", icon: "agent", ton: "gold", anker: "agenten",
+    ziel: "Fertige KI-Agents mieten oder kaufen, oder Ihren eigenen nach Mass bauen lassen." },
   { id: "beratung", name: "Beratung & Schulung", icon: "kappe", ton: "blau",
     ziel: "Für Fragen, die vor der Umsetzung geklärt sein müssen — was darf Ihr Betrieb mit KI, und was kann Ihr Team damit anfangen?" }
 ];
@@ -509,7 +512,7 @@ const PRODUKTE = [
 },
 
 {
-  id: "ki-agent", nische: "individuell", icon: "agent", objekt: "ebenen", badge: "Neu",
+  id: "ki-agent", nische: "werkstatt", icon: "agent", objekt: "ebenen", badge: "Neu",
   name: "KI-Agent nach Mass",
   kurz: "Ein digitaler Mitarbeiter erledigt eine ganze Aufgabe – Sie geben nur noch frei.",
   einzeiler: "Lesen, prüfen, vergleichen, Entwurf vorlegen: ein KI-Agent für genau eine Aufgabe in Ihrem Betrieb.",
