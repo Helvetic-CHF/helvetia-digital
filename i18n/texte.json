@@ -6993,5 +6993,15 @@
   "en": "Websites, chatbots, apps and automations",
   "fr": "Sites web, chatbots, apps et automatisations",
   "es": "Webs, chatbots, apps y automatizaciones"
+ },
+ "AGB": {
+  "en": "Terms (German)",
+  "fr": "CGV (en allemand)",
+  "es": "Condiciones (en alemán)"
+ },
+ "Alle Bedingungen in den AGB": {
+  "en": "All terms in our T&Cs (German)",
+  "fr": "Toutes les conditions dans les CGV (en allemand)",
+  "es": "Todas las condiciones en las condiciones generales (en alemán)"
  }
 }

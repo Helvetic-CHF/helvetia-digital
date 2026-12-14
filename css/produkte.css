@@ -504,3 +504,4 @@ html:not([data-geraet]) .kp-wandel-zeile{ opacity:1; transform:none; }
 .kp-garantie-feld p{ font-size:14px; line-height:1.6; color:var(--text); font-weight:350; margin:0 0 8px; }
 .kp-garantie-feld a{ font-size:13px; font-weight:600; color:var(--blue-bright); }
 @media (max-width:860px){ .kp-garantie-liste{ grid-template-columns:minmax(0,1fr); } }
+.kp-garantie .kp-zahlung-hinweis a{ color:var(--blue-bright); font-weight:600; margin-left:6px; }
